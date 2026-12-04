@@ -1,60 +1,60 @@
 # Legend of Mana — Codex of Fa'Diel
 
-Wiki **Legend of Mana** yang sepenuhnya berjalan **offline**, dibangun dengan React 18 + Tailwind CSS v4. Seluruh data dan gambar dibundel di dalam project, jadi setelah di-build aplikasi tidak membutuhkan koneksi internet.
+An **offline** Legend of Mana wiki built with React 18 and Tailwind CSS v4. All data and image assets are bundled into the project, so the finished app needs no internet connection.
 
-> Proyek penggemar, bukan afiliasi resmi Square Enix. Dibuat untuk menyimpan dan mempelajari data game dengan nyaman.
+> Fan-made reference project, not affiliated with Square Enix. Built to explore the game's data comfortably, with clear attribution to the original sources.
 
 ---
 
-## Isi wiki
+## What's inside
 
-| Bagian | Jumlah | Keterangan |
+| Section | Count | Details |
 |---|---:|---|
-| Monsters & Pets | 65 | Bestiary + egg, drop, synchro dan stat |
-| Produce | 37 | Crop, warna, stat, personality, seed crosses |
-| Equipment | 18 kategori / 88 item | Weapon & armor, material, power, sumber |
-| Abilities & Techs | 26 / 191 | Skill tree tiap weapon |
-| Characters | 12 | Portrait + event terkait |
-| Shops | 13 | Toko, tipe barang, inventory notes |
-| Tempering recipes | 4 | Resep forging |
-| World History | 72 chapter | Timeline lore Fa'Diel |
-| Events | 68 | Walkthrough urutan event |
-| Maps & Artifacts | 27 | Lokasi + artifact |
-| **GameFAQs Compendium** | 7 halaman | Checklist, boss, leveling, magic, smithing, golem, phrasebook |
+| Monsters & Pets | 65 | Bestiary with eggs, drops, synchro effects and stats |
+| Produce | 37 | Crops, colors, stat bonuses, personalities and seed crosses |
+| Equipment | 18 categories / 88 items | Weapons and armor, materials, power, acquisition |
+| Abilities & Techs | 26 / 191 | Skill trees for every weapon |
+| Characters | 12 | Portraits and related events |
+| Shops | 13 | Shops, item types and inventory notes |
+| Tempering recipes | 4 | Forging recipes |
+| World History | 72 chapters | Lore timeline of Fa'Diel |
+| Events | 68 | Walkthrough in guide order |
+| Maps & Artifacts | 27 | Locations and their artifacts |
+| **GameFAQs Compendium** | 7 pages | Checklist, bosses, leveling, magic, smithing, golems and phrasebook |
 
-Fitur antarmuka: pencarian global `⌘K` / `Ctrl+K` (juga mencari spell, boss, gear, kata Dudbear), filter & sort, lightbox gambar, navigasi prev/next, animasi, dan layout responsif.
+Interface highlights: global search (`⌘K` / `Ctrl+K`) that also covers spells, bosses, gear, instruments and Dudbear words; filters and sorting; image lightbox; previous/next navigation; animation; and a responsive layout.
 
 ---
 
-## Menjalankan project
+## Running the project
 
 ```bash
 npm install
-npm run dev       # http://localhost:4173 (atau port yang tersedia)
-npm run build     # hasil produksi di folder dist/
-npm run preview   # preview build produksi
+npm run dev       # http://localhost:4173 (or the next available port)
+npm run build     # production output in dist/
+npm run preview   # preview the production build
 ```
 
-Untuk menyimpan di GitHub, cukup commit seluruh folder ini. `node_modules/` dan `dist/` sudah ada di `.gitignore`.
+To publish it on GitHub, commit the whole folder. `node_modules/` and `dist/` are already ignored in `.gitignore`.
 
 ---
 
-## Sumber data & kredit
+## Data sources and credits
 
-### 1. legendofmana.info — sumber utama
+### 1. legendofmana.info — primary source
 
-- Situs: <https://legendofmana.info/>
-- Repo sumber: <https://github.com/craigerskine/legendofmana.info>
-- Penulis: **Craig Erskine** (<https://craigerskine.com/>)
-- Lisensi repo sumber: **Apache License 2.0** — salinan lengkap ada di [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0)
+- Site: <https://legendofmana.info/>
+- Source repository: <https://github.com/craigerskine/legendofmana.info>
+- Author: **Craig Erskine** — <https://craigerskine.com/>
+- Source repository license: **Apache License 2.0** — full text in [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0)
 
-Seluruh markdown/front matter di `_src` diambil, dikonversi menjadi JSON di `src/data/`, dan semua aset gambar disalin ke `public/img/`. Hash lengkap sumber ada di `src/data/meta.json` (`source`, `scrapedAt`).
+All Eleventy markdown/front matter from `_src` was converted into JSON in `src/data/`, and all image assets were copied into `public/img/`. The exact source URL and scrape timestamp are stored in `src/data/meta.json` (`source`, `scrapedAt`).
 
-### 2. GameFAQs — tambahan kompendium
+### 2. GameFAQs — compendium additions
 
-Fakta terstruktur dari guide komunitas berikut. **Prose asli guide tidak disalin** — yang disimpan hanya daftar, angka, tabel, dan mekanik, dengan kredit + tautan di setiap halaman (`SourceNote`) dan di `THIRD_PARTY_NOTICES.md`.
+Structured facts from the following community guides. **Original guide prose is not reproduced** — only lists, numbers, tables and mechanics are kept, with credit and a link on every page (`SourceNote`) and in `THIRD_PARTY_NOTICES.md`.
 
-| Guide | Penulis | URL |
+| Guide | Author | URL |
 |---|---|---|
 | Equipment List | HonestLiar | <https://gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs/16567> |
 | Boss Guide | Grey (drowsyhead) | <https://gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs/8057> |
@@ -71,54 +71,54 @@ Fakta terstruktur dari guide komunitas berikut. **Prose asli guide tidak disalin
 
 ### 3. Game media
 
-> Legend of Mana and all related media and intellectual property are **© Square Enix**. This project is a non-commercial fan archive and claims no ownership of the game, its art, or its trademarks.
+> Legend of Mana and all related media and intellectual property are **© Square Enix**. This is a non-commercial fan archive and claims no ownership of the game, its art, or its trademarks.
 
-Font yang dipakai (Fraunces dan Aleo, Google Fonts) disimpan lokal di `public/fonts/` di bawah SIL Open Font License.
-
----
-
-## Lisensi & keamanan publish ke GitHub
-
-Status lisensi proyek ini sengaja dibuat eksplisit supaya tidak menimbulkan masalah saat repo dipublikasikan:
-
-- **Kode aplikasi** (React components, config, styling, script): **MIT** — lihat [`LICENSE`](LICENSE).
-- **Data & gambar hasil scrape legendofmana.info**: tetap tunduk pada **Apache 2.0**, bukan MIT. Lihat [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) dan [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0). Jangan menghapus atribusi Craig Erskine / legendofmana.info.
-- **Fakta dari GameFAQs**: hak cipta tetap pada penulis masing-masing. Hanya fakta yang dipakai, selalu disertai kredit dan tautan. Bukan materi guide yang disalin utuh.
-- **Aset game**: © Square Enix. Tidak dijual, tidak diklaim sebagai karya sendiri, dan bukan barang dagangan resmi.
-
-Sebelum push ke GitHub, pastikan:
-
-1. `LICENSE`, `LICENSE-APACHE-2.0`, `THIRD_PARTY_NOTICES.md`, dan README ini ikut ter-commit.
-2. Tidak ada kredensial/token/private key di repo (proyek ini tidak memerlukan API key).
-3. Jika suatu saat ada pemegang hak yang meminta pencabutan materi tertentu, hapus file/data yang bersangkutan dan perbarui kredit — jangan mengabaikan permintaan tersebut.
-
-Proyek ini **open source untuk kode dan kontribusi**, bukan lisensi ulang terhadap konten pihak ketiga.
+The bundled fonts (Fraunces and Aleo, from Google Fonts) are self-hosted in `public/fonts/` under the SIL Open Font License.
 
 ---
 
-## Struktur folder
+## License and publishing safely to GitHub
+
+The license scope is intentionally explicit so publishing this repository stays straightforward:
+
+- **Application code** (React components, config, styling, scripts): **MIT** — see [`LICENSE`](LICENSE).
+- **Scraped data and images from legendofmana.info**: still governed by **Apache 2.0**, not MIT. See [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`LICENSE-APACHE-2.0`](LICENSE-APACHE-2.0). Do not remove the Craig Erskine / legendofmana.info attribution.
+- **GameFAQs facts**: copyright remains with the individual authors. Only factual data is used, always with credit and a link. No guide text is copied verbatim.
+- **Game assets**: © Square Enix. Not sold, not claimed as original work, and not official merchandise.
+
+Before pushing to GitHub, make sure:
+
+1. `LICENSE`, `LICENSE-APACHE-2.0`, `THIRD_PARTY_NOTICES.md` and this README are committed.
+2. No credentials, tokens or private keys are present in the repository (this project needs no API key).
+3. If a rights holder ever requests removal of specific material, remove the affected file/data and update the credits rather than redistributing the original text.
+
+The project is **open source for its code and contributions**, not a relicensing of third-party content.
+
+---
+
+## Project structure
 
 ```text
-scripts/scrape.mjs          # scraper Eleventy markdown -> JSON + gambar
-src/data/*.json             # dataset dari legendofmana.info (generated)
-src/data/gamefaqs.js        # fakta terstruktur dari GameFAQs + daftar sumber
-src/lib/data.js             # indexing & pencarian global
+scripts/scrape.mjs          # scraper: Eleventy markdown -> JSON + images
+src/data/*.json             # dataset from legendofmana.info (generated)
+src/data/gamefaqs.js        # curated GameFAQs facts + source list
+src/lib/data.js             # indexing and global search
 src/components/             # Layout, UI, Markdown renderer, SearchModal
-src/components/pages/       # semua halaman wiki
-public/img/                 # aset lokal (2,6 MB)
-public/fonts/               # font self-hosted
+src/components/pages/       # all wiki pages
+public/img/                 # local assets (2.6 MB)
+public/fonts/               # self-hosted fonts
 ```
 
-## Memperbarui data
+## Refreshing the data
 
 ```bash
 npm run scrape
-# atau pakai checkout lokal:
+# or with a local checkout:
 LOM_SOURCE=/path/to/legendofmana.info npm run scrape
 ```
 
-Perintah ini mengunduh repo sumber dari GitHub, mengonversi front matter markdown menjadi JSON, membersihkan HTML, menerjemahkan tautan internal ke rute `#/...`, lalu menyalin gambar ke `public/img/`. Data GameFAQs disimpan terpisah di `src/data/gamefaqs.js` karena hanya berisi fakta terkurasi, bukan hasil scrape otomatis.
+This downloads the source repository from GitHub, converts front matter to JSON, cleans the HTML, rewrites internal links to `#/...` in-app routes, and copies images into `public/img/`. The GameFAQs data is kept separately in `src/data/gamefaqs.js` because it is curated factual data rather than an automated scrape.
 
 ---
 
-Dibuat dengan ♥ untuk dunia Fa'Diel. Kredit utama: Craig Erskine, penulis guide GameFAQs, dan Square Enix.
+Made with ♥ for the world of Fa'Diel. Credits: Craig Erskine, the GameFAQs guide authors, and Square Enix.
