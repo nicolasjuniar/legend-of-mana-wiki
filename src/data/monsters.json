@@ -1,0 +1,2489 @@
+[
+  {
+    "slug": "ape-mummy",
+    "name": "Ape Mummy",
+    "type": "undead",
+    "image": "/img/encyclopedias/monsters-pets/ape-mummy.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Mindas Ruins",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Bone Fortress"
+    ],
+    "syncro": "ATTK: Demi",
+    "sellPrice": 15,
+    "drops": [
+      "Exp",
+      "Exp",
+      "Rotten Meat",
+      "Spiral Claw",
+      "Grave Dirt",
+      "Zombie Claw",
+      "Judd Hemp",
+      "Skuldesect"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "basilisk",
+    "name": "Basilisk",
+    "type": "reptile",
+    "image": "/img/encyclopedias/monsters-pets/basilisk.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard",
+      "Tower of Leires",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Mekiv Caverns"
+    ],
+    "syncro": "Petrification",
+    "sellPrice": 600,
+    "drops": [
+      "Exp",
+      "Exp",
+      "Lizard Meat",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "7",
+      "HP": "7",
+      "Spr": "3",
+      "Chm": "8",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "beholder",
+    "name": "Beholder",
+    "type": "oddity",
+    "image": "/img/encyclopedias/monsters-pets/beholder.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Lake Kilma"
+    ],
+    "eggLocations": [
+      "Mekiv Caverns",
+      "Ulkan Mines"
+    ],
+    "syncro": "DEF: Staring",
+    "sellPrice": "300",
+    "drops": [
+      "Exp + Lucre",
+      "Odd Meat",
+      "Silly Eye",
+      "Dangerous Eye",
+      "Angry Eye",
+      "Blank Eye",
+      "Creepy Eye",
+      "Wicked Eye"
+    ],
+    "stats": {
+      "Pow": "2",
+      "Skl": "3",
+      "Def": "4",
+      "Mgc": "8",
+      "HP": "4",
+      "Spr": "4",
+      "Chm": "10",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "big-baby",
+    "name": "Big Baby",
+    "type": "aquatic",
+    "image": "/img/encyclopedias/monsters-pets/big-baby.png",
+    "eggImage": null,
+    "locations": [
+      "Madora Beach"
+    ],
+    "eggLocations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "syncro": "ATTK: Morphs",
+    "sellPrice": 80,
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Fish Meat",
+      "Acid",
+      "Acid",
+      "Acid",
+      "Acid",
+      "Acid"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "7",
+      "Mgc": "8",
+      "HP": "8",
+      "Spr": "7",
+      "Chm": "8",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "bloodsucker",
+    "name": "Bloodsucker",
+    "type": "aerial",
+    "image": "/img/encyclopedias/monsters-pets/bloodsucker.png",
+    "eggImage": null,
+    "locations": [
+      "Mekiv Caverns",
+      "Tower of Leires"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Norn Peaks"
+    ],
+    "syncro": "DEF: Confusion",
+    "sellPrice": 70,
+    "drops": [
+      "Exp",
+      "Round Seed",
+      "Bird Meat",
+      "Vampire Fang",
+      "Blackened Bat",
+      "Blackened Bat",
+      "Blackened Bat",
+      "Blackened Bat"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "2",
+      "Spr": "3",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "chess-knight",
+    "name": "Chess Knight",
+    "type": "poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/chess-knight.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard",
+      "Mindas Ruins",
+      "The Flames",
+      "Tower of Leires"
+    ],
+    "eggLocations": [
+      "Junkyard",
+      "Tower of Leires"
+    ],
+    "syncro": "Defense Plus",
+    "sellPrice": "250",
+    "drops": [
+      "Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Healing Claw",
+      "Ivory",
+      "Giant's Horn",
+      "Giant's Horn",
+      "Adamantite"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "7",
+      "HP": "3",
+      "Spr": "7",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "chimera-beast",
+    "name": "Chimera Beast",
+    "type": "demonic",
+    "image": "/img/encyclopedias/monsters-pets/chimera-beast.png",
+    "eggImage": null,
+    "locations": [
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Junkyard"
+    ],
+    "syncro": "ATTK: Oddities",
+    "sellPrice": 750,
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Demon Meat",
+      "Demon Meat",
+      "Marble",
+      "Obsidian",
+      "Pedan Stone",
+      "Gaeus' Tears"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "3",
+      "Def": "7",
+      "Mgc": "7",
+      "HP": "8",
+      "Spr": "8",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "chobin-hood",
+    "name": "Chobin Hood",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/chobin-hood.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Lake Kilma",
+      "Luon Highway"
+    ],
+    "eggLocations": [
+      "Jungle"
+    ],
+    "syncro": "ATTK: Indirect",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Elder Bow",
+      "Elder Bow",
+      "Archenon",
+      "Sidewinder",
+      "Waveruck",
+      "Sacred Bow"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "10",
+      "Def": "7",
+      "Mgc": "4",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "chocobo",
+    "name": "Chocobo",
+    "type": "aerial",
+    "image": "/img/encyclopedias/monsters-pets/chocobo.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "Luon Highway",
+      "Madora Beach",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Norn Peaks"
+    ],
+    "syncro": "Status Recovery",
+    "sellPrice": "300",
+    "drops": [
+      "Exp + Lucre",
+      "Chocolate",
+      "Bird Meat",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "cockatrice",
+    "name": "Cockatrice",
+    "type": "aerial",
+    "image": "/img/encyclopedias/monsters-pets/cockatrice.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "Jungle",
+      "Lucemia"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Norn Peaks"
+    ],
+    "syncro": "DEF: Petrification",
+    "sellPrice": "30",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Bird Meat",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill",
+      "Flaming Quill"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "7",
+      "Spr": "7",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "cursed-doll",
+    "name": "Cursed Doll",
+    "type": "poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/cursed-doll.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard",
+      "The Flames",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Junkyard",
+      "Tower of Leires"
+    ],
+    "syncro": "DEF: Poltergeists",
+    "sellPrice": "100",
+    "drops": [
+      "Lucre",
+      "Round Seed",
+      "Holly Wood",
+      "Baobab Wood",
+      "Doomhammer",
+      "Doomhammer",
+      "Judge's Gavel",
+      "Thor's Hammer"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "dainslaif",
+    "name": "Dainslaif",
+    "type": "poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/dainslaif.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "The Flames",
+      "Tower of Leires"
+    ],
+    "eggLocations": [
+      "Junkyard",
+      "Tower of Leires"
+    ],
+    "syncro": "DEF: Staring",
+    "sellPrice": "300",
+    "drops": [
+      "Lucre",
+      "Exp + Lucre",
+      "Throatslitter",
+      "Braveblade",
+      "Orihalcon",
+      "Deathstroke",
+      "Crimson Glare",
+      "Muramasa Blade"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "8",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "7",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "dark-stalker",
+    "name": "Dark Stalker",
+    "type": "demonic",
+    "image": "/img/encyclopedias/monsters-pets/dark-stalker.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Tower of Leires",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Jungle"
+    ],
+    "syncro": "Darkness",
+    "sellPrice": "600",
+    "drops": [
+      "Exp",
+      "Exp",
+      "Demon Meat",
+      "Levantine",
+      "Dragonsbane",
+      "Durandal",
+      "Doombringer",
+      "Ragnarok"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "7",
+      "Def": "7",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "8",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "denden",
+    "name": "Denden",
+    "type": "morph",
+    "image": "/img/encyclopedias/monsters-pets/denden.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Luon Highway",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Gato Grottoes",
+      "Madora Beach"
+    ],
+    "syncro": "ATTK: Aerials",
+    "sellPrice": "100",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Morph Meat",
+      "Shell",
+      "Shell",
+      "Shell",
+      "Shell",
+      "Shell"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "8",
+      "Mgc": "3",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "eye-spy",
+    "name": "Eye Spy",
+    "type": "oddity",
+    "image": "/img/encyclopedias/monsters-pets/eye-spy.png",
+    "eggImage": null,
+    "locations": [
+      "Mindas Ruins",
+      "Norn Peaks"
+    ],
+    "eggLocations": [
+      "Mekiv Caverns",
+      "Ulkan Mines"
+    ],
+    "syncro": "DEF: Confusion",
+    "sellPrice": 5,
+    "drops": [
+      "Exp",
+      "Odd Meat",
+      "Little Eye",
+      "Sleepy Eye",
+      "Silly Eye",
+      "Dangerous Eye",
+      "Angry Eye",
+      "Blank Eye"
+    ],
+    "stats": {
+      "Pow": "2",
+      "Skl": "3",
+      "Def": "2",
+      "Mgc": "7",
+      "HP": "7",
+      "Spr": "4",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "fierce-face",
+    "name": "Fierce Face",
+    "type": "demonic",
+    "image": "/img/encyclopedias/monsters-pets/fierce-face.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "The Flames"
+    ],
+    "eggLocations": [
+      "Jungle"
+    ],
+    "syncro": "DEF: Flame Burst",
+    "sellPrice": "350",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Demon Meat",
+      "Pegasus Helm",
+      "Bloody Mask",
+      "Milane Crown",
+      "Jester's Cap",
+      "Hero's Crown"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "7",
+      "HP": "4",
+      "Spr": "4",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "garuda",
+    "name": "Garuda",
+    "type": "aerial",
+    "image": "/img/encyclopedias/monsters-pets/garuda.png",
+    "eggImage": null,
+    "locations": [
+      "Luon Highway",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Norn Peaks"
+    ],
+    "syncro": "ATTK: Aquatics",
+    "sellPrice": "500",
+    "drops": [
+      "Exp + Lucre",
+      "Exp",
+      "Bird Meat",
+      "Raven Feather",
+      "Angle Feather",
+      "Angle Feather",
+      "Ruby Band",
+      "Phoenix Robe"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "8",
+      "Def": "7",
+      "Mgc": "4",
+      "HP": "10",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "gloomoth",
+    "name": "Gloomoth",
+    "type": "arthropod",
+    "image": "/img/encyclopedias/monsters-pets/gloomoth.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "Jungle",
+      "The Flames"
+    ],
+    "eggLocations": [
+      "Duma Desert",
+      "Norn Peaks"
+    ],
+    "syncro": "Confusion",
+    "sellPrice": "200",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bug Meat",
+      "Sleepy Eye",
+      "Moth Wing",
+      "Paralysis Powder",
+      "Sleep Powder",
+      "Sleep Powder"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "7",
+      "HP": "7",
+      "Spr": "4",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "goblin",
+    "name": "Goblin",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/goblin.png",
+    "eggImage": null,
+    "locations": [
+      "Mekiv Caverns",
+      "The Flames",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Lumina"
+    ],
+    "syncro": "ATTK: Slashing",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Black Elk",
+      "Earth Splitter",
+      "Silver Crane",
+      "Snow Deer",
+      "Langeax",
+      "Sweet Revenge"
+    ],
+    "stats": {
+      "Pow": "10",
+      "Skl": "7",
+      "Def": "8",
+      "Mgc": "4",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "gray-ox",
+    "name": "Gray Ox",
+    "type": "beast",
+    "image": "/img/encyclopedias/monsters-pets/gray-ox.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Lake Kilma"
+    ],
+    "eggLocations": [
+      "Lake Kilma",
+      "White Forest"
+    ],
+    "syncro": "ATTK: Reptiles",
+    "sellPrice": 100,
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Animal Bone",
+      "Animal Hide",
+      "Giant's Horn",
+      "Giant's Horn",
+      "Giant's Horn",
+      "Giant's Horn"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "3",
+      "Def": "4",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "hoppin-tick",
+    "name": "Hoppin' Tick",
+    "type": "arthropod",
+    "image": "/img/encyclopedias/monsters-pets/hoppin-tick.png",
+    "eggImage": null,
+    "locations": [
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Duma Desert",
+      "Norn Peaks"
+    ],
+    "syncro": "Luck Plus",
+    "sellPrice": "120",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bug Meat",
+      "Angry Eye",
+      "Rust",
+      "Rust",
+      "Rust",
+      "Rust"
+    ],
+    "stats": {
+      "Pow": "2",
+      "Skl": "7",
+      "Def": "2",
+      "Mgc": "3",
+      "HP": "2",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "howler",
+    "name": "Howler",
+    "type": "beast",
+    "image": "/img/encyclopedias/monsters-pets/howler.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Norn Peaks",
+      "The Flames"
+    ],
+    "eggLocations": [
+      "Lake Kilma",
+      "White Forest"
+    ],
+    "syncro": "Skill Plus",
+    "sellPrice": "80",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Animal Bone",
+      "Sharp Claw",
+      "Poison Fang",
+      "Demon-Wolf",
+      "Poison Fang",
+      "Poison Fang"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "7",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "iffish",
+    "name": "Iffish",
+    "type": "aquatic",
+    "image": "/img/encyclopedias/monsters-pets/iffish.png",
+    "eggImage": null,
+    "locations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "eggLocations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "syncro": "DEF: Aquatics",
+    "sellPrice": "10",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Fish Meat",
+      "Fish Scales",
+      "Fish Scales",
+      "Fish Scales",
+      "Fish Scales",
+      "Fish Scales"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "imp",
+    "name": "Imp",
+    "type": "demonic",
+    "image": "/img/encyclopedias/monsters-pets/imp.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard",
+      "Lucemia",
+      "Luon Highway"
+    ],
+    "eggLocations": [
+      "Jungle"
+    ],
+    "syncro": "Bonus XP",
+    "sellPrice": "300",
+    "drops": [
+      "Exp + Lucre",
+      "Round Seed",
+      "Demon Meat",
+      "True Spear",
+      "True Spear",
+      "True Spear",
+      "True Spear",
+      "Devil's Fork"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "3",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "kid-dragon",
+    "name": "Kid Dragon",
+    "type": "dragon",
+    "image": "/img/encyclopedias/monsters-pets/kid-dragon.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Fieg Snowfields"
+    ],
+    "syncro": "DEF: Breath",
+    "sellPrice": "500",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Dragon Steak",
+      "Dragon Blood",
+      "Dragon's Breath",
+      "Sharp Claw",
+      "JadeBand",
+      "DragonsRobe"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "7",
+      "HP": "8",
+      "Spr": "7",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "land-dragon",
+    "name": "Land Dragon",
+    "type": "dragon",
+    "image": "/img/encyclopedias/monsters-pets/land-dragon.png",
+    "eggImage": null,
+    "locations": [
+      "Mekiv Caverns",
+      "The Flames",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Fieg Snowfields"
+    ],
+    "syncro": "ATTK: Demonics",
+    "sellPrice": "5000",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Dragon Steak",
+      "Dragon Breath",
+      "Dragon Blood",
+      "Dragon Skin",
+      "Dragon's Mail",
+      "Dragon Scale"
+    ],
+    "stats": {
+      "Pow": "10",
+      "Skl": "8",
+      "Def": "10",
+      "Mgc": "10",
+      "HP": "10",
+      "Spr": "10",
+      "Chm": "10",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "lizardon",
+    "name": "Lizardon",
+    "type": "reptile",
+    "image": "/img/encyclopedias/monsters-pets/lizardon.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Mekiv Caverns"
+    ],
+    "syncro": "Pak'n Choco",
+    "sellPrice": "80",
+    "drops": [
+      "Exp",
+      "Round Seed",
+      "Lizard Meat",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "lullabud",
+    "name": "Lullabud",
+    "type": "plant",
+    "image": "/img/encyclopedias/monsters-pets/lullabud.png",
+    "eggImage": null,
+    "locations": [
+      "Luon Highway",
+      "Mindas Ruins"
+    ],
+    "eggLocations": [
+      "Jungle",
+      "Lake Kilma"
+    ],
+    "syncro": "DEF: Plants",
+    "sellPrice": "30",
+    "drops": [
+      "Exp",
+      "Big Seed",
+      "Small Seed",
+      "Long Seed",
+      "Poison Powder",
+      "Spiny Seed",
+      "Flat Seed",
+      "Flat Seed"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "machine-golem",
+    "name": "Machine Golem",
+    "type": "poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/machine-golem.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Lake Kilma"
+    ],
+    "eggLocations": [
+      "N/A"
+    ],
+    "syncro": "N/A",
+    "sellPrice": "",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Exp + Lucre"
+    ],
+    "stats": {
+      "Pow": "-",
+      "Skl": "-",
+      "Def": "-",
+      "Mgc": "-",
+      "HP": "-",
+      "Spr": "-",
+      "Chm": "-",
+      "Lck": "-"
+    },
+    "description": ""
+  },
+  {
+    "slug": "mad-mallard",
+    "name": "Mad Mallard",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/mad-mallard.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "Junkyard",
+      "The Flames",
+      "Tower of Leires"
+    ],
+    "eggLocations": [
+      "Lake Kilma"
+    ],
+    "syncro": "Defense Plus",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Soldier's Helm",
+      "Destiny Dice",
+      "Ninja's Charm",
+      "Captain's Helm",
+      "Captain's Helm",
+      "General's Helm"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "8",
+      "Def": "10",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "7",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "malboro",
+    "name": "Malboro",
+    "type": "plant",
+    "image": "/img/encyclopedias/monsters-pets/malboro.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Jungle",
+      "Tree of Mana",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Jungle",
+      "Lake Kilma"
+    ],
+    "syncro": "Paralysis",
+    "sellPrice": "60",
+    "drops": [
+      "Exp + Lucre",
+      "Oblong Seed",
+      "Big Seed",
+      "Small Seed",
+      "Silly Eye",
+      "Flat Seed",
+      "Flat Seed",
+      "Flat Seed"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "3",
+      "Def": "4",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "3",
+      "Chm": "8",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "moldy-goo",
+    "name": "Moldy Goo",
+    "type": "morph",
+    "image": "/img/encyclopedias/monsters-pets/moldy-goo.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Junkyard"
+    ],
+    "eggLocations": [
+      "Gato Grottoes",
+      "Madora Beach"
+    ],
+    "syncro": "Power Plus",
+    "sellPrice": "80",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Morph Meat",
+      "Rust",
+      "Moss",
+      "Levantine",
+      "Levantine",
+      "Excalibur"
+    ],
+    "stats": {
+      "Pow": "10",
+      "Skl": "2",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "7",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "molebear",
+    "name": "Molebear",
+    "type": "beast",
+    "image": "/img/encyclopedias/monsters-pets/molebear.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Lake Kilma",
+      "White Forest"
+    ],
+    "syncro": "DEF: Darkness",
+    "sellPrice": "60",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Animal Meat",
+      "Animal Bone",
+      "Animal Hide",
+      "Sharp Claw",
+      "Vizel Gold",
+      "Gigas Gloves"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "2",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "mushboom",
+    "name": "Mushboom",
+    "type": "plant",
+    "image": "/img/encyclopedias/monsters-pets/mushboom.png",
+    "eggImage": null,
+    "locations": [
+      "Mekiv Caverns",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Jungle",
+      "Lake Kilma"
+    ],
+    "syncro": "Sleep",
+    "sellPrice": "40",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Poison Powder",
+      "Sleepy Powder",
+      "Paralysis Powder",
+      "Cielmerloin",
+      "Cielmerloin",
+      "Cielmerloin"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "narcissos",
+    "name": "Narcissos",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/narcissos.png",
+    "eggImage": null,
+    "locations": [
+      "Lucemia",
+      "Norn Peaks",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Junkyard"
+    ],
+    "syncro": "ATTK: Striking",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Spiral Claw",
+      "Gigas Gloves",
+      "Skuldesect",
+      "Holy Glove",
+      "Holy Glove",
+      "Hard-sell Glove"
+    ],
+    "stats": {
+      "Pow": "10",
+      "Skl": "8",
+      "Def": "7",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "7",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "needlebeak",
+    "name": "Needlebeak",
+    "type": "aerial",
+    "image": "/img/encyclopedias/monsters-pets/needlebeak.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Luon Highway",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Norn Peaks"
+    ],
+    "syncro": "DEF: Aerials",
+    "sellPrice": "50",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bird Meat",
+      "Needle",
+      "Needle",
+      "Needle",
+      "Needle",
+      "Needle"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "2",
+      "Mgc": "3",
+      "HP": "2",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "pincher-crab",
+    "name": "Pincher Crab",
+    "type": "aquatic",
+    "image": "/img/encyclopedias/monsters-pets/pincher-crab.png",
+    "eggImage": null,
+    "locations": [
+      "Madora Beach",
+      "Mekiv Caverns"
+    ],
+    "eggLocations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "syncro": "DEF: Sleep",
+    "sellPrice": "15",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Fish Meat",
+      "Scissors",
+      "Shell",
+      "Coral",
+      "Coral",
+      "Full Metal"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "3",
+      "HP": "4",
+      "Spr": "2",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "polter-box",
+    "name": "Polter Box",
+    "type": "poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/polter-box.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Junkyard",
+      "SS Buccaneer"
+    ],
+    "eggLocations": [
+      "Junkyard",
+      "Tower of Leires"
+    ],
+    "syncro": "Rare Item",
+    "sellPrice": "1000",
+    "drops": [
+      "Lucre",
+      "Exp + Lucre",
+      "Sunlight Crystal",
+      "Moon Crystal",
+      "Glow Crystal",
+      "Chaos Crystal",
+      "Goddess Mail",
+      "Goddess Mail"
+    ],
+    "stats": {
+      "Pow": "10",
+      "Skl": "2",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "poto",
+    "name": "Poto",
+    "type": "oddity",
+    "image": "/img/encyclopedias/monsters-pets/poto.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Mekiv Caverns"
+    ],
+    "eggLocations": [
+      "Mekiv Caverns",
+      "Ulkan Mines"
+    ],
+    "syncro": "ATTK: Dragons",
+    "sellPrice": "150",
+    "drops": [
+      "Exp + Lucre",
+      "Odd Meat",
+      "Blank Eye",
+      "Silly Eye",
+      "Aroma Oil",
+      "Aroma Oil",
+      "Aroma Oil",
+      "Aroma Oil"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "7",
+      "HP": "3",
+      "Spr": "7",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "punkster",
+    "name": "Punkster",
+    "type": "demonic",
+    "image": "/img/encyclopedias/monsters-pets/punkster.png",
+    "eggImage": null,
+    "locations": [
+      "Junkyard",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Jungle"
+    ],
+    "syncro": "DEF: Demonics",
+    "sellPrice": "400",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Demon Meat",
+      "Demon Meat",
+      "Orihalcon",
+      "Orihalcon",
+      "Orihalcon",
+      "Orihalcon"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "7",
+      "HP": "7",
+      "Spr": "8",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "rabite",
+    "name": "Rabite",
+    "type": "beast",
+    "image": "/img/encyclopedias/monsters-pets/rabite.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Luon Highway",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Lake Kilma",
+      "White Forest"
+    ],
+    "syncro": "HP Recovery",
+    "sellPrice": "50",
+    "drops": [
+      "Exp + Lucre",
+      "Round Seed",
+      "Animal Meat",
+      "Animal Hide",
+      "Animal Bone",
+      "Little Eye",
+      "Hairball",
+      "Rabite Ear"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "8"
+    },
+    "description": ""
+  },
+  {
+    "slug": "rattler-boa",
+    "name": "Rattler Boa",
+    "type": "reptile",
+    "image": "/img/encyclopedias/monsters-pets/rattler-boa.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Lucemia",
+      "Mindas Ruins",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Mekiv Caverns"
+    ],
+    "syncro": "Poison",
+    "sellPrice": "100",
+    "drops": [
+      "Exp",
+      "Chocolate",
+      "Lizard Meat",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales",
+      "Lizard Scales"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "7",
+      "Def": "4",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "sahagin",
+    "name": "Sahagin",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/sahagin.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Lucemia",
+      "Madora Beach",
+      "Mekiv Caverns",
+      "SS Buccaneer"
+    ],
+    "eggLocations": [
+      "Duma Desert"
+    ],
+    "syncro": "ATTK: Piercing",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Bronze Spear",
+      "True Spear",
+      "Stargazer",
+      "Fiery Stabber",
+      "Giant's Spear",
+      "Devil's Spear"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "7",
+      "Def": "7",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "7",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "sand-scorpion",
+    "name": "Sand Scorpion",
+    "type": "arthropod",
+    "image": "/img/encyclopedias/monsters-pets/sand-scorpion.png",
+    "eggImage": null,
+    "locations": [
+      "Duma Desert",
+      "Lucemia"
+    ],
+    "eggLocations": [
+      "Duma Desert",
+      "Norn Peaks"
+    ],
+    "syncro": "ATTK: Plants",
+    "sellPrice": "150",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bug Meat",
+      "Poison Powder",
+      "Stinger",
+      "Scissors",
+      "Shell",
+      "Heros Armor"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "7",
+      "Def": "8",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "seadragon",
+    "name": "Seadragon",
+    "type": "aquatic",
+    "image": "/img/encyclopedias/monsters-pets/seadragon.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Lucemia",
+      "Madora Beach"
+    ],
+    "eggLocations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "syncro": "Freeze",
+    "sellPrice": "40",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Fish Meat",
+      "Fish Scales",
+      "Coral",
+      "Coral",
+      "Coral",
+      "Coral"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "7",
+      "Def": "4",
+      "Mgc": "4",
+      "HP": "7",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "seajack",
+    "name": "Seajack",
+    "type": "aquatic",
+    "image": "/img/encyclopedias/monsters-pets/seajack.png",
+    "eggImage": null,
+    "locations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "eggLocations": [
+      "Madora Beach",
+      "SS Buccaneer"
+    ],
+    "syncro": "HP Plus",
+    "sellPrice": "20",
+    "drops": [
+      "Exp + Lucre",
+      "Exp",
+      "Fish Meat",
+      "Fish Meat",
+      "Coral",
+      "Coral",
+      "Coral",
+      "Coral"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "7",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "shadow-zero",
+    "name": "Shadow Zero",
+    "type": "morph",
+    "image": "/img/encyclopedias/monsters-pets/shadow-zero.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Gato Grottoes",
+      "Junkyard",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Gato Grottoes",
+      "Madora Beach"
+    ],
+    "syncro": "DEF: Darkness",
+    "sellPrice": "50",
+    "drops": [
+      "Exp + Lucre",
+      "Chocolate",
+      "Morph Meat",
+      "Jacobini Aerolite",
+      "Halley Aerolite",
+      "Ankh Aerolite",
+      "Vinek Aerolite",
+      "Tuttle Aerolite"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "7",
+      "Def": "2",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "shrieknip",
+    "name": "Shrieknip",
+    "type": "plant",
+    "image": "/img/encyclopedias/monsters-pets/shrieknip.png",
+    "eggImage": null,
+    "locations": [
+      "Lake Kilma",
+      "Luon Highway"
+    ],
+    "eggLocations": [
+      "Jungle",
+      "Lake Kilma"
+    ],
+    "syncro": "DEF: Sound Waves",
+    "sellPrice": "50",
+    "drops": [
+      "Exp + Lucre",
+      "Small Seed",
+      "Long Seed",
+      "Big Seed",
+      "Ghost's Howl",
+      "Spiny Seed",
+      "Flat Seed",
+      "Flat Seed"
+    ],
+    "stats": {
+      "Pow": "2",
+      "Skl": "2",
+      "Def": "3",
+      "Mgc": "7",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "silkspitter",
+    "name": "Silkspitter",
+    "type": "arthropod",
+    "image": "/img/encyclopedias/monsters-pets/silkspitter.png",
+    "eggImage": null,
+    "locations": [
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Duma Desert",
+      "Norn Peaks"
+    ],
+    "syncro": "DEF: Arthropods",
+    "sellPrice": 140,
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bug Meat",
+      "Sultan's Silk",
+      "Baked Caterpillar",
+      "Baked Caterpillar",
+      "Baked Caterpillar",
+      "Baked Caterpillar"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "skeleton",
+    "name": "Skeleton",
+    "type": "undead",
+    "image": "/img/encyclopedias/monsters-pets/skeleton.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Lucemia",
+      "Mekiv Caverns"
+    ],
+    "eggLocations": [
+      "Bone Fortress"
+    ],
+    "syncro": "Regeneration",
+    "sellPrice": "20",
+    "drops": [
+      "Exp",
+      "Exp",
+      "Animal Bone",
+      "Wishbone",
+      "Grave Dirt",
+      "Zombie Claw",
+      "Skullhead",
+      "Skeleton Mail"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "7",
+      "Def": "4",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "skull-beast",
+    "name": "Skull Beast",
+    "type": "undead",
+    "image": "/img/encyclopedias/monsters-pets/skull-beast.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "Duma Desert"
+    ],
+    "eggLocations": [
+      "Bone Fortress"
+    ],
+    "syncro": "DEF: Undeads",
+    "sellPrice": "10",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Animal Bone",
+      "Grave Dirt",
+      "Zombie Claw",
+      "Giant's Horn",
+      "Giant's Horn",
+      "Giant's Horn"
+    ],
+    "stats": {
+      "Pow": "4",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "2",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "sky-dragon",
+    "name": "Sky Dragon",
+    "type": "dragon",
+    "image": "/img/encyclopedias/monsters-pets/sky-dragon.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "The Flames",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Fieg Snowfields"
+    ],
+    "syncro": "DEF: Dragons",
+    "sellPrice": "5000",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Dragon Steak",
+      "Dragon Breath",
+      "Dragon Blood",
+      "Dragon Grass",
+      "Dragon's Ring",
+      "Dragon Scale"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "10",
+      "Def": "10",
+      "Mgc": "10",
+      "HP": "10",
+      "Spr": "10",
+      "Chm": "10",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "slime",
+    "name": "Slime",
+    "type": "morph",
+    "image": "/img/encyclopedias/monsters-pets/slime.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "Gato Grottoes",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Gato Grottoes",
+      "Madora Beach"
+    ],
+    "syncro": "DEF: Paralysis",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Round Seed",
+      "Morph Meat",
+      "Acid",
+      "Acid",
+      "Acid",
+      "Acid",
+      "Acid"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "2",
+      "Def": "10",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "2",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "specter",
+    "name": "Specter",
+    "type": "undead",
+    "image": "/img/encyclopedias/monsters-pets/specter.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "SS Buccaneer",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Bone Fortress"
+    ],
+    "syncro": "DEF: Freeze",
+    "sellPrice": "300",
+    "drops": [
+      "Exp + Lucre",
+      "Round Seed",
+      "Rotten Meat",
+      "Dragon Necklace",
+      "Grave Dirt",
+      "Zombie Claw",
+      "Vestment",
+      "Black Robe"
+    ],
+    "stats": {
+      "Pow": "2",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "10",
+      "HP": "4",
+      "Spr": "4",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "spiny-cone",
+    "name": "Spiny Cone",
+    "type": "oddity",
+    "image": "/img/encyclopedias/monsters-pets/spiny-cone.png",
+    "eggImage": null,
+    "locations": [
+      "Jungle",
+      "Lake Kilma",
+      "Luon Highway"
+    ],
+    "eggLocations": [
+      "Mekiv Caverns",
+      "Ulkan Mines"
+    ],
+    "syncro": "DEF: Oddities",
+    "sellPrice": "100",
+    "drops": [
+      "Exp + Lucre",
+      "Odd Meat",
+      "Odd Meat",
+      "Wind Cap",
+      "Wind Cap",
+      "Wind Cap",
+      "Wind Cap",
+      "Wind Cap"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "7",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "springball",
+    "name": "Springball",
+    "type": "oddity",
+    "image": "/img/encyclopedias/monsters-pets/springball.png",
+    "eggImage": null,
+    "locations": [
+      "Tree of Mana",
+      "Ulkan Mines"
+    ],
+    "eggLocations": [
+      "Mekiv Caverns",
+      "Ulkan Mines"
+    ],
+    "syncro": "Invincible",
+    "sellPrice": "350",
+    "drops": [
+      "Exp + Lucre",
+      "Odd Meat",
+      "Juggernaut",
+      "Odd Meat",
+      "Gigas Flail",
+      "Odd Meat",
+      "Odd Meat",
+      "Divine Flail"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "8",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "7",
+      "Spr": "4",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "stinger-bug",
+    "name": "Stinger Bug",
+    "type": "arthropod",
+    "image": "/img/encyclopedias/monsters-pets/stinger-bug.png",
+    "eggImage": null,
+    "locations": [
+      "Lake Kilma",
+      "Luon Highway"
+    ],
+    "eggLocations": [
+      "Duma Desert",
+      "Norn Peaks"
+    ],
+    "syncro": "DEF: Poison",
+    "sellPrice": "100",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Bug Meat",
+      "Clear Feather",
+      "Clear Feather",
+      "Clear Feather",
+      "Clear Feather",
+      "Clear Feather"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "2",
+      "Mgc": "3",
+      "HP": "2",
+      "Spr": "4",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "succubus",
+    "name": "Succubus",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/succubus.png",
+    "eggImage": null,
+    "locations": [
+      "Bejeweled City",
+      "Mindas Ruins",
+      "Tower of Leires",
+      "Underworld"
+    ],
+    "eggLocations": [
+      "Fieg Snowfields"
+    ],
+    "syncro": "HP Drain",
+    "sellPrice": "10",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Moonrock Tiara",
+      "Vitium Ribbon",
+      "Spirit Ribbon",
+      "Ancient Tiara",
+      "Ancient Tiara",
+      "Brisingamen"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "7",
+      "Def": "3",
+      "Mgc": "10",
+      "HP": "7",
+      "Spr": "8",
+      "Chm": "10",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "teedie",
+    "name": "Teedie",
+    "type": "beast",
+    "image": "/img/encyclopedias/monsters-pets/teedie.png",
+    "eggImage": null,
+    "locations": [
+      "Lake Kilma",
+      "Madora Beach"
+    ],
+    "eggLocations": [
+      "Lake Kilma",
+      "White Forest"
+    ],
+    "syncro": "Paralysis",
+    "sellPrice": "70",
+    "drops": [
+      "Exp + Lucre",
+      "Round Seed",
+      "Animal Hide",
+      "Sleepy Eye",
+      "Angel Feather",
+      "Little Eye",
+      "Obsidian",
+      "Pedan Stone"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "4",
+      "HP": "4",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "tezla",
+    "name": "Tezla",
+    "type": "morph",
+    "image": "/img/encyclopedias/monsters-pets/tezla.png",
+    "eggImage": null,
+    "locations": [
+      "Lake Kilma",
+      "Madora Beach"
+    ],
+    "eggLocations": [
+      "Gato Grottoes",
+      "Madora Beach"
+    ],
+    "syncro": "DEF: Morphs",
+    "sellPrice": "60",
+    "drops": [
+      "Exp",
+      "Exp + Lucre",
+      "Morph Meat",
+      "Electric Essence",
+      "Electric Essence",
+      "Electric Essence",
+      "Electric Essence",
+      "Electric Essence"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "7",
+      "HP": "3",
+      "Spr": "4",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "tomato-man",
+    "name": "Tomato Man",
+    "type": "demi-human",
+    "image": "/img/encyclopedias/monsters-pets/tomato-man.png",
+    "eggImage": null,
+    "locations": [
+      "Bone Fortress",
+      "Jungle",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Norn Peaks"
+    ],
+    "syncro": "Flameburst",
+    "sellPrice": "10",
+    "drops": [
+      "Chocolate",
+      "Ancient Robe",
+      "Rosary",
+      "Black Robe",
+      "Gambantein",
+      "Cernunnos Rod",
+      "Caduceus",
+      "Magic Beads"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "4",
+      "Def": "3",
+      "Mgc": "10",
+      "HP": "10",
+      "Spr": "8",
+      "Chm": "7",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "tonpole",
+    "name": "Tonpole",
+    "type": "reptile",
+    "image": "/img/encyclopedias/monsters-pets/tonpole.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Lake Kilma",
+      "Mekiv Caverns"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Mekiv Caverns"
+    ],
+    "syncro": "DEF: Reptiles",
+    "sellPrice": "20",
+    "drops": [
+      "Exp",
+      "Round Seed",
+      "Lizard Meat",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye",
+      "Blank Eye"
+    ],
+    "stats": {
+      "Pow": "3",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "3",
+      "Spr": "3",
+      "Chm": "4",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "tyrranos",
+    "name": "Tyrranos",
+    "type": "reptile",
+    "image": "/img/encyclopedias/monsters-pets/tyrranos.png",
+    "eggImage": null,
+    "locations": [
+      "Jungle",
+      "Tree of Mana"
+    ],
+    "eggLocations": [
+      "Luon Highway",
+      "Mekiv Caverns"
+    ],
+    "syncro": "ATTK: Arthropods",
+    "sellPrice": "1000",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Lizard Meat",
+      "Gator Skin",
+      "Sharp Claw",
+      "Snake Scales",
+      "Snake Scales",
+      "Fossile"
+    ],
+    "stats": {
+      "Pow": "8",
+      "Skl": "3",
+      "Def": "7",
+      "Mgc": "3",
+      "HP": "10",
+      "Spr": "3",
+      "Chm": "3",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "wooding",
+    "name": "Wooding",
+    "type": "plant",
+    "image": "/img/encyclopedias/monsters-pets/wooding.png",
+    "eggImage": null,
+    "locations": [
+      "Gato Grottoes",
+      "Tree of Mana",
+      "White Forest"
+    ],
+    "eggLocations": [
+      "Jungle",
+      "Lake Kilma"
+    ],
+    "syncro": "ATTK: Beasts",
+    "sellPrice": "80",
+    "drops": [
+      "Exp + Lucre",
+      "Oak Wood",
+      "Holly Wood",
+      "Baobab Wood",
+      "Ebony Wood",
+      "Mistletoe",
+      "Toneriko Wood",
+      "Dior Wood"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "4",
+      "Def": "4",
+      "Mgc": "2",
+      "HP": "8",
+      "Spr": "2",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  },
+  {
+    "slug": "zombine",
+    "name": "Zombine",
+    "type": "undead",
+    "image": "/img/encyclopedias/monsters-pets/zombine.png",
+    "eggImage": null,
+    "locations": [
+      "Fieg Snowfields",
+      "Jungle"
+    ],
+    "eggLocations": [
+      "Bone Fortress"
+    ],
+    "syncro": "ATTK: Poison",
+    "sellPrice": "5",
+    "drops": [
+      "Exp + Lucre",
+      "Exp + Lucre",
+      "Rotten Meat",
+      "Grave Dirt",
+      "Zombie Claw",
+      "Poison Fang",
+      "Poison Fang",
+      "Poison Fang"
+    ],
+    "stats": {
+      "Pow": "7",
+      "Skl": "3",
+      "Def": "3",
+      "Mgc": "3",
+      "HP": "8",
+      "Spr": "2",
+      "Chm": "2",
+      "Lck": "5"
+    },
+    "description": ""
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "slug": "blackpearl",
+    "name": "Blackpearl",
+    "image": "/img/encyclopedias/npc/blackpearl.png",
+    "html": "<p>A Jumi knight who devotes herself to leading the Jumi through the threat of extinction. A very logical and level-headed individual.</p>\n",
+    "description": "A Jumi knight who devotes herself to leading the Jumi through the threat of extinction. A very logical and level-headed individual."
+  },
+  {
+    "slug": "bud",
+    "name": "Bud",
+    "image": "/img/encyclopedias/npc/bud.png",
+    "html": "<p>Lisa&#39;s twin brother. He thinks he is a great sorcerer, though he still has much to learn. He was run out of the Academy of Magic because he was too mischievous. His magic frying-pan was once his mother&#39;s.</p>\n",
+    "description": "Lisa's twin brother. He thinks he is a great sorcerer, though he still has much to learn. He was run out of the Academy of Magic because he was too mischievous. His magic frying-pan was once his mother's."
+  },
+  {
+    "slug": "daena",
+    "name": "Daena",
+    "image": "/img/encyclopedias/npc/daena.png",
+    "html": "<p>A monk soldier who protects Gato&#39;s temple. She grew up with Escad, Matilda, and Irwin, but especially adores Matilda like her own sister.</p>\n",
+    "description": "A monk soldier who protects Gato's temple. She grew up with Escad, Matilda, and Irwin, but especially adores Matilda like her own sister."
+  },
+  {
+    "slug": "elazul",
+    "name": "Elazul",
+    "image": "/img/encyclopedias/npc/elazul.png",
+    "html": "<p>Pearl&#39;s knight, and one of the youngest Jumi. He speaks and acts in a rough manner and thus starts the occasional fight.</p>\n",
+    "description": "Pearl's knight, and one of the youngest Jumi. He speaks and acts in a rough manner and thus starts the occasional fight."
+  },
+  {
+    "slug": "elle",
+    "name": "Elle",
+    "image": "/img/encyclopedias/npc/elle.png",
+    "html": "<p>A siren who refuses to sing as the result of an accident. Friends with Flameshe and Monique.</p>\n",
+    "description": "A siren who refuses to sing as the result of an accident. Friends with Flameshe and Monique."
+  },
+  {
+    "slug": "escad",
+    "name": "Escad",
+    "image": "/img/encyclopedias/npc/escad.png",
+    "html": "<p>Born into the Liotte family of Holy Knights. He fights for the cause of justice with an overbearing sense of righteousness.</p>\n",
+    "description": "Born into the Liotte family of Holy Knights. He fights for the cause of justice with an overbearing sense of righteousness."
+  },
+  {
+    "slug": "esmeralda",
+    "name": "Esmeralda",
+    "image": "/img/encyclopedias/npc/esmeralda.png",
+    "html": "<p>A very charming and sometimes childish student at Geo&#39;s Academy of Magic. There are rumors that she may be Nunuzac&#39;s magical monster, or a ghost.</p>\n",
+    "description": "A very charming and sometimes childish student at Geo's Academy of Magic. There are rumors that she may be Nunuzac's magical monster, or a ghost."
+  },
+  {
+    "slug": "larc",
+    "name": "Larc",
+    "image": "/img/encyclopedias/npc/larc.png",
+    "html": "<p>A beast-warrior who once was a famous hero. He became Drakonis&#39;s dragoon after he died.</p>\n",
+    "description": "A beast-warrior who once was a famous hero. He became Drakonis's dragoon after he died."
+  },
+  {
+    "slug": "lisa",
+    "name": "Lisa",
+    "image": "/img/encyclopedias/npc/lisa.png",
+    "html": "<p>A better sorcerer than her twin brother. She carries around her father&#39;s broomstick.</p>\n",
+    "description": "A better sorcerer than her twin brother. She carries around her father's broomstick."
+  },
+  {
+    "slug": "niccolo",
+    "name": "Niccolo",
+    "image": "/img/encyclopedias/npc/niccolo.png",
+    "html": "<p>He believes that he brings happiness to his customers with his transactions, but he sometimes plays dirty tricks on them. Dislikes the Sproutlings and Flowerlings.</p>\n",
+    "description": "He believes that he brings happiness to his customers with his transactions, but he sometimes plays dirty tricks on them. Dislikes the Sproutlings and Flowerlings."
+  },
+  {
+    "slug": "pearl",
+    "name": "Pearl",
+    "image": "/img/encyclopedias/npc/pearl.png",
+    "html": "<p>Elazul&#39;s partner. She sometimes has a tough time speaking clearly, and is also very shy. Has a tendency to wander off and get lost while thinking.</p>\n",
+    "description": "Elazul's partner. She sometimes has a tough time speaking clearly, and is also very shy. Has a tendency to wander off and get lost while thinking."
+  },
+  {
+    "slug": "sierra",
+    "name": "Sierra",
+    "image": "/img/encyclopedias/npc/sierra.png",
+    "html": "<p>A beast-warrior who is Vadise&#39;s dragoon. Never compromises, and always hard on herself as well as others.</p>\n",
+    "description": "A beast-warrior who is Vadise's dragoon. Never compromises, and always hard on herself as well as others."
+  }
+]

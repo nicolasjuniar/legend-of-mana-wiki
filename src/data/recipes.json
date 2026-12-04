@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "20-stats",
+    "name": "+20 Stats",
+    "result": "Non-Wood, Non-Aerolite",
+    "ingredients": [
+      {
+        "name": "Round Seed",
+        "qty": 1
+      },
+      {
+        "name": "Sulfur",
+        "qty": 3
+      },
+      {
+        "name": "Round Seed",
+        "qty": 1
+      },
+      {
+        "name": "Needle/Needlettuce",
+        "qty": 1
+      },
+      {
+        "name": "Springana or Ear of Wheat *",
+        "qty": 1
+      },
+      {
+        "name": "Spiny Seed",
+        "qty": 1
+      },
+      {
+        "name": "Poison Fang",
+        "qty": 1
+      },
+      {
+        "name": "Spiny Seed",
+        "qty": 1
+      },
+      {
+        "name": "Lilipods",
+        "qty": 1
+      },
+      {
+        "name": "Meat",
+        "qty": 9
+      }
+    ],
+    "html": "<p><strong>Non-Wood, Non-Aerolite ONLY!!!</strong></p>\n<p>[*] You can use this recipe to make a Ring and temper in an <strong>Ear of Wheat</strong> in place of the <strong>Springana</strong>. The result will be a <strong>Forbidden Ring</strong> with +20 Stats and the effect: <em>Shared EXP</em></p>\n",
+    "description": "Non-Wood, Non-Aerolite ONLY!!! [*] You can use this recipe to make a Ring and temper in an Ear of Wheat in place of the Springana . The result will be a Forbidden Ring with +20 Stats and the effect: Shared EXP"
+  },
+  {
+    "slug": "makin-lucre",
+    "name": "Makin' Lucre",
+    "result": "26,643 $L",
+    "ingredients": [
+      {
+        "name": "Wind Cap",
+        "qty": 1
+      },
+      {
+        "name": "Clear Feather",
+        "qty": 4
+      }
+    ],
+    "html": "<p><strong>26,643 $L</strong></p>\n<p><em>Wind Caps</em> are dropped by <a href=\"/encyclopedias/monsters-pets/oddity?a=monster-spiny-cone\">Spiny Cones</a>, and <em>Clear Feathers</em> are dropped by <a href=\"/encyclopedias/monsters-pets/arthropod?a=monster-stinger-bug\">Stinger Bugs</a>. Both of which can be found in <em>Luon Highway</em>.</p>\n",
+    "description": "26,643 $L Wind Caps are dropped by Spiny Cones , and Clear Feathers are dropped by Stinger Bugs . Both of which can be found in Luon Highway ."
+  },
+  {
+    "slug": "power-sword",
+    "name": "Power Sword",
+    "result": "Lorimar Iron",
+    "ingredients": [
+      {
+        "name": "Firestone",
+        "qty": 1
+      },
+      {
+        "name": "Windstone",
+        "qty": 1
+      },
+      {
+        "name": "Flat Seed",
+        "qty": 1
+      },
+      {
+        "name": "Bell Grapes",
+        "qty": 1
+      },
+      {
+        "name": "Flat Seed",
+        "qty": 1
+      },
+      {
+        "name": "Holy Water",
+        "qty": 4
+      }
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "ultimate-pendant",
+    "name": "Ultra Pendant",
+    "result": "Emerald",
+    "ingredients": [
+      {
+        "name": "Shade Silver",
+        "qty": 1
+      },
+      {
+        "name": "Aura Silver",
+        "qty": 1
+      },
+      {
+        "name": "Gnome Silver",
+        "qty": 1
+      },
+      {
+        "name": "Wisp Silver",
+        "qty": 1
+      },
+      {
+        "name": "Undine Silver",
+        "qty": 1
+      },
+      {
+        "name": "Moth Wing",
+        "qty": 1
+      },
+      {
+        "name": "Gnome Silver",
+        "qty": 1
+      },
+      {
+        "name": "Moth Wing",
+        "qty": 1
+      },
+      {
+        "name": "Chaos Crystal",
+        "qty": 1
+      },
+      {
+        "name": "Jinn Silver",
+        "qty": 1
+      },
+      {
+        "name": "Moth Wing",
+        "qty": 1
+      },
+      {
+        "name": "Sala Silver",
+        "qty": 1
+      },
+      {
+        "name": "Moth Wing",
+        "qty": 1
+      },
+      {
+        "name": "Any Seed",
+        "qty": 1
+      },
+      {
+        "name": "Sulfur",
+        "qty": 2
+      },
+      {
+        "name": "Card-Item (e.g. Lilipods)",
+        "qty": 1
+      },
+      {
+        "name": "Wicked Eye",
+        "qty": 2
+      },
+      {
+        "name": "Virgin's(Damsel's) Sigh",
+        "qty": 1
+      },
+      {
+        "name": "Pine o' Clock",
+        "qty": 1
+      },
+      {
+        "name": "Stinky Breath",
+        "qty": 1
+      },
+      {
+        "name": "Angry Eye",
+        "qty": 1
+      },
+      {
+        "name": "Squalphin",
+        "qty": 1
+      },
+      {
+        "name": "Fishy Fruit",
+        "qty": 1
+      },
+      {
+        "name": "Ghost's Howl",
+        "qty": 1
+      },
+      {
+        "name": "Blackened Bat",
+        "qty": 1
+      },
+      {
+        "name": "Zombie Claw",
+        "qty": 1
+      },
+      {
+        "name": "Spiny Seed",
+        "qty": 1
+      },
+      {
+        "name": "Ghost's Howl",
+        "qty": 1
+      },
+      {
+        "name": "Dragon Blood",
+        "qty": 15
+      },
+      {
+        "name": "Moth Wing",
+        "qty": 1
+      }
+    ],
+    "html": "",
+    "description": ""
+  }
+]

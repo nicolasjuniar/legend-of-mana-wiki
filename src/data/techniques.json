@@ -1,0 +1,1603 @@
+[
+  {
+    "slug": "1h-axe",
+    "name": "1H Axe",
+    "image": "/img/encyclopedias/weapons/1h-axe.png",
+    "techniques": [
+      {
+        "name": "Deep Slice",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Axe Bomb",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Tornado",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Electronic Yo-Yo",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Retribution",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Bird of Prey",
+        "cost": 1,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Salmon Upstream",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Rising Sun",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Cutting Pine",
+        "cost": 3,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Axe Bomber",
+        "cost": 3,
+        "prerequisites": [
+          "Evade",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Black Wings",
+        "cost": 2,
+        "prerequisites": [
+          "Toss",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Boulder",
+        "cost": 4,
+        "prerequisites": [
+          "Dash",
+          "Back-Flip",
+          "Tackle"
+        ]
+      },
+      {
+        "name": "Orbiting Blades",
+        "cost": 1,
+        "prerequisites": [
+          "Spin",
+          "Defensive",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Cross Strike",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "True Strike",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Somersault",
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Dynamite X",
+        "cost": 3,
+        "prerequisites": [
+          "Jump",
+          "Crouch",
+          "Cheer"
+        ]
+      },
+      {
+        "name": "Time Burst",
+        "cost": 3,
+        "prerequisites": [
+          "Push",
+          "Spin",
+          "Evade"
+        ]
+      },
+      {
+        "name": "Karma",
+        "cost": 4,
+        "prerequisites": [
+          "Cheer",
+          "High-Jump",
+          "Evade",
+          "Counterstrike"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "1h-sword",
+    "name": "1H Sword",
+    "image": "/img/encyclopedias/weapons/1h-sword.png",
+    "techniques": [
+      {
+        "name": "Iai Strike",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Cutting Bamboo",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Maelstrom",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Rising Sun",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Triple Tiger",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Blade Launcher",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Cutting Pine",
+        "cost": 3,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Bird of Prey",
+        "cost": 1,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Corkscrew",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Cross Strike",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Tiger Claw",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault",
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Clean Sweep",
+        "cost": 2,
+        "prerequisites": [
+          "Slide",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Dragon's Tail",
+        "cost": 2,
+        "prerequisites": [
+          "Tackle",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Orbiting Blades",
+        "cost": 1,
+        "prerequisites": [
+          "Spin",
+          "Defensive Lunge"
+        ]
+      },
+      {
+        "name": "Motion of Truth",
+        "cost": 3,
+        "prerequisites": [
+          "Tackle",
+          "Moonsault",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Smashing Blade",
+        "cost": 3,
+        "prerequisites": [
+          "Push",
+          "Whirl",
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Invisible Death",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "Lunge",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Dynamite X",
+        "cost": 3,
+        "prerequisites": [
+          "Jump",
+          "Crouch",
+          "Cheer"
+        ]
+      },
+      {
+        "name": "Terminal Velocity",
+        "cost": 4,
+        "prerequisites": [
+          "Whirl",
+          "Back-Flip",
+          "Spin",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Golden Dragon",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Evade",
+          "Crouch",
+          "High-Jump"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "2h-axe",
+    "name": "2H Axe",
+    "image": "/img/encyclopedias/weapons/2h-axe.png",
+    "techniques": [
+      {
+        "name": "Sideswipe",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Rising Claw",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Flying Sawblades",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Rolling Throw",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Blurred Axe",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Rising Crush",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Spiral Wave",
+        "cost": 1,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Impulse",
+        "cost": 1,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Divine Right",
+        "cost": 3,
+        "prerequisites": [
+          "Push",
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Snowfall",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Spinning Hawk",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Flip",
+          "Flip-Kick"
+        ]
+      },
+      {
+        "name": "Tidal Wave",
+        "cost": 1,
+        "prerequisites": [
+          "Evade",
+          "Defensive Lunge"
+        ]
+      },
+      {
+        "name": "Splashblade",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Angelic Lumberjack",
+        "cost": 3,
+        "prerequisites": [
+          "Somersault",
+          "Moonsault",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Buzzsaw of Doom",
+        "cost": 3,
+        "prerequisites": [
+          "Double-Jump",
+          "Somersault",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Spikestrike",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Slide",
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Sparkling Rampage",
+        "cost": 4,
+        "prerequisites": [
+          "High-Jump",
+          "Spin",
+          "Tackle",
+          "Retreat*"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "2h-sword",
+    "name": "2H Sword",
+    "image": "/img/encyclopedias/weapons/2h-sword.png",
+    "techniques": [
+      {
+        "name": "Lunging Arc",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Rising Crush",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Spiral Wave",
+        "cost": 1,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Shish Kebob",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Impulse",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Shield Breaker",
+        "cost": 1,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Windslasher",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Windwalker",
+        "cost": 2,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Splashblade",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Rain of Blood",
+        "cost": 2,
+        "prerequisites": [
+          "Toss",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Bring It On",
+        "cost": 3,
+        "prerequisites": [
+          "Taunt",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Marble Stream",
+        "cost": 2,
+        "prerequisites": [
+          "Evade",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Skullsplitter",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Jump"
+        ]
+      },
+      {
+        "name": "Beautiful Three",
+        "cost": 3,
+        "prerequisites": [
+          "Tackle",
+          "Back-Flip",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Quakebringer",
+        "cost": 3,
+        "prerequisites": [
+          "Cheer",
+          "Moonsault",
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Triple Offense",
+        "cost": 3,
+        "prerequisites": [
+          "Evade",
+          "Somersault",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Deep Swing",
+        "cost": 4,
+        "prerequisites": [
+          "Crouch",
+          "Defend",
+          "Counterattack",
+          "Counterstrike"
+        ]
+      },
+      {
+        "name": "Raging Pain",
+        "cost": 4,
+        "prerequisites": [
+          "Evade",
+          "Flip-Kick",
+          "Jump",
+          "Taunt"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "bow",
+    "name": "Bow",
+    "image": "/img/encyclopedias/weapons/bow.png",
+    "techniques": [
+      {
+        "name": "Trueshot",
+        "cost": 1,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Forward Artillery",
+        "cost": 1,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Spinshot",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Needle Shower",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Tri-Shot",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Trickshot",
+        "cost": 3,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Hypershot",
+        "cost": 2,
+        "prerequisites": [
+          "Toss"
+        ]
+      },
+      {
+        "name": "Change-Up",
+        "cost": 2,
+        "prerequisites": [
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Backshot",
+        "cost": 2,
+        "prerequisites": [
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Flying Swallows",
+        "cost": 2,
+        "prerequisites": [
+          "Tackle",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Rain of Death",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Sureshot",
+        "cost": 3,
+        "prerequisites": [
+          "Flip-Kick",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Carpet Bomber",
+        "cost": 2,
+        "prerequisites": [
+          "Evade",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Mastershot",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Back-Flip",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Wildshot",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "Back-Roll",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Main Gun",
+        "cost": 4,
+        "prerequisites": [
+          "Evade",
+          "Lunge",
+          "Counterattack",
+          "Retreat*"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "flail",
+    "name": "Flail",
+    "image": "/img/encyclopedias/weapons/flail.png",
+    "techniques": [
+      {
+        "name": "Dragon Teeth",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Setting Sun",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Pheonix Wings",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Chinsplitter",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Drunken Monkey",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Twilight",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Psyclone",
+        "cost": 1,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Double Dragon",
+        "cost": 3,
+        "prerequisites": [
+          "Moonsault",
+          "Evade"
+        ]
+      },
+      {
+        "name": "Back Slasher",
+        "cost": 2,
+        "prerequisites": [
+          "Whirl",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Enter the Tiger",
+        "cost": 2,
+        "prerequisites": [
+          "Slide",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Avalanche",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Puppet",
+        "cost": 2,
+        "prerequisites": [
+          "Cheer",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Challenger",
+        "cost": 3,
+        "prerequisites": [
+          "Tackle",
+          "Taunt",
+          "Counterattack"
+        ]
+      },
+      {
+        "name": "Demon's Howl",
+        "cost": 3,
+        "prerequisites": [
+          "Flip-Kick",
+          "High-Jump",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Extreme Conditions",
+        "cost": 3,
+        "prerequisites": [
+          "Evade",
+          "Tackle",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Looking Glass",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Taunt",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Malevolence",
+        "cost": 3,
+        "prerequisites": [
+          "Crouch",
+          "Evade",
+          "Jump",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "White Tiger",
+        "cost": 4,
+        "prerequisites": [
+          "Defensive Lunge",
+          "Grapple",
+          "Evade",
+          "Spin"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "glove",
+    "name": "Glove",
+    "image": "/img/encyclopedias/weapons/glove.png",
+    "techniques": [
+      {
+        "name": "Bloody Knuckles",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Lightning Kick",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Whirlwind Kick",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Jawbreaker",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Rolling Slam",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Flip-Thrust",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Moonsault Stomp",
+        "cost": 2,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Giant Swing",
+        "cost": 2,
+        "prerequisites": [
+          "Grapple",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Tiger Driver 91",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Northern Lights",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "Jump"
+        ]
+      },
+      {
+        "name": "Mental Barrier",
+        "cost": 2,
+        "prerequisites": [
+          "Counterattack",
+          "Counterstrike"
+        ]
+      },
+      {
+        "name": "Sparkly Feet",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Evade",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Cough Drop",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "High-Jump",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "FistoftheNorseStar",
+        "cost": 3,
+        "prerequisites": [
+          "Lunge",
+          "Grapple",
+          "Evade"
+        ]
+      },
+      {
+        "name": "Flips of Thunder",
+        "cost": 3,
+        "prerequisites": [
+          "Back-Roll",
+          "Back-Flip",
+          "Back-Kick"
+        ]
+      },
+      {
+        "name": "Power Combo",
+        "cost": 3,
+        "prerequisites": [
+          "Grapple",
+          "Lunge",
+          "Bash*",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Gravity Drop",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Crouch",
+          "High-Jump",
+          "Grapple"
+        ]
+      },
+      {
+        "name": "Earthquake",
+        "cost": 4,
+        "prerequisites": [
+          "Back-Roll",
+          "Back-Flip",
+          "Moonsault",
+          "Crouch"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "hammer",
+    "name": "Hammer",
+    "image": "/img/encyclopedias/weapons/hammer.png",
+    "techniques": [
+      {
+        "name": "Super Slugger",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Big Bang",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Blammo",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Mole-Hunting",
+        "cost": 1,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Ground Zero",
+        "cost": 1,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Rising Crush",
+        "cost": 2,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Windwalker",
+        "cost": 2,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Retribution",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Blazing Hammer",
+        "cost": 3,
+        "prerequisites": [
+          "Tackle",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Double Impact",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault",
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Thor's Hammer",
+        "cost": 2,
+        "prerequisites": [
+          "Toss",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Skullsplitter",
+        "cost": 2,
+        "prerequisites": [
+          "Whirl",
+          "Jump"
+        ]
+      },
+      {
+        "name": "Tidal Wave",
+        "cost": 1,
+        "prerequisites": [
+          "Evade",
+          "Defensive Lunge"
+        ]
+      },
+      {
+        "name": "Ultra Slugger",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Lunge",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Intervention",
+        "cost": 3,
+        "prerequisites": [
+          "Double-Jump",
+          "Spin",
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Volcano",
+        "cost": 3,
+        "prerequisites": [
+          "Crouch",
+          "Cheer",
+          "Jump"
+        ]
+      },
+      {
+        "name": "Pearly Gates",
+        "cost": 4,
+        "prerequisites": [
+          "Toss",
+          "Lunge",
+          "Spin",
+          "Retreat*"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "knife",
+    "name": "Knife",
+    "image": "/img/encyclopedias/weapons/knife.png",
+    "techniques": [
+      {
+        "name": "Admonition",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Rising Eagle",
+        "cost": 1,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Vortex of Death",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Vapor Blade",
+        "cost": 1,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Sonic Wave",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Roll"
+        ]
+      },
+      {
+        "name": "Rising Dragon",
+        "cost": 1,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Crescent Moon",
+        "cost": 1,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Eclipse",
+        "cost": 1,
+        "prerequisites": [
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Backstab",
+        "cost": 2,
+        "prerequisites": [
+          "Slide",
+          "Double-Jump"
+        ]
+      },
+      {
+        "name": "Puppet",
+        "cost": 2,
+        "prerequisites": [
+          "Retreat*",
+          "Cheer"
+        ]
+      },
+      {
+        "name": "Cobra Fang",
+        "cost": 2,
+        "prerequisites": [
+          "Push",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Ninja Drop",
+        "cost": 2,
+        "prerequisites": [
+          "Grapple",
+          "Push"
+        ]
+      },
+      {
+        "name": "Pouncing Cat",
+        "cost": 3,
+        "prerequisites": [
+          "Back-Roll",
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Back Slasher",
+        "cost": 2,
+        "prerequisites": [
+          "Whirl",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Reaping the Mist",
+        "cost": 3,
+        "prerequisites": [
+          "Back-Roll",
+          "Back-Flip",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Dark Assassins",
+        "cost": 1,
+        "prerequisites": [
+          "Evade",
+          "Spin",
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Dance of Roses",
+        "cost": 3,
+        "prerequisites": [
+          "Defensive Lunge",
+          "Evade",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Looking Glass",
+        "cost": 3,
+        "prerequisites": [
+          "Whirl",
+          "Bash*",
+          "Taunt"
+        ]
+      },
+      {
+        "name": "Aerial Reaver",
+        "cost": 4,
+        "prerequisites": [
+          "Flip-Kick",
+          "Spin",
+          "Crouch",
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Phoenix",
+        "cost": 3,
+        "prerequisites": [
+          "Cheer",
+          "Evade",
+          "Double-Jump",
+          "Defensive Lunge"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "spear",
+    "name": "Spear",
+    "image": "/img/encyclopedias/weapons/spear.png",
+    "techniques": [
+      {
+        "name": "Lancer",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Mighty Javelin",
+        "cost": 1,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Twister",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Dragon's Bite",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Furious Copter",
+        "cost": 1,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Nebulous Saucer",
+        "cost": 2,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Lancenator",
+        "cost": 2,
+        "prerequisites": [
+          "Tackle",
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Cyclone Racer",
+        "cost": 2,
+        "prerequisites": [
+          "Spin",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Rewind",
+        "cost": 2,
+        "prerequisites": [
+          "Back-Roll",
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Fool's Play",
+        "cost": 3,
+        "prerequisites": [
+          "Toss",
+          "Evade"
+        ]
+      },
+      {
+        "name": "Holy Light",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump",
+          "Somersault"
+        ]
+      },
+      {
+        "name": "Triple Supremacy",
+        "cost": 3,
+        "prerequisites": [
+          "Lunge",
+          "Crouch",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Deadly Branding",
+        "cost": 3,
+        "prerequisites": [
+          "Taunt",
+          "Slide",
+          "Bash*"
+        ]
+      },
+      {
+        "name": "Chrome Ray",
+        "cost": 3,
+        "prerequisites": [
+          "Back-Roll",
+          "Defensive Lunge",
+          "Grapple"
+        ]
+      },
+      {
+        "name": "Raging Fury",
+        "cost": 3,
+        "prerequisites": [
+          "Tackle",
+          "Evade",
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Lo and Behold",
+        "cost": 4,
+        "prerequisites": [
+          "Crouch",
+          "Moonsault",
+          "Double-Jump",
+          "Spin"
+        ]
+      },
+      {
+        "name": "Blue Dragon",
+        "cost": 3,
+        "prerequisites": [
+          "Evade",
+          "Spin",
+          "Defensive Lunge",
+          "Retreat*"
+        ]
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "staff",
+    "name": "Staff",
+    "image": "/img/encyclopedias/weapons/staff.png",
+    "techniques": [
+      {
+        "name": "Gust",
+        "cost": 2,
+        "prerequisites": [
+          "Lunge"
+        ]
+      },
+      {
+        "name": "Paint it Black",
+        "cost": 2,
+        "prerequisites": [
+          "Jump"
+        ]
+      },
+      {
+        "name": "Aftershock",
+        "cost": 1,
+        "prerequisites": [
+          "Spin"
+        ]
+      },
+      {
+        "name": "Golden Pyres",
+        "cost": 1,
+        "prerequisites": [
+          "Crouch"
+        ]
+      },
+      {
+        "name": "Bubbles",
+        "cost": 2,
+        "prerequisites": [
+          "High-Jump"
+        ]
+      },
+      {
+        "name": "Blaze",
+        "cost": 2,
+        "prerequisites": [
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Halo",
+        "cost": 1,
+        "prerequisites": [
+          "Evade"
+        ]
+      },
+      {
+        "name": "Purgatory",
+        "cost": 2,
+        "prerequisites": [
+          "Tackle",
+          "Cheer"
+        ]
+      },
+      {
+        "name": "Flower of Gold",
+        "cost": 2,
+        "prerequisites": [
+          "Evade",
+          "Retreat*"
+        ]
+      },
+      {
+        "name": "Fire and Ice",
+        "cost": 2,
+        "prerequisites": [
+          "Somersault",
+          "Back-Flip"
+        ]
+      },
+      {
+        "name": "Gates of the Fall",
+        "cost": 2,
+        "prerequisites": [
+          "Spin",
+          "Moonsault"
+        ]
+      },
+      {
+        "name": "Song of the Spirits",
+        "cost": 3,
+        "prerequisites": [
+          "Spin",
+          "Evade",
+          "Taunt"
+        ]
+      }
+    ],
+    "html": ""
+  }
+]

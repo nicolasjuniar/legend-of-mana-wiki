@@ -1,0 +1,245 @@
+[
+  {
+    "slug": "bejeweled-city",
+    "name": "Bejeweled City",
+    "artifact": "Jumi's Staff",
+    "image": "/img/walkthrough/maps/bejeweled-city.png",
+    "thumb": "/img/walkthrough/maps/bejeweled-city.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "bone-fortress",
+    "name": "Bone Fortress",
+    "artifact": "Dragon Bone",
+    "image": "/img/walkthrough/maps/bone-fortress.png",
+    "thumb": "/img/walkthrough/maps/bone-fortress.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "domina",
+    "name": "Domina",
+    "artifact": "Colorblocks",
+    "image": "/img/walkthrough/maps/domina.png",
+    "thumb": "/img/walkthrough/maps/domina.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "duma-desert",
+    "name": "Duma Desert",
+    "artifact": "Sand Rose",
+    "image": "/img/walkthrough/maps/duma-desert.png",
+    "thumb": "/img/walkthrough/maps/duma-desert.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "fieg-snowfields",
+    "name": "Fieg Snowfields",
+    "artifact": "Frozen Heart",
+    "image": "/img/walkthrough/maps/fieg-snowfields.png",
+    "thumb": "/img/walkthrough/maps/fieg-snowfields.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "gato-grottoes",
+    "name": "Gato Grottoes",
+    "artifact": "Flame",
+    "image": "/img/walkthrough/maps/gato-grottoes.png",
+    "thumb": "/img/walkthrough/maps/gato-grottoes.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "geo",
+    "name": "Geo",
+    "artifact": "Tome of Magic",
+    "image": "/img/walkthrough/maps/geo.png",
+    "thumb": "/img/walkthrough/maps/geo.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "home",
+    "name": "Home",
+    "artifact": "Mailbox",
+    "image": "/img/walkthrough/maps/home.png",
+    "thumb": "/img/walkthrough/maps/home.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "jungle",
+    "name": "Jungle",
+    "artifact": "Medallion",
+    "image": "/img/walkthrough/maps/jungle.png",
+    "thumb": "/img/walkthrough/maps/jungle.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "junkyard",
+    "name": "Junkyard",
+    "artifact": "Broken Doll",
+    "image": "/img/walkthrough/maps/junkyard.png",
+    "thumb": "/img/walkthrough/maps/junkyard.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "lake-kilma",
+    "name": "Lake Kilma",
+    "artifact": "Stone Eye",
+    "image": "/img/walkthrough/maps/lake-kilma.png",
+    "thumb": "/img/walkthrough/maps/lake-kilma.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "lucemia",
+    "name": "Lucemia",
+    "artifact": "Brooch of Love",
+    "image": "/img/walkthrough/maps/lucemia.png",
+    "thumb": "/img/walkthrough/maps/lucemia.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "lumina",
+    "name": "Lumina",
+    "artifact": "Firefly Lamp",
+    "image": "/img/walkthrough/maps/lumina.png",
+    "thumb": "/img/walkthrough/maps/lumina.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "luon-highway",
+    "name": "Luon Highway",
+    "artifact": "Wheel",
+    "image": "/img/walkthrough/maps/luon-highway.png",
+    "thumb": "/img/walkthrough/maps/luon-highway.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "madora-beach",
+    "name": "Madora Beach",
+    "artifact": "Torch of Coral",
+    "image": "/img/walkthrough/maps/madora-beach.png",
+    "thumb": "/img/walkthrough/maps/madora-beach.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "mekiv-caverns",
+    "name": "Mekiv Caverns",
+    "artifact": "Jade Egg",
+    "image": "/img/walkthrough/maps/mekiv-caverns.png",
+    "thumb": "/img/walkthrough/maps/mekiv-caverns.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "mindas-ruins",
+    "name": "Mindas Ruins",
+    "artifact": "Ancient Tablet",
+    "image": "/img/walkthrough/maps/mindas-ruins.png",
+    "thumb": "/img/walkthrough/maps/mindas-ruins.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "norn-peaks",
+    "name": "Norn Peaks",
+    "artifact": "Skull Lantern",
+    "image": "/img/walkthrough/maps/norn-peaks.png",
+    "thumb": "/img/walkthrough/maps/norn-peaks.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "orchard",
+    "name": "Orchard",
+    "artifact": "Golden Seed",
+    "image": null,
+    "thumb": null,
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "polpota-harbor",
+    "name": "Polpota Harbor",
+    "artifact": "Rusted Anchor",
+    "image": "/img/walkthrough/maps/polpota-harbor.png",
+    "thumb": "/img/walkthrough/maps/polpota-harbor.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "ss-buccaneer",
+    "name": "SS Buccaneer",
+    "artifact": "Pirate's Hook",
+    "image": "/img/walkthrough/maps/ss-buccaneer.png",
+    "thumb": "/img/walkthrough/maps/ss-buccaneer.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "the-flames",
+    "name": "The Flames",
+    "artifact": "Underworld",
+    "image": "/img/walkthrough/maps/the-flames.png",
+    "thumb": "/img/walkthrough/maps/the-flames.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "tower-of-leires",
+    "name": "Tower of Leires",
+    "artifact": "Moon's Mirror",
+    "image": "/img/walkthrough/maps/tower-of-leires.png",
+    "thumb": "/img/walkthrough/maps/tower-of-leires.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "tree-of-mana",
+    "name": "Tree of Mana",
+    "artifact": "Sword of Mana",
+    "image": "/img/walkthrough/maps/tree-of-mana.png",
+    "thumb": "/img/walkthrough/maps/tree-of-mana.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "ulkan-mines",
+    "name": "Ulkan Mines",
+    "artifact": "Bottled Spirit",
+    "image": "/img/walkthrough/maps/ulkan-mines.png",
+    "thumb": "/img/walkthrough/maps/ulkan-mines.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "underworld",
+    "name": "Underworld",
+    "artifact": "Trembling Spoon",
+    "image": "/img/walkthrough/maps/underworld.png",
+    "thumb": "/img/walkthrough/maps/underworld.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "white-forest",
+    "name": "White Forest",
+    "artifact": "Green Cane",
+    "image": "/img/walkthrough/maps/white-forest.png",
+    "thumb": "/img/walkthrough/maps/white-forest.png",
+    "html": "",
+    "description": ""
+  }
+]

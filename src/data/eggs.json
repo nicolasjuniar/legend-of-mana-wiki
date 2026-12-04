@@ -1,0 +1,93 @@
+[
+  {
+    "slug": "aerial",
+    "name": "Aerial",
+    "image": "/img/encyclopedias/monsters-pets/egg-aerial.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "aquatic",
+    "name": "Aquatic",
+    "image": "/img/encyclopedias/monsters-pets/egg-aquatic.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "arthropod",
+    "name": "Arthropod",
+    "image": "/img/encyclopedias/monsters-pets/egg-arthropod.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "beast",
+    "name": "Beast",
+    "image": "/img/encyclopedias/monsters-pets/egg-beast.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "demi-human",
+    "name": "Demi-Human",
+    "image": "/img/encyclopedias/monsters-pets/egg-demi-human.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "demonic",
+    "name": "Demonic",
+    "image": "/img/encyclopedias/monsters-pets/egg-demonic.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "dragon",
+    "name": "Dragon",
+    "image": "/img/encyclopedias/monsters-pets/egg-dragon.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "morph",
+    "name": "Morph",
+    "image": "/img/encyclopedias/monsters-pets/egg-morph.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "oddity",
+    "name": "Oddity",
+    "image": "/img/encyclopedias/monsters-pets/egg-oddity.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "plant",
+    "name": "Plant",
+    "image": "/img/encyclopedias/monsters-pets/egg-plant.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "poltergeist",
+    "name": "Poltergeist",
+    "image": "/img/encyclopedias/monsters-pets/egg-poltergeist.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "reptile",
+    "name": "Reptile",
+    "image": "/img/encyclopedias/monsters-pets/egg-reptile.png",
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "undead",
+    "name": "Undead",
+    "image": "/img/encyclopedias/monsters-pets/egg-undead.png",
+    "html": "",
+    "description": ""
+  }
+]

@@ -1,0 +1,1037 @@
+[
+  {
+    "slug": "1h-axe",
+    "group": "weapons",
+    "name": "1H Axe",
+    "image": "/img/encyclopedias/weapons/1h-axe.png",
+    "items": [
+      {
+        "name": "Black Elk",
+        "base": "Obsidian",
+        "power": 26,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      },
+      {
+        "name": "Silver Crane",
+        "base": "WendelSilver",
+        "power": 30,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      },
+      {
+        "name": "Snow Deer",
+        "base": "IshePlatinum",
+        "power": 40,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "1h-sword",
+    "group": "weapons",
+    "name": "1H Sword",
+    "image": "/img/encyclopedias/weapons/1h-sword.png",
+    "items": [
+      {
+        "name": "Dragonsbane",
+        "base": "DragonSkin",
+        "power": 25,
+        "acquire": {
+          "monster": [
+            "Dark Stalker"
+          ]
+        }
+      },
+      {
+        "name": "Durandal",
+        "base": "VizelGold",
+        "power": 40,
+        "acquire": {
+          "monster": [
+            "Dark Stalker"
+          ]
+        }
+      },
+      {
+        "name": "Levatine",
+        "base": "Obsidian",
+        "power": 26,
+        "acquire": {
+          "monster": [
+            "Dark Stalker",
+            "Moldy Goo"
+          ]
+        }
+      },
+      {
+        "name": "Ragnarok",
+        "base": "AltenaAlloy",
+        "power": 50,
+        "acquire": {
+          "monster": [
+            "Dark Stalker"
+          ]
+        }
+      },
+      {
+        "name": "Sword of Fate",
+        "base": "IshePlatinum",
+        "power": 40,
+        "acquire": {
+          "info": "Choose Pearl as your companion during \"Teardrop Crystal,\" then speak with Elazul"
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "2h-axe",
+    "group": "weapons",
+    "name": "2H Axe",
+    "image": "/img/encyclopedias/weapons/2h-axe.png",
+    "items": [
+      {
+        "name": "Earthsplitter",
+        "base": "LorantSilver",
+        "power": 31,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      },
+      {
+        "name": "Langseax",
+        "base": "Ivory",
+        "power": 30,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      },
+      {
+        "name": "Sweet Revenge",
+        "base": "NemesisRock",
+        "power": 59,
+        "acquire": {
+          "monster": [
+            "Goblin"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "2h-sword",
+    "group": "weapons",
+    "name": "2H Sword",
+    "image": "/img/encyclopedias/weapons/2h-sword.png",
+    "items": [
+      {
+        "name": "Braveblade",
+        "base": "AnkhRock",
+        "power": 37,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      },
+      {
+        "name": "Doombringer",
+        "base": "AshWood",
+        "power": 31,
+        "acquire": {
+          "monster": [
+            "Dark Stalker"
+          ]
+        }
+      },
+      {
+        "name": "Excalibur",
+        "base": "AltenaAlloy",
+        "power": 62,
+        "acquire": {
+          "monster": [
+            "Moldy Goo"
+          ]
+        }
+      },
+      {
+        "name": "Heishishorin",
+        "base": "AltenaAlloy",
+        "power": 62,
+        "acquire": {
+          "info": "Defeat Doombringer II with a \"SaGa Frontier 2\" saved game on your Memory Card"
+        }
+      },
+      {
+        "name": "Murasama Blade",
+        "base": "AltenaAlloy",
+        "power": 62,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "bow",
+    "group": "weapons",
+    "name": "Bow",
+    "image": "/img/encyclopedias/weapons/bow.png",
+    "items": [
+      {
+        "name": "Archenon",
+        "base": "BaobabWood",
+        "power": 13,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      },
+      {
+        "name": "ElderBow 1",
+        "base": "OakWood",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      },
+      {
+        "name": "ElderBow 2",
+        "base": "HollyWood",
+        "power": 10,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      },
+      {
+        "name": "Sacred Bow",
+        "base": "DiorWood",
+        "power": 33,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      },
+      {
+        "name": "Sidewinder",
+        "base": "EbonyWood",
+        "power": 16,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      },
+      {
+        "name": "Waveruck",
+        "base": "MapleWood",
+        "power": 23,
+        "acquire": {
+          "monster": [
+            "Chobin Hood"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "flail",
+    "group": "weapons",
+    "name": "Flail",
+    "image": "/img/encyclopedias/weapons/flail.png",
+    "items": [
+      {
+        "name": "Divine Flail",
+        "base": "Gaeus'sTears",
+        "power": 44,
+        "acquire": {
+          "monster": [
+            "Springball"
+          ]
+        }
+      },
+      {
+        "name": "Gigas Flail",
+        "base": "MaiaLead",
+        "power": 22,
+        "acquire": {
+          "monster": [
+            "Springball"
+          ]
+        }
+      },
+      {
+        "name": "Juggernaut",
+        "base": "Ivory",
+        "power": 20,
+        "acquire": {
+          "monster": [
+            "Springball"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "glove",
+    "group": "weapons",
+    "name": "Glove",
+    "image": "/img/encyclopedias/weapons/glove.png",
+    "items": [
+      {
+        "name": "Gigas Glove",
+        "base": "CentaurHide",
+        "power": 18,
+        "acquire": {
+          "monster": [
+            "Narcissos",
+            "Molebear"
+          ]
+        }
+      },
+      {
+        "name": "Holy Glove",
+        "base": "DragonSkin",
+        "power": 32,
+        "acquire": {
+          "monster": [
+            "Narcissos"
+          ]
+        }
+      },
+      {
+        "name": "Salesman Glove",
+        "base": "AltenaAlloy",
+        "power": 43,
+        "acquire": {
+          "monster": [
+            "Narcissos"
+          ]
+        }
+      },
+      {
+        "name": "Skuldesect",
+        "base": "CursedBone",
+        "power": 30,
+        "acquire": {
+          "monster": [
+            "Narcissos,",
+            "Ape Mummy"
+          ]
+        }
+      },
+      {
+        "name": "Spiral Claw",
+        "base": "TortiseShell",
+        "power": 19,
+        "acquire": {
+          "monster": [
+            "Narcissos",
+            "Ape Mummy"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "hammer",
+    "group": "weapons",
+    "name": "Hammer",
+    "image": "/img/encyclopedias/weapons/hammer.png",
+    "items": [
+      {
+        "name": "Doomhammer",
+        "base": "EbonyWood",
+        "power": 19,
+        "acquire": {
+          "monster": [
+            "Cursed Doll"
+          ]
+        }
+      },
+      {
+        "name": "Judges Gavel",
+        "base": "LorimarIron",
+        "power": 56,
+        "acquire": {
+          "monster": [
+            "Cursed Doll"
+          ]
+        }
+      },
+      {
+        "name": "Peace Maker",
+        "base": "CursedBone",
+        "power": 38,
+        "acquire": {
+          "monster": [
+            "Cursed Doll"
+          ]
+        }
+      },
+      {
+        "name": "Thors Hammer",
+        "base": "PedanStone",
+        "power": 44,
+        "acquire": {
+          "monster": [
+            "Cursed Doll"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "knife",
+    "group": "weapons",
+    "name": "Knife",
+    "image": "/img/encyclopedias/weapons/knife.png",
+    "items": [
+      {
+        "name": "Crimson Glare",
+        "base": "BiellaRock",
+        "power": 58,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      },
+      {
+        "name": "Deathstroke",
+        "base": "CursedBone",
+        "power": 44,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      },
+      {
+        "name": "Orihalcon",
+        "base": "Orihalcon",
+        "power": 34,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      },
+      {
+        "name": "Throatslitter",
+        "base": "SnakeScales",
+        "power": 24,
+        "acquire": {
+          "monster": [
+            "Dainslaif"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "spear",
+    "group": "weapons",
+    "name": "Spear",
+    "image": "/img/encyclopedias/weapons/spear.png",
+    "items": [
+      {
+        "name": "Devils Fork",
+        "base": "AltenaAlloy",
+        "power": 56,
+        "acquire": {
+          "monster": [
+            "Sagahin",
+            "Imp"
+          ]
+        }
+      },
+      {
+        "name": "Fiery Stabber",
+        "base": "MapleWood",
+        "power": 31,
+        "acquire": {
+          "monster": [
+            "Sahagin"
+          ]
+        }
+      },
+      {
+        "name": "Giants Spear",
+        "base": "FossilWood",
+        "power": 36,
+        "acquire": {
+          "monster": [
+            "Sahagin"
+          ]
+        }
+      },
+      {
+        "name": "Stargazer",
+        "base": "VinekRock",
+        "power": 42,
+        "acquire": {
+          "monster": [
+            "Sahagin"
+          ]
+        }
+      },
+      {
+        "name": "True Spear",
+        "base": "Coral",
+        "power": 17,
+        "acquire": {
+          "monster": [
+            "Sahagin",
+            "Imp"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "staff",
+    "group": "weapons",
+    "name": "Staff",
+    "image": "/img/encyclopedias/weapons/staff.png",
+    "items": [
+      {
+        "name": "Caduceus",
+        "base": "EbonyWood",
+        "power": 12,
+        "acquire": {
+          "monster": [
+            "Tomato Man"
+          ]
+        }
+      },
+      {
+        "name": "Cernunnos Rod",
+        "base": "DiorWood",
+        "power": 25,
+        "acquire": {
+          "monster": [
+            "Tomato Man"
+          ]
+        }
+      },
+      {
+        "name": "Gambantein",
+        "base": "BaobabWood",
+        "power": 10,
+        "acquire": {
+          "monster": [
+            "Tomato Man"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "hat",
+    "group": "armor",
+    "name": "Hat",
+    "image": "/img/encyclopedias/armor/hat.png",
+    "items": [
+      {
+        "name": "Ancient Tiara 1",
+        "base": "AltenaFelt",
+        "power": 8,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Ancient Tiara 2",
+        "base": "TuttleRock",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Heros Crown",
+        "base": "VizelGold",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Fierce Face"
+          ]
+        }
+      },
+      {
+        "name": "Jade Band",
+        "base": "JuddHemp",
+        "power": 4,
+        "acquire": {
+          "monster": [
+            "Kid Dragon"
+          ]
+        }
+      },
+      {
+        "name": "Jesters Cap",
+        "base": "MaiaLead",
+        "power": 8,
+        "acquire": {
+          "monster": [
+            "Fierce Face"
+          ]
+        }
+      },
+      {
+        "name": "Milane Crown",
+        "base": "WendelSilver",
+        "power": 2,
+        "acquire": {
+          "monster": [
+            "Fierce Face"
+          ]
+        }
+      },
+      {
+        "name": "Moonrock Tiara",
+        "base": "TuttleRock",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Ruby Band",
+        "base": "JuddHemp",
+        "power": 4,
+        "acquire": {
+          "monster": [
+            "Garuda"
+          ]
+        }
+      },
+      {
+        "name": "Spirit Ribbon",
+        "base": "AltenaFelt",
+        "power": 8,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Vitum Ribbon",
+        "base": "Sultan'sSilk",
+        "power": 3,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Wind Cap",
+        "base": "ToppleCotton",
+        "power": 1,
+        "acquire": {
+          "monster": [
+            "Spiny Cone"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "hauberk",
+    "group": "armor",
+    "name": "Hauberk",
+    "image": "/img/encyclopedias/armor/hauberk.png",
+    "items": [
+      {
+        "name": "Dragons Mail",
+        "base": "DragonScales",
+        "power": 53,
+        "acquire": {
+          "monster": [
+            "Land Dragon"
+          ]
+        }
+      },
+      {
+        "name": "Goddess Mail",
+        "base": "WendelSilver",
+        "power": 19,
+        "acquire": {
+          "monster": [
+            "Polter Box"
+          ]
+        }
+      },
+      {
+        "name": "Heros Armor",
+        "base": "VizelGold",
+        "power": 27,
+        "acquire": {
+          "monster": [
+            "Sand Scorpion"
+          ]
+        }
+      },
+      {
+        "name": "Skeleton Mail",
+        "base": "AnimalBone",
+        "power": 7,
+        "acquire": {
+          "monster": [
+            "Skeleton"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "helm",
+    "group": "armor",
+    "name": "Helm",
+    "image": "/img/encyclopedias/armor/helm.png",
+    "items": [
+      {
+        "name": "Bloody Mask",
+        "base": "Fossil",
+        "power": 18,
+        "acquire": {
+          "monster": [
+            "Fierce Face"
+          ]
+        }
+      },
+      {
+        "name": "Captain's Helm",
+        "base": "Adamantite",
+        "power": 29,
+        "acquire": {
+          "monster": [
+            "Mad Mallard"
+          ]
+        }
+      },
+      {
+        "name": "Dragonsmane",
+        "base": "DragonSkin",
+        "power": 20,
+        "acquire": {
+          "monster": [
+            "Land Dragon"
+          ]
+        }
+      },
+      {
+        "name": "General's Helm",
+        "base": "DragonScales",
+        "power": 28,
+        "acquire": {
+          "monster": [
+            "Mad Mallard"
+          ]
+        }
+      },
+      {
+        "name": "Iron Pot",
+        "base": "GranzSteel",
+        "power": 5,
+        "acquire": {
+          "event": "Niccolo's Business Unusual"
+        }
+      },
+      {
+        "name": "Pegasus Helm",
+        "base": "CentaurHide",
+        "power": 5,
+        "acquire": {
+          "monster": [
+            "Fierce Face"
+          ]
+        }
+      },
+      {
+        "name": "Skull Head",
+        "base": "CursedBone",
+        "power": 13,
+        "acquire": {
+          "monster": [
+            "Skeleton"
+          ]
+        }
+      },
+      {
+        "name": "Soldier's Helm",
+        "base": "AnimalHide",
+        "power": 2,
+        "acquire": {
+          "monster": [
+            "Mad Mallard"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "mantle",
+    "group": "armor",
+    "name": "Mantle",
+    "image": "/img/encyclopedias/armor/mantle.png",
+    "items": [
+      {
+        "name": "Rabite Ear",
+        "base": "AnimalHide",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Rabite"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "pendant",
+    "group": "armor",
+    "name": "Pendant",
+    "image": "/img/encyclopedias/armor/pendant.png",
+    "items": [
+      {
+        "name": "Brisingamen",
+        "base": "VizelGold",
+        "power": 15,
+        "acquire": {
+          "monster": [
+            "Succubus"
+          ]
+        }
+      },
+      {
+        "name": "Destiny Dice",
+        "base": "Ivory",
+        "power": 8,
+        "acquire": {
+          "monster": [
+            "Mad Mallard"
+          ]
+        }
+      },
+      {
+        "name": "Dragon Bone",
+        "base": "CursedBone",
+        "power": 12,
+        "acquire": {
+          "monster": [
+            "Specter"
+          ]
+        }
+      },
+      {
+        "name": "Magic Beads",
+        "base": "LorimarIron",
+        "power": 22,
+        "acquire": {
+          "monster": [
+            "Tomato Man"
+          ]
+        }
+      },
+      {
+        "name": "Ninjas Charm",
+        "base": "ToppleCotton",
+        "power": 6,
+        "acquire": {
+          "monster": [
+            "Mad Mallard"
+          ]
+        }
+      },
+      {
+        "name": "Wishbone",
+        "base": "AnimalBone",
+        "power": 4,
+        "acquire": {
+          "monster": [
+            "Skeleton"
+          ]
+        }
+      },
+      {
+        "name": "Wolf Spirit",
+        "base": "LorantSilver",
+        "power": 9,
+        "acquire": {
+          "monster": [
+            "Howler"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "ring",
+    "group": "armor",
+    "name": "Ring",
+    "image": "/img/encyclopedias/armor/ring.png",
+    "items": [
+      {
+        "name": "Cielmer Ring",
+        "base": "LapisLazuli",
+        "power": 8,
+        "acquire": {
+          "monster": [
+            "Mushboom"
+          ]
+        }
+      },
+      {
+        "name": "Dragons Ring",
+        "base": "DragonScales",
+        "power": 40,
+        "acquire": {
+          "monster": [
+            "Sky Dragon"
+          ]
+        }
+      },
+      {
+        "name": "Draupnir",
+        "base": "VizelGold",
+        "power": 10,
+        "acquire": {
+          "event": "The Nordic Snowfield"
+        }
+      },
+      {
+        "name": "Fastest Wheel",
+        "base": "OakWood",
+        "power": 3,
+        "acquire": {
+          "info": "Visit Polpota Harbor after completing \"Catchin' Lilipeas\" with a \"Chocobo Racing\" saved game on your Memory Card"
+        }
+      },
+      {
+        "name": "Forbidden Ring",
+        "base": "OakWood",
+        "power": 3,
+        "acquire": {
+          "event": "The Wisdom of Gaeus"
+        }
+      },
+      {
+        "name": "Revive Ring",
+        "base": "OakWood",
+        "power": 3,
+        "acquire": {
+          "event": "Pee-Wee Birdie"
+        }
+      }
+    ],
+    "html": ""
+  },
+  {
+    "slug": "robe",
+    "group": "armor",
+    "name": "Robe",
+    "image": "/img/encyclopedias/armor/robe.png",
+    "items": [
+      {
+        "name": "Ancient Robe",
+        "base": "Sultan'sSilk",
+        "power": 7,
+        "acquire": {
+          "monster": [
+            "Tomato Man"
+          ]
+        }
+      },
+      {
+        "name": "Black Robe",
+        "base": "AltenaFelt",
+        "power": 18,
+        "acquire": {
+          "monster": [
+            "Tomato Man",
+            "Specter"
+          ]
+        }
+      },
+      {
+        "name": "Dragons Robe",
+        "base": "DragonSkin",
+        "power": 26,
+        "acquire": {
+          "monster": [
+            "Kid Dragon"
+          ]
+        }
+      },
+      {
+        "name": "Pheonix Robe",
+        "base": "DragonSkin",
+        "power": 26,
+        "acquire": {
+          "monster": [
+            "Garuda"
+          ]
+        }
+      },
+      {
+        "name": "Vestment",
+        "base": "Sultan'sSilk",
+        "power": 7,
+        "acquire": {
+          "monster": [
+            "Specter"
+          ]
+        }
+      }
+    ],
+    "html": ""
+  }
+]

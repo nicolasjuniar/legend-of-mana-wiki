@@ -1,0 +1,749 @@
+[
+  {
+    "slug": "applesocks",
+    "name": "Applesocks",
+    "color": "red",
+    "image": "/img/encyclopedias/produce/applesocks.png",
+    "stats": {
+      "Charm": "+1",
+      "Skill": "+2"
+    },
+    "personality": {
+      "Calm": "+2",
+      "Indecisive": "+2"
+    },
+    "seeds": {
+      "Spiny + Crooked": "6.25",
+      "Spiny + Flat": "4.69",
+      "Flat + Spiny/Crooked": "3.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "apricat",
+    "name": "Apricat",
+    "color": "red",
+    "image": "/img/encyclopedias/produce/apricat.png",
+    "stats": {
+      "Defense": "+1"
+    },
+    "personality": {
+      "Calm": "+1"
+    },
+    "seeds": {
+      "Crooked + Crooked": "56.25",
+      "Crooked + Flat/Small/Long": "28.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "bellgrapes",
+    "name": "Bellgrapes",
+    "color": "purple",
+    "image": "/img/encyclopedias/produce/bellgrapes.png",
+    "stats": {
+      "Magic": "+2",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Scheming": "+2"
+    },
+    "seeds": {
+      "Spiny + Long": "3.91",
+      "Spiny + Round/Crooked": "3.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "boarmelon",
+    "name": "Boarmelon",
+    "color": "green",
+    "image": "/img/encyclopedias/produce/boarmelon.png",
+    "stats": {
+      "Power": "+1",
+      "Skill": "+1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Lonely": "+1"
+    },
+    "seeds": {
+      "Spiny + Big": "16.8",
+      "Round + Oblong": "6.25"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "bumpkin",
+    "name": "Bumpkin",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/bumpkin.png",
+    "stats": {
+      "Power": "+1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Aggressive": "+1",
+      "Arrogant": "+1",
+      "Scheming": "+1",
+      "Lazy": "+1"
+    },
+    "seeds": {
+      "Oblong + Crooked": "18.75",
+      "Small + Small": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "cabbadillo",
+    "name": "Cabbadillo",
+    "color": "green",
+    "image": "/img/encyclopedias/produce/cabbadillo.png",
+    "stats": {
+      "Charm": "-1",
+      "Defense": "+1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Friendly": "+2",
+      "Lonely": "+2"
+    },
+    "seeds": {
+      "Round + Oblong": "56.25",
+      "Big + Big": "36.33",
+      "Big + Round": "28.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "cherry-bombs",
+    "name": "Cherry Bombs",
+    "color": "purple",
+    "image": "/img/encyclopedias/produce/cherry-bombs.png",
+    "stats": {
+      "HP": "+1"
+    },
+    "personality": {
+      "Friendly": "+1"
+    },
+    "seeds": {
+      "Round + Crooked": "18.75",
+      "Long + Long": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "citrisquid",
+    "name": "Citrisquid",
+    "color": "yellow",
+    "image": "/img/encyclopedias/produce/citrisquid.png",
+    "stats": {
+      "Magic": "+1"
+    },
+    "personality": {
+      "Scheming": "+1"
+    },
+    "seeds": {
+      "Oblong + Oblong": "56.25",
+      "Oblong + Flat/Small": "28.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "conchurnip",
+    "name": "Conchurnip",
+    "color": "white",
+    "image": "/img/encyclopedias/produce/conchurnip.png",
+    "stats": {
+      "Defense": "+1",
+      "HP": "-1",
+      "Power": "+1"
+    },
+    "personality": {
+      "Aggressive": "+1",
+      "Arrogant": "+1"
+    },
+    "seeds": {
+      "Flat + Flat": "4.69",
+      "Flat + Small/Long": "2.34",
+      "Small + Long": "1.17"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "cornflower",
+    "name": "Cornflower",
+    "color": "yellow",
+    "image": "/img/encyclopedias/produce/cornflower.png",
+    "stats": {
+      "Charm": "+1",
+      "Magic": "+1"
+    },
+    "personality": {
+      "Aggressive": "+1"
+    },
+    "seeds": {
+      "Oblong + Flat": "37.5",
+      "Oblong + Oblong": "18.75"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "dialaurel",
+    "name": "Dialaurel",
+    "color": "green",
+    "image": "/img/encyclopedias/produce/dialaurel.png",
+    "stats": {
+      "Power": "+2"
+    },
+    "personality": {
+      "Aggressive": "+2"
+    },
+    "seeds": {
+      "Spiny + Big": "3.91",
+      "Spiny + Round/Oblong": "3.13",
+      "Flat + Big": "0.78"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "diceberry",
+    "name": "Diceberry",
+    "color": "red",
+    "image": "/img/encyclopedias/produce/diceberry.png",
+    "stats": {
+      "Power": "+1"
+    },
+    "personality": {
+      "Aggressive": "+1"
+    },
+    "seeds": {
+      "Crooked + Crooked": "18.75"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "fishy-fruit",
+    "name": "Fishy Fruit",
+    "color": "yellow",
+    "image": "/img/encyclopedias/produce/fishy-fruit.png",
+    "stats": {
+      "Charm": "+1",
+      "HP": "-1",
+      "Magic": "+1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Scheming": "-1"
+    },
+    "seeds": {
+      "Oblong + Spiny": "25",
+      "Oblong + Flat": "21.88",
+      "Oblong + Oblong": "6.25"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "garlicrown",
+    "name": "Garlicrown",
+    "color": "white",
+    "image": "/img/encyclopedias/produce/garlicrown.png",
+    "stats": {
+      "Charm": "+1"
+    },
+    "personality": {
+      "Arrogant": "-1"
+    },
+    "seeds": {
+      "Flat + Flat": "14.06",
+      "Flat + Small": "7.03",
+      "Small + Small": "3.52"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "gold-clover",
+    "name": "Gold Clover",
+    "color": "blue",
+    "image": "/img/encyclopedias/produce/gold-clover.png",
+    "stats": {
+      "Luck": "+2",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Friendly": "+2",
+      "Scheming": "-2"
+    },
+    "seeds": {
+      "Spiny + Round": "6.25",
+      "Flat + Round": "3.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "heart-mint",
+    "name": "Heart Mint",
+    "color": "blue",
+    "image": "/img/encyclopedias/produce/heart-mint.png",
+    "stats": {
+      "Charm": "+1"
+    },
+    "personality": {
+      "Lazy": "-1"
+    },
+    "seeds": {
+      "Round + Round": "56.25",
+      "Round + Big/Long": "28.13",
+      "Big + Big": "14.06"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "honey-onion",
+    "name": "Honey Onion",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/honey-onion.png",
+    "stats": {
+      "HP": "+1",
+      "Power": "-1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Indecisive": "+1"
+    },
+    "seeds": {
+      "Spiny + Small": "15.63",
+      "Spiny + Oblong/Crooked": "12.5",
+      "Oblong + Crooked": "6.25"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "lilipods",
+    "name": "Lilipods",
+    "color": "purple",
+    "image": "/img/encyclopedias/produce/lilipods.png",
+    "stats": {
+      "HP": "+1",
+      "Magic": "-1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Calm": "+1",
+      "Friendly": "+1",
+      "Indecisive": "+1",
+      "Lonely": "+1"
+    },
+    "seeds": {
+      "Crooked + Round": "56.25",
+      "Crooked + Long": "28.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "loquat-shoes",
+    "name": "Loquat Shoes",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/loquat-shoes.png",
+    "stats": {
+      "Charm": "+1",
+      "HP": "-1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Scheming": "+1",
+      "Lazy": "+1"
+    },
+    "seeds": {
+      "Oblong + Crooked": "18.75",
+      "Small + Small": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "mangolephant",
+    "name": "Mangolephant",
+    "color": "white",
+    "image": "/img/encyclopedias/produce/mangolephant.png",
+    "stats": {
+      "HP": "+2",
+      "Power": "+1"
+    },
+    "personality": {
+      "Aggressive": "+2",
+      "Arrogant": "+2"
+    },
+    "seeds": {
+      "Flat + Flat": "4.69",
+      "Flat + Spiny": "3.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "masked-potato",
+    "name": "Masked Potato",
+    "color": "white",
+    "image": "/img/encyclopedias/produce/masked-potato.png",
+    "stats": {
+      "Defense": "+1",
+      "HP": "+1",
+      "Luck": "-1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Friendly": "-1"
+    },
+    "seeds": {
+      "Flat + Flat": "46.88",
+      "Flat + Small/Long": "9.38"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "mush-in-a-box",
+    "name": "Mush-in-a-Box",
+    "color": "black",
+    "image": "/img/encyclopedias/produce/mush-in-a-box.png",
+    "stats": {},
+    "personality": {},
+    "seeds": {
+      "Long + Oblong": "25",
+      "Big + Crooked": "25",
+      "Big + Small": "21.88"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "needlettuce",
+    "name": "Needlettuce",
+    "color": "green",
+    "image": "/img/encyclopedias/produce/needlettuce.png",
+    "stats": {
+      "Charm": "+1",
+      "Defense": "+1"
+    },
+    "personality": {
+      "Aggressive": "-1",
+      "Calm": "+1"
+    },
+    "seeds": {
+      "Round + Oblong": "18.75",
+      "Big + Big": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "orangeopus",
+    "name": "Orange'opus",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/orangeopus.png",
+    "stats": {
+      "Defense": "+2",
+      "HP": "+1"
+    },
+    "personality": {
+      "Scheming": "+2",
+      "Lazy": "+2"
+    },
+    "seeds": {
+      "Spiny + Small": "3.91",
+      "Spiny + Oblong/Crooked": "3.13",
+      "Flat + Small": "0.78"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "orcaplant",
+    "name": "Orcaplant",
+    "color": "purple",
+    "image": "/img/encyclopedias/produce/orcaplant.png",
+    "stats": {
+      "Magic": "+1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Friendly": "-1",
+      "Scheming": "+1"
+    },
+    "seeds": {
+      "Round + Crooked": "18.75",
+      "Long + Long": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "peach-puppy",
+    "name": "Peach Puppy",
+    "color": "red",
+    "image": "/img/encyclopedias/produce/peach-puppy.png",
+    "stats": {
+      "Power": "+1",
+      "Skill": "+1"
+    },
+    "personality": {
+      "Friendly": "+1",
+      "Scheming": "-1"
+    },
+    "seeds": {
+      "Crooked + Flat": "37.5",
+      "Crooked + Crooked": "18.75"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "pear-o-heels",
+    "name": "Pear o' Heels",
+    "color": "white",
+    "image": "/img/encyclopedias/produce/pear-o-heels.png",
+    "stats": {
+      "Charm": "+1",
+      "Defense": "+1",
+      "Power": "+1",
+      "Spirit": "-1"
+    },
+    "personality": {
+      "Arrogant": "+1"
+    },
+    "seeds": {
+      "Flat + Flat": "29.69",
+      "Flat + Spiny": "12.5",
+      "Flat + Small/Long ": "5.47"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "pine-o-clock",
+    "name": "Pine o' Clock",
+    "color": "blue",
+    "image": "/img/encyclopedias/produce/pine-o-clock.png",
+    "stats": {
+      "Luck": "+1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Aggressive": "-1",
+      "Calm": "-1",
+      "Friendly": "-1",
+      "Scheming": "-1"
+    },
+    "seeds": {
+      "Round + Flat": "37.5",
+      "Round + Round": "18.75",
+      "Big + Flat": "14.06"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "rhinoloupe",
+    "name": "Rhinoloupe",
+    "color": "blue",
+    "image": "/img/encyclopedias/produce/rhinoloupe.png",
+    "stats": {
+      "HP": "+1",
+      "Magic": "-1",
+      "Power": "+1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Calm": "-1"
+    },
+    "seeds": {
+      "Round + Spiny": "25",
+      "Round + Flat": "21.88",
+      "Round + Round": "6.25"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "rocket-papaya",
+    "name": "Rocket Papaya",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/rocket-papaya.png",
+    "stats": {
+      "Charm": "+2",
+      "Magic": "+1"
+    },
+    "personality": {
+      "Aggressive": "-2",
+      "Calm": "+2"
+    },
+    "seeds": {
+      "Oblong + Spiny": "6.25",
+      "Oblong + Flat": "3.13"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "spade-basil",
+    "name": "Spade Basil",
+    "color": "blue",
+    "image": "/img/encyclopedias/produce/spade-basil.png",
+    "stats": {
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Lonely": "-1"
+    },
+    "seeds": {
+      "Round + Round": "18.75",
+      "Round + Big/Long": "9.38"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "spiny-carrot",
+    "name": "Spiny Carrot",
+    "color": "orange",
+    "image": "/img/encyclopedias/produce/spiny-carrot.png",
+    "stats": {
+      "Magic": "+1",
+      "Skill": "-1",
+      "Spirit": "+1"
+    },
+    "personality": {
+      "Calm": "+1",
+      "Indecisive": "+1"
+    },
+    "seeds": {
+      "Oblong + Crooked": "56.25",
+      "Small + Small": "31.64"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "springanana",
+    "name": "Springanana",
+    "color": "yellow",
+    "image": "/img/encyclopedias/produce/springanana.png",
+    "stats": {
+      "HP": "+1"
+    },
+    "personality": {
+      "Indecisive": "-1"
+    },
+    "seeds": {
+      "Oblong + Oblong": "18.75",
+      "Oblong + Flat/Small": "9.38"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "squalphin",
+    "name": "Squalphin",
+    "color": "green",
+    "image": "/img/encyclopedias/produce/squalphin.png",
+    "stats": {
+      "Luck": "+1",
+      "Magic": "+1",
+      "Power": "-1"
+    },
+    "personality": {
+      "Friendly": "+1",
+      "Lonely": "+1"
+    },
+    "seeds": {
+      "Oblong + Round": "18.75",
+      "Oblong + Big": "12.5",
+      "Big + Big": "10.55"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "sweet-moai",
+    "name": "Sweet Moai",
+    "color": "purple",
+    "image": "/img/encyclopedias/produce/sweet-moai.png",
+    "stats": {
+      "Defense": "+1",
+      "Magic": "+1",
+      "Skill": "-1"
+    },
+    "personality": {
+      "Lazy": "+1"
+    },
+    "seeds": {
+      "Long + Spiny": "15.63",
+      "Long + Flat": "5.47",
+      "Long + Long": "3.52"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "toadstoolshed",
+    "name": "Toadstoolshed",
+    "color": "black",
+    "image": "/img/encyclopedias/produce/toadstoolshed.png",
+    "stats": {
+      "Charm": "+.25",
+      "Defense": "+.25",
+      "HP": "+.25",
+      "Magic": "+.25",
+      "Power": "+.25",
+      "Skill": "+.25",
+      "Spirit": "+.25"
+    },
+    "personality": {},
+    "seeds": {
+      "Spiny + Big/Small/Long": "2.34"
+    },
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "whalamato",
+    "name": "Whalamato",
+    "color": "red",
+    "image": "/img/encyclopedias/produce/whalamato.png",
+    "stats": {
+      "Charm": "+1",
+      "Defense": "-1",
+      "HP": "+1",
+      "Magic": "+1"
+    },
+    "personality": {
+      "Aggressive": "-1"
+    },
+    "seeds": {
+      "Crooked + Spiny": "25",
+      "Crooked + Flat": "21.88",
+      "Crooked + Crooked": "6.25"
+    },
+    "html": "",
+    "description": ""
+  }
+]

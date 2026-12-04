@@ -1,0 +1,262 @@
+[
+  {
+    "slug": "back-flip",
+    "name": "Back-Flip",
+    "alt": "",
+    "reqs": [
+      "Back-Roll",
+      "High-Jump"
+    ],
+    "letterImage": "/img/ltr/b.png",
+    "html": ""
+  },
+  {
+    "slug": "back-roll",
+    "name": "Back-Roll",
+    "alt": "",
+    "reqs": [
+      "Jump",
+      "Retreat*"
+    ],
+    "letterImage": "/img/ltr/b.png",
+    "html": ""
+  },
+  {
+    "slug": "bash",
+    "name": "Bash",
+    "alt": "Catapult",
+    "reqs": [
+      "Push",
+      "Whirl"
+    ],
+    "letterImage": "/img/ltr/b.png",
+    "html": ""
+  },
+  {
+    "slug": "cheer",
+    "name": "Cheer",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/c.png",
+    "html": ""
+  },
+  {
+    "slug": "counterattack",
+    "name": "Counterattack",
+    "alt": "",
+    "reqs": [
+      "Defend"
+    ],
+    "letterImage": "/img/ltr/c.png",
+    "html": ""
+  },
+  {
+    "slug": "counterstrike",
+    "name": "Counterstrike",
+    "alt": "",
+    "reqs": [
+      "Counterattack"
+    ],
+    "letterImage": "/img/ltr/c.png",
+    "html": ""
+  },
+  {
+    "slug": "crouch",
+    "name": "Crouch",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/c.png",
+    "html": ""
+  },
+  {
+    "slug": "defend",
+    "name": "Defend",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/d.png",
+    "html": ""
+  },
+  {
+    "slug": "defensive-lunge",
+    "name": "Defensive Lunge",
+    "alt": "",
+    "reqs": [
+      "Defend",
+      "Lunge"
+    ],
+    "letterImage": "/img/ltr/d.png",
+    "html": ""
+  },
+  {
+    "slug": "double-jump",
+    "name": "Double-Jump",
+    "alt": "",
+    "reqs": [
+      "High-Jump",
+      "Jump"
+    ],
+    "letterImage": "/img/ltr/d.png",
+    "html": ""
+  },
+  {
+    "slug": "evade",
+    "name": "Evade",
+    "alt": "",
+    "reqs": [
+      "Lunge",
+      "Retreat*"
+    ],
+    "letterImage": "/img/ltr/e.png",
+    "html": ""
+  },
+  {
+    "slug": "flip-kick",
+    "name": "Flip-Kick",
+    "alt": "",
+    "reqs": [
+      "Back-Flip",
+      "Back-Roll"
+    ],
+    "letterImage": "/img/ltr/f.png",
+    "html": ""
+  },
+  {
+    "slug": "grapple",
+    "name": "Grapple",
+    "alt": "",
+    "reqs": [
+      "Defend",
+      "Push"
+    ],
+    "letterImage": "/img/ltr/g.png",
+    "html": ""
+  },
+  {
+    "slug": "high-jump",
+    "name": "High-Jump",
+    "alt": "",
+    "reqs": [
+      "Crouch",
+      "Jump"
+    ],
+    "letterImage": "/img/ltr/h.png",
+    "html": ""
+  },
+  {
+    "slug": "jump",
+    "name": "Jump",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/j.png",
+    "html": ""
+  },
+  {
+    "slug": "lunge",
+    "name": "Lunge",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/l.png",
+    "html": ""
+  },
+  {
+    "slug": "moonsault",
+    "name": "Moonsault",
+    "alt": "",
+    "reqs": [
+      "High-Jump",
+      "Somersault"
+    ],
+    "letterImage": "/img/ltr/m.png",
+    "html": ""
+  },
+  {
+    "slug": "push",
+    "name": "Push",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/p.png",
+    "html": ""
+  },
+  {
+    "slug": "retreat",
+    "name": "Retreat",
+    "alt": "Backstep",
+    "reqs": [],
+    "letterImage": "/img/ltr/r.png",
+    "html": ""
+  },
+  {
+    "slug": "slide",
+    "name": "Slide",
+    "alt": "",
+    "reqs": [
+      "Crouch",
+      "Lunge"
+    ],
+    "letterImage": "/img/ltr/s.png",
+    "html": ""
+  },
+  {
+    "slug": "somersault",
+    "name": "Somersault",
+    "alt": "",
+    "reqs": [
+      "Jump",
+      "Lunge"
+    ],
+    "letterImage": "/img/ltr/s.png",
+    "html": ""
+  },
+  {
+    "slug": "spin",
+    "name": "Spin",
+    "alt": "",
+    "reqs": [],
+    "letterImage": "/img/ltr/s.png",
+    "html": ""
+  },
+  {
+    "slug": "tackle",
+    "name": "Tackle",
+    "alt": "",
+    "reqs": [
+      "Lunge",
+      "Push"
+    ],
+    "letterImage": "/img/ltr/t.png",
+    "html": ""
+  },
+  {
+    "slug": "taunt",
+    "name": "Taunt",
+    "alt": "",
+    "reqs": [
+      "Cheer",
+      "Retreat*"
+    ],
+    "letterImage": "/img/ltr/t.png",
+    "html": ""
+  },
+  {
+    "slug": "toss",
+    "name": "Toss",
+    "alt": "",
+    "reqs": [
+      "Bash*",
+      "Crouch"
+    ],
+    "letterImage": "/img/ltr/t.png",
+    "html": ""
+  },
+  {
+    "slug": "whirl",
+    "name": "Whirl",
+    "alt": "",
+    "reqs": [
+      "Grapple",
+      "Spin"
+    ],
+    "letterImage": "/img/ltr/w.png",
+    "html": ""
+  }
+]

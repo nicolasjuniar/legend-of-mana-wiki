@@ -1,0 +1,139 @@
+[
+  {
+    "slug": "bejeweled-city-lumina-geo",
+    "name": "Bejeweled City, Lumina, Geo",
+    "type": "",
+    "shopTypes": [],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "bejeweled-city",
+    "name": "Bejeweled City",
+    "type": "Town",
+    "shopTypes": [
+      "Jewel"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "bone-fortress",
+    "name": "Bone Fortress",
+    "type": "Town",
+    "shopTypes": [
+      "Seed",
+      "Produce"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "domina",
+    "name": "Domina",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Armor",
+      "Instrument",
+      "Material"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "gato-grottoes",
+    "name": "Gato Grottoes",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Material"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "geo",
+    "name": "Geo",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Armor",
+      "Instrument",
+      "Material",
+      "Jewel"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "level-1",
+    "name": "Level 1",
+    "type": "",
+    "shopTypes": [],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "level-2",
+    "name": "Level 2",
+    "type": "",
+    "shopTypes": [],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "level-3",
+    "name": "Level 3",
+    "type": "",
+    "shopTypes": [],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "level-4",
+    "name": "Level 4",
+    "type": "",
+    "shopTypes": [],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "lumina",
+    "name": "Lumina",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Armor",
+      "Instrument",
+      "Material",
+      "Jewel"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "polpota-harbor",
+    "name": "Polpota Harbor",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Armor",
+      "Instrument",
+      "Material"
+    ],
+    "html": "",
+    "description": ""
+  },
+  {
+    "slug": "ulkan-mine",
+    "name": "Ulkan Mine",
+    "type": "Town",
+    "shopTypes": [
+      "Weapon",
+      "Armor"
+    ],
+    "html": "",
+    "description": ""
+  }
+]

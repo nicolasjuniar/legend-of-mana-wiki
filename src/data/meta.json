@@ -1,0 +1,33 @@
+{
+  "title": "Legend of Mana — Codex of Fa'Diel",
+  "source": "https://github.com/craigerskine/legendofmana.info",
+  "scrapedAt": "2026-12-04T03:33:06.803Z",
+  "counts": {
+    "monsters": 65,
+    "eggs": 13,
+    "produce": 37,
+    "characters": 12,
+    "equipment": 18,
+    "abilities": 26,
+    "techniques": 11,
+    "shops": 13,
+    "recipes": 4,
+    "history": 72,
+    "maps": 27,
+    "events": 68
+  },
+  "images": {
+    "logo": "/img/logo.png",
+    "hero": "/img/lom-hd.jpg",
+    "manaStory": "/img/mana-story.jpg",
+    "game": "/img/game.png",
+    "ost": "/img/ost.png",
+    "paper": "/img/paper.png",
+    "grass": "/img/grass.png",
+    "mountains": "/img/mountains.png",
+    "treeLine": "/img/tree-line.png",
+    "tree": "/img/tree.png",
+    "clouds": "/img/clouds.png",
+    "chalk": "/img/chalk.png"
+  }
+}
