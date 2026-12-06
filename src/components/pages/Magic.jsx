@@ -8,8 +8,8 @@ import SourceNote from '../SourceNote'
 import { spells, instruments, magicRanges } from '../../data/gamefaqs'
 
 const ELEMENT_COLORS = {
-  Aura: '#e8c95c', Dryad: '#79cf7f', Gnome: '#c99a62', Jinn: '#8fd3e8',
-  Salamander: '#ef6a6a', Shade: '#b68be8', Undine: '#65aef0', Wisp: '#e6efe8',
+  Aura: 'var(--c-gold)', Dryad: 'var(--c-leaf)', Gnome: 'var(--c-orange)', Jinn: '#8fd3e8',
+  Salamander: 'var(--c-coral)', Shade: 'var(--c-purple)', Undine: 'var(--c-blue)', Wisp: '#e6efe8',
 }
 const elements = Object.keys(ELEMENT_COLORS)
 const kinds = ['Drum', 'Flute', 'Harp', 'Marimba']
@@ -91,13 +91,13 @@ export default function Magic() {
                   <div key={`${name}-${i}`} className="panel panel-hover relative overflow-hidden p-4">
                     <div className="pointer-events-none absolute -right-8 -top-8 h-24 w-24 rounded-full opacity-20 blur-2xl" style={{ background: color }} />
                     <div className="flex items-start justify-between gap-2">
-                      <h3 className="font-display text-sm font-semibold leading-snug text-[#f1f7ef]">{name}</h3>
+                      <h3 className="font-display text-sm font-semibold leading-snug text-[var(--c-heading)]">{name}</h3>
                       <span className="h-2.5 w-2.5 shrink-0 rounded-full" style={{ background: color, boxShadow: `0 0 10px ${color}` }} title={el} />
                     </div>
                     <div className="mt-3 flex flex-wrap gap-1.5">
                       <Badge color={color}>{el}</Badge>
                       <span className="chip py-0.5 text-[0.6rem]">{rng}</span>
-                      <span className="chip py-0.5 text-[0.6rem]" style={{ color: mode === 'Fire' ? '#ef9a7a' : '#9ec9f0' }}>{mode}</span>
+                      <span className="chip py-0.5 text-[0.6rem]" style={{ color: mode === 'Fire' ? 'var(--c-coral)' : 'var(--c-blue)' }}>{mode}</span>
                     </div>
                   </div>
                 )
@@ -115,10 +115,10 @@ export default function Magic() {
                 if (!rows.length) return null
                 return (
                   <div key={kind}>
-                    <div className="border-b border-emerald-300/10 bg-[#0d2117] px-5 py-2.5 text-[0.66rem] font-bold uppercase tracking-[0.2em] text-gold/75">{kind}</div>
+                    <div className="border-b border-emerald-300/10 bg-[var(--c-surface)] px-5 py-2.5 text-[0.66rem] font-bold uppercase tracking-[0.2em] text-gold/75">{kind}</div>
                     {rows.map(([instrument, spell, el], i) => (
                       <div key={`${instrument}-${i}`} className={`grid gap-2 px-5 py-3 text-sm sm:grid-cols-[1fr_1fr_auto] sm:items-center ${i % 2 ? 'bg-black/15' : ''}`}>
-                        <span className="font-semibold text-[#edf4ea]">{instrument}</span>
+                        <span className="font-semibold text-[var(--c-heading)]">{instrument}</span>
                         <span className="text-mist/70"><span className="mx-2 text-gold/40">→</span>{spell}</span>
                         <Badge color={ELEMENT_COLORS[el]}>{el}</Badge>
                       </div>
@@ -142,7 +142,7 @@ export default function Magic() {
           ))}
         </div>
         <div className="glass mt-4 rounded-xl p-4 text-sm leading-relaxed text-mist/65">
-          <b className="text-[#eef6ec]">Fire</b> hits enemies in the impact area when released. <b className="text-[#eef6ec]">Lock</b> freezes enemies inside the targeting sphere and strikes them on release. Holding the spell button longer enlarges the area.
+          <b className="text-[var(--c-heading)]">Fire</b> hits enemies in the impact area when released. <b className="text-[var(--c-heading)]">Lock</b> freezes enemies inside the targeting sphere and strikes them on release. Holding the spell button longer enlarges the area.
         </div>
       </section>
 

@@ -15,7 +15,7 @@ const STAT_KEYS = ['Pow', 'Skl', 'Def', 'Mgc', 'HP', 'Spr', 'Chm', 'Lck']
 const DISPLAY_STATS = ['HP', 'Pow', 'Def', 'Mgc']
 
 const norm = (value) => String(value ?? '').toLowerCase().replace(/['’]/g, '')
-const typeColor = (type) => TYPE_COLORS[type] || '#5ee0a0'
+const typeColor = (type) => TYPE_COLORS[type] || 'var(--c-leaf)'
 const halo = (color, strength = '2e') =>
   `radial-gradient(circle at 50% 55%, ${color}${strength} 0%, ${color}12 42%, transparent 72%)`
 
@@ -87,7 +87,7 @@ function MonsterNavLink({ monster, direction }) {
         <span className="block text-[0.6rem] font-bold uppercase tracking-[0.2em] text-mist/50">
           {direction === 'prev' ? 'Previous entry' : 'Next entry'}
         </span>
-        <span className="block truncate font-display text-base text-[#f3f8f2] transition group-hover:text-gold">
+        <span className="block truncate font-display text-base text-[var(--c-heading)] transition group-hover:text-gold">
           {monster.name}
         </span>
       </span>
@@ -190,7 +190,7 @@ function MonsterList() {
                 <SpriteFrame monster={monster} />
                 <div className="px-1 pb-1">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-display text-lg font-semibold leading-tight text-[#f3f8f2] transition-colors group-hover:text-gold">
+                    <h3 className="font-display text-lg font-semibold leading-tight text-[var(--c-heading)] transition-colors group-hover:text-gold">
                       {monster.name}
                     </h3>
                     <Badge color={color}>{monster.type}</Badge>
@@ -234,7 +234,7 @@ function MonsterDetail({ slug }) {
           <Bug size={28} strokeWidth={1.4} />
         </div>
         <p className="heading-kicker mb-2">Unknown entry</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">No such creature</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">No such creature</h1>
         <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-mist/65">
           The bestiary holds no record of “{slug}”. It may have wandered off the map.
         </p>
@@ -273,12 +273,12 @@ function MonsterDetail({ slug }) {
             <p className="heading-kicker mb-2">
               Bestiary · Entry {String(index + 1).padStart(2, '0')}
             </p>
-            <h1 className="font-display text-4xl font-semibold leading-tight tracking-tight text-[#f3f8f2] sm:text-5xl">
+            <h1 className="font-display text-4xl font-semibold leading-tight tracking-tight text-[var(--c-heading)] sm:text-5xl">
               {monster.name}
             </h1>
             <div className="mt-5 flex flex-wrap gap-2">
               <Badge color={color}><Bug size={12} /> {titleCase(monster.type)}</Badge>
-              <Badge color="#e3bd72"><Sparkles size={12} /> {monster.syncro || 'Unknown synchro'}</Badge>
+              <Badge color="var(--c-gold)"><Sparkles size={12} /> {monster.syncro || 'Unknown synchro'}</Badge>
             </div>
             <p className="mt-5 max-w-xl text-sm leading-relaxed text-mist/70">
               A {titleCase(monster.type).toLowerCase()} of Fa’Diel, recorded here with its habitat,
@@ -328,7 +328,7 @@ function MonsterDetail({ slug }) {
                   <span
                     key={drop}
                     className="chip"
-                    style={{ color: '#cfe7d6', borderColor: `${color}33`, background: `${color}0e` }}
+                    style={{ color: 'var(--c-text)', borderColor: `${color}33`, background: `${color}0e` }}
                   >
                     {drop}
                     {count > 1 && (
@@ -353,7 +353,7 @@ function MonsterDetail({ slug }) {
         <section id="egg-info" className="panel mt-6 flex flex-col gap-5 p-5 sm:flex-row sm:items-center sm:p-6">
           <div
             className="relative h-28 w-28 shrink-0 overflow-hidden rounded-2xl border border-emerald-300/10 bg-[#050f0a]"
-            style={{ backgroundImage: halo('#e3bd72', '30') }}
+            style={{ backgroundImage: halo('var(--c-gold)', '30') }}
           >
             <Sprite
               src={monster.eggImage}
@@ -363,7 +363,7 @@ function MonsterDetail({ slug }) {
           </div>
           <div className="flex-1">
             <p className="heading-kicker mb-1">Egg info</p>
-            <h2 className="font-display text-2xl text-[#f3f8f2]">
+            <h2 className="font-display text-2xl text-[var(--c-heading)]">
               {egg?.name || `${titleCase(monster.type)} Egg`}
             </h2>
             <p className="mt-1 text-sm text-mist/70">

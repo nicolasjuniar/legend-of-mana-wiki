@@ -16,7 +16,7 @@ function Portrait({ character, hero = false }) {
     <div className={`relative flex items-center justify-center overflow-hidden rounded-2xl border border-gold/15 bg-[#050f0a] ${hero ? 'h-72 sm:h-96' : 'h-44'}`}>
       <div className="absolute inset-0 bg-[radial-gradient(circle_at_50%_60%,rgba(227,189,114,0.14),transparent_70%)]" />
       <div className="absolute inset-3 rounded-xl border border-dashed border-gold/15 sm:inset-4" />
-      <span className="absolute left-3 top-3 h-2 w-2 rounded-full bg-gold shadow-[0_0_12px_#e3bd72]" />
+      <span className="absolute left-3 top-3 h-2 w-2 rounded-full bg-gold shadow-[0_0_12px_var(--c-gold)]" />
       <span className="absolute bottom-3 right-3 h-1.5 w-1.5 rounded-full bg-leaf/70" />
       <Sprite
         src={character.image}
@@ -35,7 +35,7 @@ function CharNav({ item, dir }) {
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/20 bg-gold/5 text-gold transition group-hover:border-gold/50"><Icon size={17} /></span>
       <span className="min-w-0">
         <span className="block text-[0.6rem] font-bold uppercase tracking-[0.2em] text-mist/50">{dir === 'prev' ? 'Previous' : 'Next'} character</span>
-        <span className="block truncate font-display text-base text-[#f3f8f2] group-hover:text-gold">{item.name}</span>
+        <span className="block truncate font-display text-base text-[var(--c-heading)] group-hover:text-gold">{item.name}</span>
       </span>
     </Link>
   )
@@ -65,7 +65,7 @@ function CharacterList() {
             <Link key={character.slug} to={`/characters/${character.slug}`} className="panel panel-hover group flex flex-col p-3">
               <Portrait character={character} />
               <div className="px-1 pb-1 pt-4">
-                <h3 className="font-display text-lg font-semibold text-[#f3f8f2] group-hover:text-gold">{character.name}</h3>
+                <h3 className="font-display text-lg font-semibold text-[var(--c-heading)] group-hover:text-gold">{character.name}</h3>
                 <p className="mt-1.5 line-clamp-3 text-[0.76rem] leading-relaxed text-mist/60">{character.description}</p>
               </div>
             </Link>
@@ -85,7 +85,7 @@ function CharacterDetail({ slug }) {
       <div className="panel mx-auto max-w-xl px-6 py-16 text-center animate-rise">
         <Users size={30} className="mx-auto mb-4 text-gold" strokeWidth={1.4} />
         <p className="heading-kicker mb-2">Unknown face</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">No record of that name</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">No record of that name</h1>
         <Link to="/characters" className="btn btn-primary mt-7">Back to characters</Link>
       </div>
     )
@@ -105,10 +105,10 @@ function CharacterDetail({ slug }) {
           <Portrait character={character} hero />
           <div className="flex flex-col justify-center">
             <p className="heading-kicker mb-2">Cast · Portrait {String(index + 1).padStart(2, '0')}</p>
-            <h1 className="font-display text-4xl font-semibold text-[#f3f8f2] sm:text-5xl">{character.name}</h1>
+            <h1 className="font-display text-4xl font-semibold text-[var(--c-heading)] sm:text-5xl">{character.name}</h1>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Badge color="#e3bd72"><Sparkles size={12} /> Character</Badge>
-              <Badge color="#5ee0a0"><ScrollText size={12} /> {related.length} linked events</Badge>
+              <Badge color="var(--c-gold)"><Sparkles size={12} /> Character</Badge>
+              <Badge color="var(--c-leaf)"><ScrollText size={12} /> {related.length} linked events</Badge>
             </div>
             <div className="prose-lom mt-6"><Markdown html={character.html} /></div>
           </div>
@@ -124,8 +124,8 @@ function CharacterDetail({ slug }) {
                 <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/25 font-display text-xs text-gold">
                   {event.order}
                 </span>
-                <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[#eaf4e9] group-hover:text-gold">{event.name}</span>
-                {event.arc && <Badge color="#5ee0a0">{event.arc}</Badge>}
+                <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[var(--c-heading)] group-hover:text-gold">{event.name}</span>
+                {event.arc && <Badge color="var(--c-leaf)">{event.arc}</Badge>}
               </Link>
             ))}
           </div>

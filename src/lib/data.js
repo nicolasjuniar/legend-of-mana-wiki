@@ -38,12 +38,12 @@ export const titleCase = (value) =>
     .replace(/\b\w/g, (c) => c.toUpperCase())
 
 export const COLOR_HEX = {
-  red: '#ef6a6a',
-  blue: '#65aef0',
-  green: '#79cf7f',
-  yellow: '#e8c95c',
-  purple: '#b68be8',
-  orange: '#ec9a55',
+  red: 'var(--c-coral)',
+  blue: 'var(--c-blue)',
+  green: 'var(--c-leaf)',
+  yellow: 'var(--c-gold)',
+  purple: 'var(--c-purple)',
+  orange: 'var(--c-orange)',
   white: '#e6efe8',
   black: '#9aa8a0',
 }
@@ -51,17 +51,17 @@ export const COLOR_HEX = {
 export const TYPE_COLORS = {
   undead: '#9fb0b4',
   aquatic: '#6ec7e8',
-  arthropod: '#d69b62',
-  beast: '#d9a86c',
-  'demi-human': '#c7a3e8',
-  demonic: '#e1717e',
-  dragon: '#e0bf6a',
+  arthropod: 'var(--c-orange)',
+  beast: 'var(--c-orange)',
+  'demi-human': 'var(--c-purple)',
+  demonic: 'var(--c-coral)',
+  dragon: 'var(--c-gold)',
   morph: '#8fd3a6',
   oddity: '#b7a0e8',
   plant: '#8dcf78',
   poltergeist: '#9ad4d8',
   reptile: '#a3c76c',
-  aerial: '#9ec9f0',
+  aerial: 'var(--c-blue)',
 }
 
 /** Everything searchable in one flat list. */

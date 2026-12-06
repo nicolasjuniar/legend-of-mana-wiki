@@ -76,7 +76,7 @@ export default function Checklist() {
       <SectionTitle note={`${results.length} entries`} icon={ListChecks}>The Checklist</SectionTitle>
       {results.length ? (
         <div className="mt-5 overflow-hidden rounded-2xl border border-emerald-300/10">
-          <div className="hidden grid-cols-[1.5fr_1fr_0.8fr_1.7fr] gap-4 border-b border-emerald-300/10 bg-[#0d2117] px-5 py-3 text-[0.62rem] font-bold uppercase tracking-[0.18em] text-gold/70 sm:grid">
+          <div className="hidden grid-cols-[1.5fr_1fr_0.8fr_1.7fr] gap-4 border-b border-emerald-300/10 bg-[var(--c-surface)] px-5 py-3 text-[0.62rem] font-bold uppercase tracking-[0.18em] text-gold/70 sm:grid">
             <span>Item</span><span>Material</span><span>Power</span><span>Source</span>
           </div>
           {results.map((row, i) => {
@@ -85,7 +85,7 @@ export default function Checklist() {
             return (
               <div key={`${name}-${i}`} className={`grid gap-2 px-5 py-3.5 transition hover:bg-emerald-300/[0.04] sm:grid-cols-[1.5fr_1fr_0.8fr_1.7fr] sm:items-center sm:gap-4 ${i % 2 ? 'bg-black/15' : ''}`}>
                 <div className="min-w-0">
-                  <p className="truncate font-display text-sm font-semibold text-[#f0f6ee]">{name}</p>
+                  <p className="truncate font-display text-sm font-semibold text-[var(--c-heading)]">{name}</p>
                   <p className="text-[0.62rem] uppercase tracking-wider text-mist/40 sm:hidden">{cat}</p>
                 </div>
                 <div className="truncate text-xs text-mist/70"><span className="text-gold/70">{material}</span></div>
@@ -96,7 +96,7 @@ export default function Checklist() {
                   </div>
                 </div>
                 <div className="flex flex-wrap items-center gap-2 text-xs text-mist/60">
-                  {level && <Badge color="#5ee0a0">Lv {level}</Badge>}
+                  {level && <Badge color="var(--c-leaf)">Lv {level}</Badge>}
                   <span className="leading-relaxed">{source.replace(/\s*\(\d+(?:-\d+)?\)\s*/, '')}</span>
                 </div>
               </div>

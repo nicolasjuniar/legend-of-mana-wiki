@@ -12,12 +12,12 @@ function SidebarContent({ onNavigate }) {
   return (
     <div className="flex h-full flex-col">
       <Link to="/" onClick={onNavigate} className="group mb-7 flex items-center gap-3 px-2">
-        <div className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-gold/30 bg-[#0a1c13]">
+        <div className="relative flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-gold/30 bg-[var(--c-bg-elevated)]">
           <div className="absolute inset-0 animate-glow bg-gold/10 blur-lg" />
           <img src="/img/logo.png" alt="Legend of Mana" className="relative h-11 w-11 object-contain" />
         </div>
         <div className="min-w-0">
-          <p className="truncate font-display text-lg font-semibold leading-tight text-[#f5f8ef]">Legend of Mana</p>
+          <p className="truncate font-display text-lg font-semibold leading-tight text-[var(--c-heading)]">Legend of Mana</p>
           <p className="text-[0.6rem] font-bold uppercase tracking-[0.25em] text-gold/75">Codex of Fa’Diel</p>
         </div>
       </Link>
@@ -27,7 +27,7 @@ function SidebarContent({ onNavigate }) {
           to="/"
           end
           onClick={onNavigate}
-          className={({ isActive }) => `flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition ${isActive ? 'bg-emerald-300/10 text-[#eafff0]' : 'text-mist/70 hover:bg-white/5 hover:text-white'}`}
+          className={({ isActive }) => `flex items-center gap-3 rounded-xl px-3 py-2.5 text-sm font-semibold transition ${isActive ? 'bg-emerald-300/10 text-[var(--c-heading)]' : 'text-mist/70 hover:bg-white/5 hover:text-white'}`}
         >
           <HomeIcon size={17} strokeWidth={1.8} className="text-gold" />
           Overview
@@ -43,7 +43,7 @@ function SidebarContent({ onNavigate }) {
                     <NavLink
                       to={item.to}
                       onClick={onNavigate}
-                      className={({ isActive }) => `group flex items-center gap-3 rounded-xl px-3 py-2 transition ${isActive ? 'bg-gradient-to-r from-emerald-300/15 to-transparent text-[#eafff0] ring-1 ring-inset ring-emerald-300/15' : 'text-mist/65 hover:bg-white/5 hover:text-white'}`}
+                      className={({ isActive }) => `group flex items-center gap-3 rounded-xl px-3 py-2 transition ${isActive ? 'bg-gradient-to-r from-emerald-300/15 to-transparent text-[var(--c-heading)] ring-1 ring-inset ring-emerald-300/15' : 'text-mist/65 hover:bg-white/5 hover:text-white'}`}
                     >
                       {({ isActive }) => (
                         <>
@@ -52,7 +52,7 @@ function SidebarContent({ onNavigate }) {
                             <span className="block truncate text-[0.83rem] font-semibold">{item.label}</span>
                             <span className="block truncate text-[0.62rem] text-mist/40">{item.sub}</span>
                           </span>
-                          <span className={`h-1.5 w-1.5 rounded-full ${isActive ? 'bg-leaf shadow-[0_0_8px_#5ee0a0]' : 'bg-transparent'}`} />
+                          <span className={`h-1.5 w-1.5 rounded-full ${isActive ? 'bg-leaf shadow-[0_0_8px_var(--c-leaf)]' : 'bg-transparent'}`} />
                         </>
                       )}
                     </NavLink>
@@ -66,7 +66,7 @@ function SidebarContent({ onNavigate }) {
 
       <div className="mt-6 rounded-2xl border border-gold/15 bg-gradient-to-br from-gold/10 to-transparent p-4">
         <Sparkles size={18} className="mb-2 text-gold" strokeWidth={1.5} />
-        <p className="font-display text-sm text-[#f4ead2]">A fan-made archive</p>
+        <p className="font-display text-sm text-[var(--c-heading)]">A fan-made archive</p>
         <p className="mt-1 text-[0.7rem] leading-relaxed text-mist/60">
           Every page works offline. Data from legendofmana.info · game © Square Enix.
         </p>
@@ -104,7 +104,7 @@ export default function Layout({ children }) {
       <div className="mana-grid" />
 
       {/* desktop sidebar */}
-      <aside className="fixed inset-y-0 left-0 z-40 hidden w-[268px] border-r border-emerald-300/10 bg-[#07140e]/85 px-4 py-6 backdrop-blur-xl lg:block">
+      <aside className="fixed inset-y-0 left-0 z-40 hidden w-[268px] border-r border-emerald-300/10 bg-[var(--c-bg-elevated)]/85 px-4 py-6 backdrop-blur-xl lg:block">
         <SidebarContent />
       </aside>
 
@@ -123,7 +123,7 @@ export default function Layout({ children }) {
 
       <div className="lg:pl-[268px]">
         {/* topbar */}
-        <header className="sticky top-0 z-30 border-b border-emerald-300/10 bg-[#07140e]/80 backdrop-blur-xl">
+        <header className="sticky top-0 z-30 border-b border-emerald-300/10 bg-[var(--c-bg-elevated)]/80 backdrop-blur-xl">
           <div className="mx-auto flex max-w-[1500px] items-center gap-3 px-4 py-3 sm:px-7">
             <button className="rounded-lg border border-emerald-300/15 p-2 text-mist/70 transition hover:bg-white/5 lg:hidden" onClick={() => setDrawer(true)} aria-label="Open menu">
               <Menu size={19} />

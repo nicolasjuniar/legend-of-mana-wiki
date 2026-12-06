@@ -64,9 +64,9 @@ export default function Shops() {
                     <div className="min-w-0">
                       <div className="flex items-center gap-2">
                         <MapPin size={15} className="shrink-0 text-gold" />
-                        <h3 className="truncate font-display text-lg font-semibold text-[#f3f8f2]">{shop.name}</h3>
+                        <h3 className="truncate font-display text-lg font-semibold text-[var(--c-heading)]">{shop.name}</h3>
                       </div>
-                      {shop.type && <div className="mt-2"><Badge color="#5ee0a0">{shop.type}</Badge></div>}
+                      {shop.type && <div className="mt-2"><Badge color="var(--c-leaf)">{shop.type}</Badge></div>}
                     </div>
                     <span className="font-display text-2xl text-gold/25">{active ? '−' : '+'}</span>
                   </div>

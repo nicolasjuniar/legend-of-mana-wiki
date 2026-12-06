@@ -20,10 +20,10 @@ export default function Golems() {
           <ol className="relative mt-6 space-y-5 border-l border-gold/25 pl-7">
             {golems.unlock.map((step, i) => (
               <li key={step} className="relative">
-                <span className="absolute -left-[2.4rem] flex h-8 w-8 items-center justify-center rounded-full border border-gold/35 bg-[#0c1d14] font-display text-sm text-gold">
+                <span className="absolute -left-[2.4rem] flex h-8 w-8 items-center justify-center rounded-full border border-gold/35 bg-[var(--c-bg-elevated)] font-display text-sm text-gold">
                   {i + 1}
                 </span>
-                <p className="text-sm leading-relaxed text-[#dcebdd]">{step}</p>
+                <p className="text-sm leading-relaxed text-[var(--c-text)]">{step}</p>
               </li>
             ))}
           </ol>
@@ -35,11 +35,11 @@ export default function Golems() {
             <div className="flex h-24 w-24 items-center justify-center rounded-2xl border border-gold/25 bg-black/30 text-gold">
               <Bot size={44} strokeWidth={1.1} />
             </div>
-            <h3 className="mt-5 font-display text-2xl font-semibold text-[#f3f8f1]">A companion you design</h3>
+            <h3 className="mt-5 font-display text-2xl font-semibold text-[var(--c-heading)]">A companion you design</h3>
             <p className="mt-3 text-sm leading-relaxed text-mist/65">
               Golems regain HP very quickly in battle. Their grid, weapon and behavior all come from the parts you choose — so plan before you build.
             </p>
-            <Badge color="#e3bd72" className="mt-4"><Sparkles size={11} /> Buildable at Home</Badge>
+            <Badge color="var(--c-gold)" className="mt-4"><Sparkles size={11} /> Buildable at Home</Badge>
           </div>
         </section>
       </div>

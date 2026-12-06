@@ -8,14 +8,14 @@ import { db } from '../../lib/data'
 import { SectionTitle, Badge, Stat } from '../UI'
 
 const gateways = [
-  { to: '/monsters', label: 'Monsters & Pets', sub: '65 creatures & companions', icon: Bug, tint: '#e08a7a', image: '/img/encyclopedias/monsters-pets/beholder.png' },
-  { to: '/produce', label: 'Produce', sub: 'Grow perfect crops', icon: Sprout, tint: '#8fd07f', image: '/img/encyclopedias/produce/apricat.png' },
-  { to: '/equipment', label: 'Equipment', sub: 'Weapons & armor', icon: Sword, tint: '#e3bd72', image: '/img/encyclopedias/weapons/1h-sword.png' },
-  { to: '/abilities', label: 'Abilities & Techs', sub: 'Build your skill tree', icon: Zap, tint: '#9ec9f0', image: '/img/ltr/f.png' },
-  { to: '/characters', label: 'Characters', sub: 'The cast of Fa’Diel', icon: Users, tint: '#c7a3e8', image: '/img/encyclopedias/npc/larc.png' },
-  { to: '/shops', label: 'Shops & Stores', sub: 'Items, seeds & prices', icon: Store, tint: '#e8c95c', image: '/img/ltr/s.png' },
-  { to: '/recipes', label: 'Tempering', sub: 'Forging recipes', icon: FlaskConical, tint: '#79cf7f', image: '/img/ltr/t.png' },
-  { to: '/history', label: 'World History', sub: '72 chapters of lore', icon: History, tint: '#b9d4c2', image: '/img/ltr/h.png' },
+  { to: '/monsters', label: 'Monsters & Pets', sub: '65 creatures & companions', icon: Bug, tint: 'var(--c-coral)', image: '/img/encyclopedias/monsters-pets/beholder.png' },
+  { to: '/produce', label: 'Produce', sub: 'Grow perfect crops', icon: Sprout, tint: 'var(--c-leaf)', image: '/img/encyclopedias/produce/apricat.png' },
+  { to: '/equipment', label: 'Equipment', sub: 'Weapons & armor', icon: Sword, tint: 'var(--c-gold)', image: '/img/encyclopedias/weapons/1h-sword.png' },
+  { to: '/abilities', label: 'Abilities & Techs', sub: 'Build your skill tree', icon: Zap, tint: 'var(--c-blue)', image: '/img/ltr/f.png' },
+  { to: '/characters', label: 'Characters', sub: 'The cast of Fa’Diel', icon: Users, tint: 'var(--c-purple)', image: '/img/encyclopedias/npc/larc.png' },
+  { to: '/shops', label: 'Shops & Stores', sub: 'Items, seeds & prices', icon: Store, tint: 'var(--c-gold)', image: '/img/ltr/s.png' },
+  { to: '/recipes', label: 'Tempering', sub: 'Forging recipes', icon: FlaskConical, tint: 'var(--c-leaf)', image: '/img/ltr/t.png' },
+  { to: '/history', label: 'World History', sub: '72 chapters of lore', icon: History, tint: 'var(--c-muted)', image: '/img/ltr/h.png' },
 ]
 
 const floaters = [
@@ -40,7 +40,7 @@ function GatewayCard({ item, index }) {
       <div className="min-w-0 flex-1">
         <div className="flex items-center gap-2">
           <Icon size={14} className="shrink-0" style={{ color: item.tint }} />
-          <h3 className="truncate font-display text-base font-semibold text-[#f1f7ef]">{item.label}</h3>
+          <h3 className="truncate font-display text-base font-semibold text-[var(--c-heading)]">{item.label}</h3>
         </div>
         <p className="mt-0.5 truncate text-[0.72rem] text-mist/55">{item.sub}</p>
       </div>
@@ -59,9 +59,9 @@ export default function Home() {
   return (
     <div className="space-y-16">
       {/* --------------------------------------------------------------- hero */}
-      <section className="relative overflow-hidden rounded-[2rem] border border-gold/20 bg-[#08150e] shadow-[0_40px_120px_-50px_rgba(0,0,0,0.9)]">
+      <section className="relative overflow-hidden rounded-[2rem] border border-gold/20 bg-[var(--c-bg-elevated)] shadow-[0_40px_120px_-50px_rgba(0,0,0,0.9)]">
         <div className="absolute inset-0 bg-cover bg-center opacity-45" style={{ backgroundImage: 'url(/img/lom-hd.jpg)' }} />
-        <div className="absolute inset-0 bg-gradient-to-r from-[#06100b] via-[#06100b]/90 to-[#06100b]/25" />
+        <div className="absolute inset-0 bg-gradient-to-r from-[var(--c-bg)] via-[var(--c-bg)]/90 to-[var(--c-bg)]/25" />
         <div className="absolute inset-x-0 top-0 h-32 bg-repeat-x bg-top opacity-30" style={{ backgroundImage: 'url(/img/clouds.png)' }} />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-repeat-x bg-bottom opacity-35" style={{ backgroundImage: 'url(/img/mountains.png)' }} />
         <div className="absolute inset-x-0 bottom-0 h-32 bg-repeat-x bg-bottom opacity-45" style={{ backgroundImage: 'url(/img/tree-line.png)' }} />
@@ -76,7 +76,7 @@ export default function Home() {
               <Sparkles size={13} className="text-gold" />
               <span className="text-[0.64rem] font-bold uppercase tracking-[0.24em] text-gold/90">The complete offline codex</span>
             </div>
-            <h1 className="font-display text-[clamp(2.6rem,6vw,5rem)] font-semibold leading-[1.02] tracking-[-0.035em] text-[#f6f9f1]">
+            <h1 className="font-display text-[clamp(2.6rem,6vw,5rem)] font-semibold leading-[1.02] tracking-[-0.035em] text-[var(--c-heading)]">
               The World of
               <span className="block text-gradient">Fa’Diel</span>
             </h1>
@@ -92,7 +92,7 @@ export default function Home() {
               </Link>
             </div>
             <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-2 text-[0.7rem] font-semibold uppercase tracking-[0.15em] text-mist/45">
-              <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-leaf shadow-[0_0_8px_#5ee0a0]" /> No connection needed</span>
+              <span className="flex items-center gap-1.5"><span className="h-1.5 w-1.5 rounded-full bg-leaf shadow-[0_0_8px_var(--c-leaf)]" /> No connection needed</span>
               <span className="flex items-center gap-1.5"><Search size={12} className="text-gold/70" /> Press ⌘K to search</span>
             </div>
           </div>
@@ -118,9 +118,9 @@ export default function Home() {
       {/* -------------------------------------------------------------- stats */}
       <section className="stagger grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat icon={Bug} label="Monsters catalogued" value={meta.counts.monsters} />
-        <Stat icon={ScrollText} label="Events documented" value={meta.counts.events} accent="#e3bd72" />
-        <Stat icon={Map} label="Locations mapped" value={meta.counts.maps} accent="#79c7ff" />
-        <Stat icon={History} label="Lore chapters" value={meta.counts.history} accent="#c7a3e8" />
+        <Stat icon={ScrollText} label="Events documented" value={meta.counts.events} accent="var(--c-gold)" />
+        <Stat icon={Map} label="Locations mapped" value={meta.counts.maps} accent="var(--c-blue)" />
+        <Stat icon={History} label="Lore chapters" value={meta.counts.history} accent="var(--c-purple)" />
       </section>
 
       {/* ----------------------------------------------------------- gateways */}
@@ -141,8 +141,8 @@ export default function Home() {
                 <div className="absolute h-20 w-20 rounded-full bg-emerald-300/10 blur-2xl transition group-hover:bg-gold/15" />
                 <img src={m.image} alt={m.name} className="relative h-24 w-24 object-contain [image-rendering:pixelated] transition duration-300 group-hover:scale-110" />
               </div>
-              <p className="font-display text-sm font-semibold text-[#f0f6ee]">{m.name}</p>
-              <Badge color="#8fd07f" className="mt-2">{m.type}</Badge>
+              <p className="font-display text-sm font-semibold text-[var(--c-heading)]">{m.name}</p>
+              <Badge color="var(--c-leaf)" className="mt-2">{m.type}</Badge>
             </Link>
           ))}
         </div>
@@ -153,10 +153,10 @@ export default function Home() {
         <SectionTitle note="Extra guides from the community" icon={BookOpen}>More from the compendium</SectionTitle>
         <div className="stagger mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
           {[
-            { to: '/bosses', label: 'Boss Compendium', sub: '46 encounters ranked', icon: Skull, tint: '#ef6a6a' },
-            { to: '/leveling', label: 'Level-Up Guide', sub: 'Stat growth by weapon', icon: TrendingUp, tint: '#5ee0a0' },
-            { to: '/magic', label: 'Magic & Instruments', sub: '96 spells catalogued', icon: WandSparkles, tint: '#b68be8' },
-            { to: '/checklist', label: 'Collector’s List', sub: '88 pieces & drop levels', icon: ListChecks, tint: '#e3bd72' },
+            { to: '/bosses', label: 'Boss Compendium', sub: '46 encounters ranked', icon: Skull, tint: 'var(--c-coral)' },
+            { to: '/leveling', label: 'Level-Up Guide', sub: 'Stat growth by weapon', icon: TrendingUp, tint: 'var(--c-leaf)' },
+            { to: '/magic', label: 'Magic & Instruments', sub: '96 spells catalogued', icon: WandSparkles, tint: 'var(--c-purple)' },
+            { to: '/checklist', label: 'Collector’s List', sub: '88 pieces & drop levels', icon: ListChecks, tint: 'var(--c-gold)' },
           ].map((item) => {
             const Icon = item.icon
             return (
@@ -165,7 +165,7 @@ export default function Home() {
                   <Icon size={19} strokeWidth={1.5} />
                 </div>
                 <span className="min-w-0 flex-1">
-                  <span className="block truncate font-display text-sm font-semibold text-[#f0f6ee] group-hover:text-gold">{item.label}</span>
+                  <span className="block truncate font-display text-sm font-semibold text-[var(--c-heading)] group-hover:text-gold">{item.label}</span>
                   <span className="block truncate text-[0.68rem] text-mist/50">{item.sub}</span>
                 </span>
                 <ArrowRight size={14} className="shrink-0 text-mist/30 transition group-hover:translate-x-1 group-hover:text-gold" />
@@ -180,7 +180,7 @@ export default function Home() {
         <div className="panel relative overflow-hidden p-7 sm:p-9">
           <div className="pointer-events-none absolute -right-20 -top-20 h-64 w-64 rounded-full bg-gold/10 blur-3xl" />
           <p className="heading-kicker mb-4">From the first chapter</p>
-          <h2 className="font-display text-3xl font-semibold text-[#f5f9f2]">{firstLore?.name}</h2>
+          <h2 className="font-display text-3xl font-semibold text-[var(--c-heading)]">{firstLore?.name}</h2>
           <p className="mt-4 max-w-xl text-sm leading-[1.9] text-mist/75">{firstLore?.description}</p>
           <Link to="/history" className="btn btn-ghost mt-7">
             Read all {meta.counts.history} chapters <ArrowRight size={15} />
@@ -198,11 +198,11 @@ export default function Home() {
           <ol className="relative space-y-4 border-l border-emerald-300/15 pl-6">
             {events.slice(0, 5).map((event) => (
               <li key={event.slug} className="relative">
-                <span className="absolute -left-[1.95rem] top-1 flex h-6 w-6 items-center justify-center rounded-full border border-gold/30 bg-[#0c1d14] font-display text-[0.6rem] text-gold">
+                <span className="absolute -left-[1.95rem] top-1 flex h-6 w-6 items-center justify-center rounded-full border border-gold/30 bg-[var(--c-bg-elevated)] font-display text-[0.6rem] text-gold">
                   {event.order}
                 </span>
                 <Link to={`/events/${event.slug}`} className="group block">
-                  <p className="font-display text-sm font-semibold text-[#edf5ec] transition group-hover:text-gold">{event.name}</p>
+                  <p className="font-display text-sm font-semibold text-[var(--c-heading)] transition group-hover:text-gold">{event.name}</p>
                   <p className="mt-0.5 line-clamp-1 text-[0.72rem] text-mist/50">{event.description}</p>
                 </Link>
               </li>
@@ -215,7 +215,7 @@ export default function Home() {
       <section className="glass relative overflow-hidden rounded-3xl px-7 py-10 text-center sm:px-12">
         <div className="pointer-events-none absolute inset-x-0 -top-24 mx-auto h-48 w-96 rounded-full bg-leaf/10 blur-3xl" />
         <BookOpen size={26} className="mx-auto mb-4 text-gold" strokeWidth={1.3} />
-        <h2 className="font-display text-2xl font-semibold text-[#f4f8f1] sm:text-3xl">Your adventure begins with a single land placement.</h2>
+        <h2 className="font-display text-2xl font-semibold text-[var(--c-heading)] sm:text-3xl">Your adventure begins with a single land placement.</h2>
         <p className="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-mist/70">
           Follow the setup guide, place your Artifacts, and walk the complete event order exactly as the original guide intended.
         </p>

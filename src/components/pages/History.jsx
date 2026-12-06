@@ -38,9 +38,9 @@ export default function History() {
 
       <div className="mb-8 grid grid-cols-2 gap-3 lg:grid-cols-4">
         <Stat icon={BookOpen} label="Chapters" value={history.length} />
-        <Stat icon={Sparkles} label="First chapter" value="I" accent="#e3bd72" />
-        <Stat icon={HistoryIcon} label="Age of lore" value="Ancient" accent="#c7a3e8" />
-        <Stat icon={Search} label="Shown now" value={results.length} accent="#79c7ff" />
+        <Stat icon={Sparkles} label="First chapter" value="I" accent="var(--c-gold)" />
+        <Stat icon={HistoryIcon} label="Age of lore" value="Ancient" accent="var(--c-purple)" />
+        <Stat icon={Search} label="Shown now" value={results.length} accent="var(--c-blue)" />
       </div>
 
       <div className="panel mb-10 p-4 sm:p-5">
@@ -58,7 +58,7 @@ export default function History() {
               const isOpen = expanded.has(chapter.slug) || Boolean(query.trim())
               return (
                 <div key={chapter.slug} className={`relative pl-12 md:w-[calc(50%-2rem)] md:pl-0 ${i % 2 ? 'md:ml-auto' : ''}`}>
-                  <span className="absolute left-[0.6rem] top-6 z-10 flex h-6 w-6 items-center justify-center rounded-full border border-gold/40 bg-[#0b1c14] font-display text-[0.55rem] text-gold shadow-[0_0_16px_-4px_rgba(227,189,114,0.7)] md:left-auto md:-right-[3.05rem] md:top-6" style={i % 2 ? { left: '-3.05rem', right: 'auto' } : {}}>
+                  <span className="absolute left-[0.6rem] top-6 z-10 flex h-6 w-6 items-center justify-center rounded-full border border-gold/40 bg-[var(--c-bg-elevated)] font-display text-[0.55rem] text-gold shadow-[0_0_16px_-4px_rgba(227,189,114,0.7)] md:left-auto md:-right-[3.05rem] md:top-6" style={i % 2 ? { left: '-3.05rem', right: 'auto' } : {}}>
                     {chapter.order}
                   </span>
                   <div className="panel panel-hover overflow-hidden">
@@ -67,7 +67,7 @@ export default function History() {
                         {String(chapter.order).padStart(2, '0')}
                       </span>
                       <span className="min-w-0 flex-1">
-                        <span className="block font-display text-lg font-semibold text-[#f2f7f0]">{chapter.name}</span>
+                        <span className="block font-display text-lg font-semibold text-[var(--c-heading)]">{chapter.name}</span>
                         <span className="mt-1 block line-clamp-2 text-[0.78rem] leading-relaxed text-mist/60">{chapter.description}</span>
                       </span>
                       <ChevronDown size={17} className={`mt-1 shrink-0 text-gold transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />

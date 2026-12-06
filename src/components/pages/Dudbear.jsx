@@ -36,7 +36,7 @@ export default function Dudbear() {
               <p className="font-display text-lg font-semibold text-gold">{word}</p>
               <p className="mt-0.5 text-[0.74rem] text-mist/60">{meaning}</p>
             </div>
-            <Badge color="#5ee0a0">word</Badge>
+            <Badge color="var(--c-leaf)">word</Badge>
           </div>
         ))}
       </div>
@@ -57,7 +57,7 @@ export default function Dudbear() {
                 {open ? <EyeOff size={15} /> : <Eye size={15} />}
               </span>
               <span className="min-w-0 flex-1">
-                <span className="block font-display text-sm font-semibold text-[#f0f6ee]">{phrase}</span>
+                <span className="block font-display text-sm font-semibold text-[var(--c-heading)]">{phrase}</span>
                 <span className={`mt-1 block text-[0.76rem] text-mist/60 transition ${open ? '' : 'blur-[5px] select-none'}`}>{meaning}</span>
               </span>
             </button>

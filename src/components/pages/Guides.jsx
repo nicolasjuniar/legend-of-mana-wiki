@@ -18,7 +18,7 @@ export default function Guides({ slug: propSlug }) {
       <div className="panel mx-auto max-w-xl px-6 py-16 text-center animate-rise">
         <BookOpen size={30} className="mx-auto mb-4 text-gold" strokeWidth={1.4} />
         <p className="heading-kicker mb-2">Missing page</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">That guide is not in the archive</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">That guide is not in the archive</h1>
         <div className="mt-7 flex flex-wrap justify-center gap-3">
           {guides.map((g) => <Link key={g.slug} to={`/guides/${g.slug}`} className="btn btn-primary">{g.name}</Link>)}
         </div>
@@ -40,7 +40,7 @@ export default function Guides({ slug: propSlug }) {
           : 'Everything you need before your first step: character, weapon, play area, Home and the path to Flip-Kick.'}
         icon={isSpeed ? Compass : BookOpen}
       >
-        <Badge color="#e3bd72"><Sparkles size={12} /> {guide.subtitle}</Badge>
+        <Badge color="var(--c-gold)"><Sparkles size={12} /> {guide.subtitle}</Badge>
       </PageHeader>
 
       <div className="grid gap-5 lg:grid-cols-[minmax(0,1fr)_300px]">
@@ -57,7 +57,7 @@ export default function Guides({ slug: propSlug }) {
                   <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-gold/15 bg-black/30">
                     {other.slug === 'speed-run' ? <Compass size={16} className="text-gold" /> : <BookOpen size={16} className="text-gold" />}
                   </div>
-                  <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[#edf5ea] group-hover:text-gold">{other.name}</span>
+                  <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[var(--c-heading)] group-hover:text-gold">{other.name}</span>
                   <ArrowRight size={14} className="shrink-0 text-mist/35 group-hover:text-gold" />
                 </Link>
               ))}

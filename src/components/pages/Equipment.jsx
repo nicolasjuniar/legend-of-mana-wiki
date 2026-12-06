@@ -25,8 +25,8 @@ function CategoryCard({ group }) {
         <Sprite src={group.image} alt={group.name} className="relative h-24 w-24 object-contain [image-rendering:pixelated] transition duration-300 group-hover:scale-110" />
       </div>
       <div className="flex items-center justify-between gap-2">
-        <h3 className="font-display text-lg font-semibold text-[#f3f8f2] group-hover:text-gold">{group.name}</h3>
-        <Badge color="#e3bd72">{group.items.length} items</Badge>
+        <h3 className="font-display text-lg font-semibold text-[var(--c-heading)] group-hover:text-gold">{group.name}</h3>
+        <Badge color="var(--c-gold)">{group.items.length} items</Badge>
       </div>
       <p className="mt-2 line-clamp-2 text-[0.76rem] leading-relaxed text-mist/60">
         {group.items.slice(0, 3).map((i) => i.name).join(' · ')}
@@ -93,7 +93,7 @@ function EquipmentDetail({ slug }) {
       <div className="panel mx-auto max-w-xl px-6 py-16 text-center animate-rise">
         <Sword size={30} className="mx-auto mb-4 text-gold" strokeWidth={1.4} />
         <p className="heading-kicker mb-2">Unknown category</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">No such equipment</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">No such equipment</h1>
         <Link to="/equipment" className="btn btn-primary mt-7">Browse equipment</Link>
       </div>
     )
@@ -117,13 +117,13 @@ function EquipmentDetail({ slug }) {
           </div>
           <div>
             <p className="heading-kicker mb-2">{group.group === 'weapons' ? 'Weapon' : 'Armor'} · Equipment</p>
-            <h1 className="font-display text-4xl font-semibold text-[#f3f8f2] sm:text-5xl">{group.name}</h1>
+            <h1 className="font-display text-4xl font-semibold text-[var(--c-heading)] sm:text-5xl">{group.name}</h1>
             <p className="mt-3 max-w-xl text-sm text-mist/70">
               {all.length} known pieces · Peak power {Math.max(...all.map((i) => i.power), 0)}. Hover over an acquisition to trace its source.
             </p>
             <div className="mt-4 flex flex-wrap gap-2">
-              <Badge color="#e3bd72"><Hammer size={12} /> {group.group}</Badge>
-              <Badge color="#5ee0a0"><Sparkles size={12} /> {all.length} entries</Badge>
+              <Badge color="var(--c-gold)"><Hammer size={12} /> {group.group}</Badge>
+              <Badge color="var(--c-leaf)"><Sparkles size={12} /> {all.length} entries</Badge>
             </div>
           </div>
         </div>
@@ -141,7 +141,7 @@ function EquipmentDetail({ slug }) {
               <div className="flex items-center gap-4">
                 <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-gold/20 bg-gold/5 font-display text-lg text-gold">✦</div>
                 <div className="min-w-0">
-                  <h3 className="font-display text-lg font-semibold text-[#f3f8f2]">{item.name}</h3>
+                  <h3 className="font-display text-lg font-semibold text-[var(--c-heading)]">{item.name}</h3>
                   <p className="mt-0.5 text-[0.72rem] text-mist/55">Base: <span className="text-gold/85">{item.base || '—'}</span></p>
                 </div>
               </div>
@@ -150,7 +150,7 @@ function EquipmentDetail({ slug }) {
                   <span>Power</span><span className="font-display text-base text-gold">{item.power || '—'}</span>
                 </div>
                 <div className="h-1.5 overflow-hidden rounded-full bg-emerald-950/80">
-                  <div className="h-full rounded-full" style={{ width: `${(item.power / maxPower) * 100}%`, background: 'linear-gradient(90deg, #e3bd7255, #e3bd72)' }} />
+                  <div className="h-full rounded-full" style={{ width: `${(item.power / maxPower) * 100}%`, background: 'linear-gradient(90deg, var(--c-gold)55, var(--c-gold))' }} />
                 </div>
                 <div className="mt-3 text-[0.7rem]"><Acquire data={item.acquire} /></div>
               </div>

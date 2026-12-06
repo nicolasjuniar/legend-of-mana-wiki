@@ -66,7 +66,7 @@ export default function Abilities() {
                   <Sprite src={ability.letterImage} alt="" className="h-10 w-10 object-contain [image-rendering:pixelated]" fallback="✦" />
                 </div>
                 <div className="min-w-0">
-                  <p className="truncate font-display text-sm font-semibold text-[#f1f7ef]">{ability.name}</p>
+                  <p className="truncate font-display text-sm font-semibold text-[var(--c-heading)]">{ability.name}</p>
                   <p className="mt-0.5 truncate text-[0.63rem] text-mist/50">{ability.reqs.length ? `Needs: ${ability.reqs.join(', ')}` : 'Base ability'}</p>
                 </div>
               </div>
@@ -92,10 +92,10 @@ export default function Abilities() {
                       <Sprite src={group.image} alt="" className="h-10 w-10 object-contain [image-rendering:pixelated]" />
                     </div>
                     <div className="min-w-0 flex-1">
-                      <h3 className="font-display text-lg font-semibold text-[#f3f8f2]">{group.name}</h3>
+                      <h3 className="font-display text-lg font-semibold text-[var(--c-heading)]">{group.name}</h3>
                       <p className="text-[0.7rem] uppercase tracking-wider text-mist/50">{group.techniques.length} special techniques</p>
                     </div>
-                    <Badge color="#e3bd72">{group.techniques.length}</Badge>
+                    <Badge color="var(--c-gold)">{group.techniques.length}</Badge>
                     <ChevronDown size={18} className={`shrink-0 text-gold transition-transform duration-300 ${isOpen ? 'rotate-180' : ''}`} />
                   </button>
                   {isOpen && (
@@ -104,7 +104,7 @@ export default function Abilities() {
                         {group.matches.map((tech) => (
                           <div key={tech.name} className="rounded-xl border border-emerald-300/8 bg-black/25 p-3">
                             <div className="flex items-start justify-between gap-2">
-                              <h4 className="font-display text-sm font-semibold text-[#edf5ea]">{tech.name}</h4>
+                              <h4 className="font-display text-sm font-semibold text-[var(--c-heading)]">{tech.name}</h4>
                               <span className="chip shrink-0 border-gold/25 text-gold">{tech.cost} ST</span>
                             </div>
                             <div className="mt-2 flex flex-wrap items-center gap-1.5">

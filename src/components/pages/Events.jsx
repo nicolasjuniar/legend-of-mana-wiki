@@ -20,7 +20,7 @@ const plain = (text) =>
 
 function Medallion({ children, large = false }) {
   return (
-    <div className={`relative flex shrink-0 items-center justify-center rounded-full border border-gold/40 bg-gradient-to-br from-[#3b3520] via-[#19271b] to-[#0a140e] font-display font-semibold text-gold shadow-[0_0_28px_-8px_rgba(227,189,114,0.75)] ${large ? 'h-20 w-20 text-2xl sm:h-24 sm:w-24 sm:text-3xl' : 'h-12 w-12 text-sm'}`}>
+    <div className={`relative flex shrink-0 items-center justify-center rounded-full border border-gold/40 bg-gradient-to-br from-[#3b3520] via-[#19271b] to-[var(--c-bg-elevated)] font-display font-semibold text-gold shadow-[0_0_28px_-8px_rgba(227,189,114,0.75)] ${large ? 'h-20 w-20 text-2xl sm:h-24 sm:w-24 sm:text-3xl' : 'h-12 w-12 text-sm'}`}>
       <span className="absolute inset-1 rounded-full border border-dashed border-gold/20" />
       <span className="relative">{children}</span>
     </div>
@@ -109,11 +109,11 @@ function EventList() {
                   </span>
                   <ArrowRight size={15} className="shrink-0 text-mist/30 transition duration-300 group-hover:translate-x-1 group-hover:text-gold" />
                 </div>
-                <h3 className="font-display text-lg font-semibold leading-snug text-[#f3f8f2] transition group-hover:text-gold">
+                <h3 className="font-display text-lg font-semibold leading-snug text-[var(--c-heading)] transition group-hover:text-gold">
                   {event.name}
                 </h3>
                 {event.arc && (
-                  <div className="mt-2"><Badge color="#5ee0a0">{event.arc}</Badge></div>
+                  <div className="mt-2"><Badge color="var(--c-leaf)">{event.arc}</Badge></div>
                 )}
                 <p className="mt-3 line-clamp-2 text-[0.78rem] leading-relaxed text-mist/60">
                   {plain(event.description)}
@@ -136,7 +136,7 @@ function UnknownEvent() {
         <Compass size={30} strokeWidth={1.5} />
       </div>
       <p className="heading-kicker mt-5">Uncharted territory</p>
-      <h1 className="mt-2 font-display text-3xl font-semibold text-[#f3f8f2]">This event is not in the chronicle</h1>
+      <h1 className="mt-2 font-display text-3xl font-semibold text-[var(--c-heading)]">This event is not in the chronicle</h1>
       <p className="mx-auto mt-3 max-w-sm text-sm leading-relaxed text-mist/65">
         The trail you followed fades into the forest. Try the full walkthrough index and pick up the story from there.
       </p>
@@ -172,11 +172,11 @@ function EventDetail({ slug }) {
           <Medallion large>{String(event.order).padStart(2, '0')}</Medallion>
           <div className="min-w-0 flex-1">
             <p className="heading-kicker mb-2">Chapter {String(event.order).padStart(2, '0')} · {events.length} total</p>
-            <h1 className="font-display text-3xl font-semibold leading-tight text-[#f3f8f2] sm:text-[2.5rem]">
+            <h1 className="font-display text-3xl font-semibold leading-tight text-[var(--c-heading)] sm:text-[2.5rem]">
               {event.name}
             </h1>
             <div className="mt-3 flex flex-wrap items-center gap-2">
-              {event.arc ? <Badge color="#e3bd72">Arc · {event.arc}</Badge> : <Badge color="#9ee7bd">Standalone event</Badge>}
+              {event.arc ? <Badge color="var(--c-gold)">Arc · {event.arc}</Badge> : <Badge color="var(--c-leaf)">Standalone event</Badge>}
               <span className="text-[0.7rem] uppercase tracking-[0.18em] text-mist/45">Walkthrough guide</span>
             </div>
           </div>
@@ -207,7 +207,7 @@ function EventDetail({ slug }) {
           <div className="panel p-5">
             <div className="mb-4 flex items-center gap-2">
               <BookMarked size={16} className="text-gold" />
-              <h2 className="font-display text-lg text-[#f3f8f2]">Story arc</h2>
+              <h2 className="font-display text-lg text-[var(--c-heading)]">Story arc</h2>
             </div>
             <div className="flex flex-wrap gap-2">
               <Link to="/events" className="chip chip-active">All arcs</Link>
@@ -225,7 +225,7 @@ function EventDetail({ slug }) {
           </div>
 
           <div className="panel p-5">
-            <h2 className="mb-4 font-display text-lg text-[#f3f8f2]">
+            <h2 className="mb-4 font-display text-lg text-[var(--c-heading)]">
               {sameArc.length ? 'Same arc' : 'Nearby events'}
             </h2>
             <ul className="space-y-1.5">
@@ -236,7 +236,7 @@ function EventDetail({ slug }) {
                     className={`group flex items-center gap-3 rounded-xl px-2.5 py-2 transition hover:bg-emerald-300/8 ${item.slug === slug ? 'bg-gold/10' : ''}`}
                   >
                     <span className="font-display text-xs text-gold/75">{String(item.order).padStart(2, '0')}</span>
-                    <span className="min-w-0 flex-1 truncate text-[0.78rem] text-mist/70 transition group-hover:text-[#f3f8f2]">
+                    <span className="min-w-0 flex-1 truncate text-[0.78rem] text-mist/70 transition group-hover:text-[var(--c-heading)]">
                       {item.name}
                     </span>
                     <ArrowRight size={12} className="shrink-0 text-transparent transition group-hover:translate-x-0.5 group-hover:text-gold" />
@@ -256,7 +256,7 @@ function EventDetail({ slug }) {
             </span>
             <span className="min-w-0">
               <span className="block text-[0.62rem] font-bold uppercase tracking-[0.2em] text-gold/70">Previous event</span>
-              <span className="block truncate font-display text-sm text-[#f3f8f2]">{prev.name}</span>
+              <span className="block truncate font-display text-sm text-[var(--c-heading)]">{prev.name}</span>
             </span>
           </Link>
         ) : (
@@ -275,7 +275,7 @@ function EventDetail({ slug }) {
             </span>
             <span className="min-w-0 flex-1">
               <span className="block text-[0.62rem] font-bold uppercase tracking-[0.2em] text-gold/70">Next event</span>
-              <span className="block truncate font-display text-sm text-[#f3f8f2]">{next.name}</span>
+              <span className="block truncate font-display text-sm text-[var(--c-heading)]">{next.name}</span>
             </span>
           </Link>
         ) : (

@@ -28,13 +28,13 @@ export default function Recipes() {
             <div className="relative flex items-start justify-between gap-4">
               <div>
                 <p className="heading-kicker mb-2">Recipe {String(i + 1).padStart(2, '0')}</p>
-                <h3 className="font-display text-2xl font-semibold text-[#f4f8f1]">{recipe.name}</h3>
+                <h3 className="font-display text-2xl font-semibold text-[var(--c-heading)]">{recipe.name}</h3>
               </div>
               <div className="flex h-12 w-12 shrink-0 items-center justify-center rounded-xl border border-gold/25 bg-gold/5 text-gold">
                 <FlaskConical size={22} strokeWidth={1.5} />
               </div>
             </div>
-            {recipe.result && <div className="relative mt-4"><Badge color="#e3bd72">{recipe.result}</Badge></div>}
+            {recipe.result && <div className="relative mt-4"><Badge color="var(--c-gold)">{recipe.result}</Badge></div>}
 
             <div className="relative mt-6 rounded-xl border border-emerald-300/10 bg-black/25 p-4">
               <p className="mb-3 text-[0.66rem] font-bold uppercase tracking-[0.2em] text-mist/50">Ingredients</p>

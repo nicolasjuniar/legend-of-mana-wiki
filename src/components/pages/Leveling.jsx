@@ -6,8 +6,8 @@ import SourceNote from '../SourceNote'
 import { leveling, statNames } from '../../data/gamefaqs'
 
 const gainColor = (n) => {
-  if (n >= 2) return { color: '#e3bd72', bg: 'rgba(227,189,114,0.18)' }
-  if (n === 1) return { color: '#9ee7bd', bg: 'rgba(94,224,160,0.10)' }
+  if (n >= 2) return { color: 'var(--c-gold)', bg: 'rgba(227,189,114,0.18)' }
+  if (n === 1) return { color: 'var(--c-leaf)', bg: 'rgba(94,224,160,0.10)' }
   return { color: 'rgba(185,212,194,0.3)', bg: 'transparent' }
 }
 
@@ -30,9 +30,9 @@ export default function Leveling() {
       />
 
       <div className="glass mb-8 grid gap-4 rounded-2xl p-5 sm:grid-cols-3">
-        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">04</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[#eef6ec]">Four-level cycle</b><br />Gains repeat every four level ups.</p></div>
-        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">07</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[#eef6ec]">Stats affected</b><br />Power, Skill, Defense, Magic, HP, Spirit and Charm.</p></div>
-        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">11</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[#eef6ec]">Weapon paths</b><br />Each weapon has its own growth pattern and caps.</p></div>
+        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">04</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[var(--c-heading)]">Four-level cycle</b><br />Gains repeat every four level ups.</p></div>
+        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">07</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[var(--c-heading)]">Stats affected</b><br />Power, Skill, Defense, Magic, HP, Spirit and Charm.</p></div>
+        <div className="flex items-start gap-3"><span className="font-display text-2xl text-gold">11</span><p className="text-sm leading-relaxed text-mist/70"><b className="text-[var(--c-heading)]">Weapon paths</b><br />Each weapon has its own growth pattern and caps.</p></div>
       </div>
 
       <SectionTitle icon={TrendingUp} note="Select a weapon">Growth Tables</SectionTitle>
@@ -43,12 +43,12 @@ export default function Leveling() {
       </div>
 
       <div className="panel mt-5 overflow-hidden">
-        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-300/10 bg-[#0d2117] px-5 py-4">
+        <div className="flex flex-wrap items-center justify-between gap-3 border-b border-emerald-300/10 bg-[var(--c-surface)] px-5 py-4">
           <div>
             <p className="heading-kicker">Selected path</p>
-            <h3 className="font-display text-2xl font-semibold text-[#f4f8f1]">{weapon.weapon}</h3>
+            <h3 className="font-display text-2xl font-semibold text-[var(--c-heading)]">{weapon.weapon}</h3>
           </div>
-          <Badge color="#e3bd72"><Sparkles size={12} /> 4-step cycle</Badge>
+          <Badge color="var(--c-gold)"><Sparkles size={12} /> 4-step cycle</Badge>
         </div>
         <div className="overflow-x-auto p-3 sm:p-5">
           <table className="w-full min-w-[620px] border-collapse text-center text-sm">
@@ -74,7 +74,7 @@ export default function Leveling() {
               ))}
               <tr className="border-t border-gold/25 bg-gold/[0.04]">
                 <td className="px-3 py-3 text-left font-bold text-gold">Final cap</td>
-                {weapon.finals.map((n, j) => <td key={j} className="px-2 py-3 font-display text-lg font-semibold text-[#f5e6bf]">{n}</td>)}
+                {weapon.finals.map((n, j) => <td key={j} className="px-2 py-3 font-display text-lg font-semibold text-[var(--c-gold)]">{n}</td>)}
               </tr>
             </tbody>
           </table>
@@ -83,7 +83,7 @@ export default function Leveling() {
 
       <div className="glass mt-5 flex items-start gap-3 rounded-xl p-4 text-sm leading-relaxed text-mist/65">
         <Info size={18} className="mt-0.5 shrink-0 text-gold" />
-        <p>Caps assume that weapon is equipped for <b className="text-[#eef6ec]">every</b> level up. Mixing weapons changes the pattern — switch deliberately near a cap if you want to balance your build.</p>
+        <p>Caps assume that weapon is equipped for <b className="text-[var(--c-heading)]">every</b> level up. Mixing weapons changes the pattern — switch deliberately near a cap if you want to balance your build.</p>
       </div>
 
       <div className="mt-12">

@@ -10,7 +10,7 @@ import produce from '../../data/produce.json'
 
 const byName = [...produce].sort((a, b) => a.name.localeCompare(b.name))
 const norm = (s) => String(s || '').toLowerCase().replace(/['’]/g, '')
-const colorOf = (color) => COLOR_HEX[color] || '#9ec9f0'
+const colorOf = (color) => COLOR_HEX[color] || 'var(--c-blue)'
 
 function ProduceTile({ item, hero = false }) {
   const color = colorOf(item.color)
@@ -39,7 +39,7 @@ function NavLink({ item, dir }) {
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/20 bg-gold/5 text-gold transition group-hover:border-gold/50"><Icon size={17} /></span>
       <span className="min-w-0">
         <span className="block text-[0.6rem] font-bold uppercase tracking-[0.2em] text-mist/50">{dir === 'prev' ? 'Previous' : 'Next'} crop</span>
-        <span className="block truncate font-display text-base text-[#f3f8f2] group-hover:text-gold">{item.name}</span>
+        <span className="block truncate font-display text-base text-[var(--c-heading)] group-hover:text-gold">{item.name}</span>
       </span>
     </Link>
   )
@@ -89,7 +89,7 @@ function ProduceList() {
               <ProduceTile item={item} />
               <div className="px-1 pb-1 pt-3">
                 <div className="flex items-start justify-between gap-2">
-                  <h3 className="font-display text-lg font-semibold text-[#f3f8f2] group-hover:text-gold">{item.name}</h3>
+                  <h3 className="font-display text-lg font-semibold text-[var(--c-heading)] group-hover:text-gold">{item.name}</h3>
                   <Badge color={colorOf(item.color)}>{item.color}</Badge>
                 </div>
                 <div className="mt-2 flex flex-wrap gap-1.5">
@@ -115,7 +115,7 @@ function ProduceDetail({ slug }) {
       <div className="panel mx-auto max-w-xl px-6 py-16 text-center animate-rise">
         <Sprout size={30} className="mx-auto mb-4 text-gold" strokeWidth={1.4} />
         <p className="heading-kicker mb-2">Unknown crop</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">Nothing grows here</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">Nothing grows here</h1>
         <Link to="/produce" className="btn btn-primary mt-7">Back to the garden</Link>
       </div>
     )
@@ -132,10 +132,10 @@ function ProduceDetail({ slug }) {
           <ProduceTile item={item} hero />
           <div className="flex flex-col justify-center">
             <p className="heading-kicker mb-2">Garden · Crop {String(index + 1).padStart(2, '0')}</p>
-            <h1 className="font-display text-4xl font-semibold text-[#f3f8f2] sm:text-5xl">{item.name}</h1>
+            <h1 className="font-display text-4xl font-semibold text-[var(--c-heading)] sm:text-5xl">{item.name}</h1>
             <div className="mt-5 flex flex-wrap gap-2">
               <Badge color={color}><Sprout size={12} /> {titleCase(item.color)} produce</Badge>
-              <Badge color="#e3bd72"><Dna size={12} /> {Object.keys(item.seeds).length} seed crosses</Badge>
+              <Badge color="var(--c-gold)"><Dna size={12} /> {Object.keys(item.seeds).length} seed crosses</Badge>
             </div>
             <div className="mt-7 grid gap-6 sm:grid-cols-2">
               <div>
@@ -176,7 +176,7 @@ function ProduceDetail({ slug }) {
             return (
               <div key={cross} className="rounded-xl border border-emerald-300/8 bg-black/20 px-4 py-3">
                 <div className="mb-2 flex items-center justify-between gap-3">
-                  <span className="text-sm font-semibold text-[#e9f4ea]">{cross}</span>
+                  <span className="text-sm font-semibold text-[var(--c-heading)]">{cross}</span>
                   <span className="font-display text-lg" style={{ color }}>{chance}%</span>
                 </div>
                 <div className="h-1.5 overflow-hidden rounded-full bg-emerald-950/80">

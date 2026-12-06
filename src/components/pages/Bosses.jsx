@@ -12,7 +12,7 @@ import events from '../../data/events.json'
 
 const norm = (s) => String(s || '').toLowerCase().replace(/['’]/g, '').replace(/[^a-z0-9]+/g, ' ')
 const difficultyOf = (d) => Number(String(d).split('/')[0].trim()) || 0
-const tintOf = (d) => d >= 5 ? '#ef6a6a' : d >= 4 ? '#ec9a55' : d >= 3 ? '#e8c95c' : '#5ee0a0'
+const tintOf = (d) => d >= 5 ? 'var(--c-coral)' : d >= 4 ? 'var(--c-orange)' : d >= 3 ? 'var(--c-gold)' : 'var(--c-leaf)'
 
 const linkedEvent = (where) => {
   const part = String(where).split('·').pop() || ''
@@ -76,7 +76,7 @@ export default function Bosses() {
                 </div>
                 <div className="min-w-0 flex-1">
                   <div className="flex items-start justify-between gap-2">
-                    <h3 className="font-display text-base font-semibold leading-snug text-[#f2f7f0]">{boss.name}</h3>
+                    <h3 className="font-display text-base font-semibold leading-snug text-[var(--c-heading)]">{boss.name}</h3>
                     <Badge color={tint}>{boss.size}</Badge>
                   </div>
                   <p className="mt-1.5 line-clamp-2 text-[0.74rem] leading-relaxed text-mist/60">{boss.where}</p>

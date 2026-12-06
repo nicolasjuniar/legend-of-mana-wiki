@@ -26,7 +26,7 @@ export default function Extras() {
       <section className="grid gap-4 lg:grid-cols-[1.2fr_0.8fr]">
         <div className="panel p-6 sm:p-8">
           <p className="heading-kicker mb-3">About this project</p>
-          <h2 className="font-display text-2xl font-semibold text-[#f4f8f1]">An archive that travels with you</h2>
+          <h2 className="font-display text-2xl font-semibold text-[var(--c-heading)]">An archive that travels with you</h2>
           <p className="mt-4 text-sm leading-[1.9] text-mist/75">
             This wiki is a completely offline React build. The core pages, sprites, maps and lore come from the public
             source of <span className="text-gold">legendofmana.info</span>, while the GameFAQs Compendium adds structured facts from community guides on <span className="text-gold">GameFAQs</span>. Everything is bundled into the app — no network connection is needed after installation.
@@ -35,16 +35,16 @@ export default function Extras() {
             Data is organized into searchable encyclopedias and walkthroughs, so you can plan a run, identify a drop, or read the world's history while the console is switched off.
           </p>
           <div className="mt-6 flex flex-wrap gap-2">
-            <Badge color="#5ee0a0">React + Tailwind</Badge>
-            <Badge color="#e3bd72">Fully offline</Badge>
-            <Badge color="#c7a3e8">Scraped dataset</Badge>
+            <Badge color="var(--c-leaf)">React + Tailwind</Badge>
+            <Badge color="var(--c-gold)">Fully offline</Badge>
+            <Badge color="var(--c-purple)">Scraped dataset</Badge>
           </div>
         </div>
 
         <div className="panel relative overflow-hidden p-6 sm:p-8">
           <div className="pointer-events-none absolute -right-16 -top-16 h-48 w-48 rounded-full bg-gold/10 blur-3xl" />
           <p className="heading-kicker mb-4">Attribution</p>
-          <a href="https://legendofmana.info/" target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 font-display text-xl text-[#f4f8f1] hover:text-gold">
+          <a href="https://legendofmana.info/" target="_blank" rel="noreferrer" className="group inline-flex items-center gap-2 font-display text-xl text-[var(--c-heading)] hover:text-gold">
             legendofmana.info <ExternalLink size={15} className="text-gold/70 transition group-hover:translate-x-0.5" />
           </a>
           <p className="mt-3 text-sm leading-relaxed text-mist/70">
@@ -61,9 +61,9 @@ export default function Extras() {
         <SectionTitle icon={Database} note="Bundled in this build">By the numbers</SectionTitle>
         <div className="mt-5 grid grid-cols-2 gap-3 lg:grid-cols-4">
           <Stat icon={Bug} label="Monsters & pets" value={counts.monsters} />
-          <Stat icon={ScrollText} label="Events" value={counts.events} accent="#e3bd72" />
-          <Stat icon={Map} label="Locations" value={counts.maps} accent="#79c7ff" />
-          <Stat icon={History} label="Lore chapters" value={counts.history} accent="#c7a3e8" />
+          <Stat icon={ScrollText} label="Events" value={counts.events} accent="var(--c-gold)" />
+          <Stat icon={Map} label="Locations" value={counts.maps} accent="var(--c-blue)" />
+          <Stat icon={History} label="Lore chapters" value={counts.history} accent="var(--c-purple)" />
         </div>
         <p className="mt-3 text-center text-[0.7rem] uppercase tracking-[0.2em] text-mist/45">{total} records in the offline archive</p>
       </section>
@@ -74,14 +74,14 @@ export default function Extras() {
           <div className="glass flex items-start gap-4 rounded-2xl p-5">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gold/20 bg-gold/5 text-gold"><Keyboard size={20} strokeWidth={1.5} /></div>
             <div>
-              <p className="font-display text-lg text-[#f2f7f0]">Find anything, instantly</p>
+              <p className="font-display text-lg text-[var(--c-heading)]">Find anything, instantly</p>
               <p className="mt-1.5 text-sm leading-relaxed text-mist/65">Press <b className="text-gold">⌘K</b> (or <b className="text-gold">Ctrl+K</b>) to search monsters, events, items, techniques and lore from anywhere in the wiki.</p>
             </div>
           </div>
           <div className="glass flex items-start gap-4 rounded-2xl p-5">
             <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl border border-gold/20 bg-gold/5 text-gold"><Search size={20} strokeWidth={1.5} /></div>
             <div>
-              <p className="font-display text-lg text-[#f2f7f0]">Every list is filterable</p>
+              <p className="font-display text-lg text-[var(--c-heading)]">Every list is filterable</p>
               <p className="mt-1.5 text-sm leading-relaxed text-mist/65">Bestiary by creature type, produce by colour, events by story arc. Use the arrows in search results to move quickly.</p>
             </div>
           </div>
@@ -96,7 +96,7 @@ export default function Extras() {
             return (
               <Link key={item.to} to={item.to} className="panel panel-hover group flex items-center gap-3 p-4">
                 <Icon size={18} className="shrink-0 text-gold" strokeWidth={1.5} />
-                <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[#edf5ea] group-hover:text-gold">{item.label}</span>
+                <span className="min-w-0 flex-1 truncate text-sm font-semibold text-[var(--c-heading)] group-hover:text-gold">{item.label}</span>
                 <ArrowRight size={14} className="text-mist/30 transition group-hover:translate-x-1 group-hover:text-gold" />
               </Link>
             )
@@ -114,7 +114,7 @@ export default function Extras() {
             <a key={source.id} href={source.url} target="_blank" rel="noreferrer" className="panel panel-hover group flex items-start gap-3 p-4">
               <ExternalLink size={14} className="mt-0.5 shrink-0 text-gold/60" />
               <span className="min-w-0">
-                <span className="block truncate text-sm font-semibold text-[#edf5ea] group-hover:text-gold">{source.title}</span>
+                <span className="block truncate text-sm font-semibold text-[var(--c-heading)] group-hover:text-gold">{source.title}</span>
                 <span className="block text-[0.7rem] text-mist/50">{source.author} · {source.use}</span>
               </span>
             </a>

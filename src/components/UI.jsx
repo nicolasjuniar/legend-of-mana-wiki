@@ -14,7 +14,7 @@ export function PageHeader({ kicker, title, subtitle, icon: Icon, children }) {
         )}
         <div className="min-w-0 flex-1">
           <p className="heading-kicker mb-2">{kicker}</p>
-          <h1 className="font-display text-3xl font-semibold tracking-tight text-[#f5f9f2] sm:text-[2.6rem] sm:leading-tight">
+          <h1 className="font-display text-3xl font-semibold tracking-tight text-[var(--c-heading)] sm:text-[2.6rem] sm:leading-tight">
             {title}
           </h1>
           {subtitle && <p className="mt-2 max-w-2xl text-sm leading-relaxed text-mist/80 sm:text-base">{subtitle}</p>}
@@ -37,7 +37,7 @@ export function SectionTitle({ children, note, icon: Icon }) {
   )
 }
 
-export function Badge({ children, color = '#e3bd72', className = '' }) {
+export function Badge({ children, color = 'var(--c-gold)', className = '' }) {
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] ${className}`}
@@ -48,7 +48,7 @@ export function Badge({ children, color = '#e3bd72', className = '' }) {
   )
 }
 
-export function Stat({ label, value, icon: Icon, accent = '#5ee0a0' }) {
+export function Stat({ label, value, icon: Icon, accent = 'var(--c-leaf)' }) {
   return (
     <div className="panel panel-hover flex items-center gap-4 p-4">
       {Icon && (
@@ -57,7 +57,7 @@ export function Stat({ label, value, icon: Icon, accent = '#5ee0a0' }) {
         </div>
       )}
       <div>
-        <div className="font-display text-2xl font-semibold leading-none text-[#f2f7f0]">{value}</div>
+        <div className="font-display text-2xl font-semibold leading-none text-[var(--c-heading)]">{value}</div>
         <div className="mt-1 text-[0.66rem] font-bold uppercase tracking-[0.18em] text-mist/55">{label}</div>
       </div>
     </div>
@@ -98,7 +98,7 @@ export function EmptyState({ query, onClear }) {
   return (
     <div className="panel flex flex-col items-center gap-3 px-6 py-16 text-center">
       <Sparkles size={30} className="text-gold/60" strokeWidth={1.3} />
-      <p className="font-display text-xl text-[#f2f7f0]">No entries found</p>
+      <p className="font-display text-xl text-[var(--c-heading)]">No entries found</p>
       <p className="max-w-sm text-sm text-mist/65">
         {query ? `Nothing matches “${query}” in this archive.` : 'Try a different filter.'}
       </p>
@@ -129,7 +129,7 @@ export function Sprite({ src, alt, className = '', fallback }) {
   return <img src={src} alt={alt || ''} className={className} loading="lazy" />
 }
 
-export function Meter({ label, value, max = 10, color = '#5ee0a0' }) {
+export function Meter({ label, value, max = 10, color = 'var(--c-leaf)' }) {
   const numeric = Number(value) || 0
   const pct = Math.min(100, Math.max(0, (numeric / max) * 100))
   return (
@@ -149,7 +149,7 @@ export function InfoRow({ label, children }) {
   return (
     <div className="flex flex-wrap items-start gap-3 border-b border-emerald-300/8 py-2.5 last:border-0">
       <span className="w-28 shrink-0 text-[0.66rem] font-bold uppercase tracking-[0.15em] text-mist/50">{label}</span>
-      <span className="flex-1 text-sm text-[#d7e9dc]">{children || '—'}</span>
+      <span className="flex-1 text-sm text-[var(--c-text)]">{children || '—'}</span>
     </div>
   )
 }

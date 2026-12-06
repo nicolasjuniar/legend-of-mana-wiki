@@ -59,7 +59,7 @@ export default function SearchModal({ open, onClose }) {
             value={query}
             onChange={(e) => { setQuery(e.target.value); setActive(0) }}
             placeholder="Search monsters, events, items, lore…"
-            className="w-full bg-transparent text-base text-[#eef7f0] outline-none placeholder:text-mist/40"
+            className="w-full bg-transparent text-base text-[var(--c-heading)] outline-none placeholder:text-mist/40"
           />
           <button onClick={onClose} className="rounded-md p-1 text-mist/50 transition hover:bg-white/5 hover:text-white" aria-label="Close search">
             <X size={18} />
@@ -83,7 +83,7 @@ export default function SearchModal({ open, onClose }) {
               onClick={() => { navigate(entry.path, { state: { focus: entry.label, type: entry.type } }); onClose() }}
               className={`flex w-full items-center gap-3 rounded-xl px-3 py-2.5 text-left transition ${i === active ? 'bg-emerald-300/10 ring-1 ring-emerald-300/15' : 'hover:bg-white/[0.03]'}`}
             >
-              <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-emerald-300/10 bg-[#0b1b13]">
+              <div className="flex h-10 w-10 shrink-0 items-center justify-center overflow-hidden rounded-lg border border-emerald-300/10 bg-[var(--c-bg-elevated)]">
                 {entry.image ? (
                   <img src={entry.image} alt="" className="h-full w-full object-contain p-1" />
                 ) : (
@@ -91,7 +91,7 @@ export default function SearchModal({ open, onClose }) {
                 )}
               </div>
               <div className="min-w-0 flex-1">
-                <p className="truncate text-sm font-semibold text-[#eaf5ec]">{entry.label}</p>
+                <p className="truncate text-sm font-semibold text-[var(--c-heading)]">{entry.label}</p>
                 <p className="truncate text-[0.7rem] text-mist/50">{entry.hint}</p>
               </div>
               <span className="shrink-0 rounded-full border border-gold/20 bg-gold/5 px-2 py-0.5 text-[0.6rem] font-bold uppercase tracking-wider text-gold/80">

@@ -33,7 +33,7 @@ function MapNav({ item, dir }) {
       <span className="flex h-9 w-9 shrink-0 items-center justify-center rounded-full border border-gold/20 bg-gold/5 text-gold transition group-hover:border-gold/50"><Icon size={17} /></span>
       <span className="min-w-0">
         <span className="block text-[0.6rem] font-bold uppercase tracking-[0.2em] text-mist/50">{dir === 'prev' ? 'Previous' : 'Next'} location</span>
-        <span className="block truncate font-display text-base text-[#f3f8f2] group-hover:text-gold">{item.name}</span>
+        <span className="block truncate font-display text-base text-[var(--c-heading)] group-hover:text-gold">{item.name}</span>
       </span>
     </Link>
   )
@@ -112,12 +112,12 @@ function MapList() {
                 ) : (
                   <div className="flex h-full items-center justify-center font-display text-4xl text-emerald-200/20">✦</div>
                 )}
-                <div className="absolute inset-0 bg-gradient-to-t from-[#08150e] via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[var(--c-bg-elevated)] via-transparent to-transparent" />
                 <span className="absolute bottom-2 right-3 text-[0.62rem] font-bold uppercase tracking-[0.2em] text-gold/80">Map</span>
               </div>
               <div className="p-4">
-                <h3 className="font-display text-lg font-semibold text-[#f3f8f2] group-hover:text-gold">{item.name}</h3>
-                {item.artifact && <div className="mt-2"><Badge color="#e3bd72"><Sparkles size={11} /> {item.artifact}</Badge></div>}
+                <h3 className="font-display text-lg font-semibold text-[var(--c-heading)] group-hover:text-gold">{item.name}</h3>
+                {item.artifact && <div className="mt-2"><Badge color="var(--c-gold)"><Sparkles size={11} /> {item.artifact}</Badge></div>}
                 <p className="mt-2 line-clamp-2 text-[0.74rem] leading-relaxed text-mist/60">{item.description}</p>
               </div>
             </Link>
@@ -139,7 +139,7 @@ function MapDetail({ slug }) {
       <div className="panel mx-auto max-w-xl px-6 py-16 text-center animate-rise">
         <MapIcon size={30} className="mx-auto mb-4 text-gold" strokeWidth={1.4} />
         <p className="heading-kicker mb-2">Uncharted</p>
-        <h1 className="font-display text-3xl text-[#f3f8f2]">No map by that name</h1>
+        <h1 className="font-display text-3xl text-[var(--c-heading)]">No map by that name</h1>
         <Link to="/maps" className="btn btn-primary mt-7">Back to the atlas</Link>
       </div>
     )
@@ -155,7 +155,7 @@ function MapDetail({ slug }) {
         subtitle={item.description || 'A land of Fa’Diel, waiting to be placed on the World Map.'}
         icon={MapIcon}
       >
-        {item.artifact && <Badge color="#e3bd72"><Sparkles size={12} /> {item.artifact}</Badge>}
+        {item.artifact && <Badge color="var(--c-gold)"><Sparkles size={12} /> {item.artifact}</Badge>}
       </PageHeader>
 
       <div className="grid gap-5 lg:grid-cols-[1.3fr_0.7fr]">
@@ -181,7 +181,7 @@ function MapDetail({ slug }) {
             <div className="panel relative overflow-hidden p-5 sm:p-6">
               <div className="pointer-events-none absolute -right-12 -top-12 h-40 w-40 rounded-full bg-gold/10 blur-3xl" />
               <p className="heading-kicker mb-2">Associated Artifact</p>
-              <h3 className="font-display text-2xl text-[#f4f8f1]">{item.artifact}</h3>
+              <h3 className="font-display text-2xl text-[var(--c-heading)]">{item.artifact}</h3>
               <p className="mt-2 text-sm leading-relaxed text-mist/65">
                 Place this Artifact in the correct World Map space to make {item.name} appear in your world.
               </p>

@@ -32,7 +32,7 @@ export default function Smithing() {
                 <div className="flex h-11 w-11 items-center justify-center rounded-xl border border-gold/20 bg-gold/5 text-gold">
                   <Icon size={20} strokeWidth={1.5} />
                 </div>
-                <h3 className="font-display text-lg font-semibold text-[#f1f7ef]">{title}</h3>
+                <h3 className="font-display text-lg font-semibold text-[var(--c-heading)]">{title}</h3>
               </div>
               <p className="mt-4 text-sm leading-relaxed text-mist/65">{text}</p>
             </div>
@@ -45,7 +45,7 @@ export default function Smithing() {
         <div className="stagger mt-5 grid gap-3 sm:grid-cols-2 lg:grid-cols-5">
           {smithing.cards.map(([name, desc]) => (
             <div key={name} className="panel p-4">
-              <Badge color="#e3bd72">{name}</Badge>
+              <Badge color="var(--c-gold)">{name}</Badge>
               <p className="mt-3 text-[0.78rem] leading-relaxed text-mist/65">{desc}</p>
             </div>
           ))}
@@ -58,7 +58,7 @@ export default function Smithing() {
           <ul className="mt-5 space-y-3">
             {smithing.tips.map((tip) => (
               <li key={tip} className="flex gap-3 text-sm leading-relaxed text-mist/70">
-                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold shadow-[0_0_8px_#e3bd72]" />
+                <span className="mt-1.5 h-1.5 w-1.5 shrink-0 rounded-full bg-gold shadow-[0_0_8px_var(--c-gold)]" />
                 {tip}
               </li>
             ))}
@@ -67,7 +67,7 @@ export default function Smithing() {
         <div className="panel relative overflow-hidden p-5 sm:p-7">
           <div className="pointer-events-none absolute -bottom-16 -left-10 h-48 w-48 rounded-full bg-leaf/10 blur-3xl" />
           <p className="heading-kicker mb-3">Ready to forge?</p>
-          <h3 className="font-display text-2xl font-semibold text-[#f3f8f1]">Known tempering recipes</h3>
+          <h3 className="font-display text-2xl font-semibold text-[var(--c-heading)]">Known tempering recipes</h3>
           <p className="mt-2 text-sm leading-relaxed text-mist/65">See the exact ingredient lists for the game's headline forging recipes.</p>
           <Link to="/recipes" className="btn btn-primary mt-6">Open the recipes <ArrowRight size={15} /></Link>
         </div>
