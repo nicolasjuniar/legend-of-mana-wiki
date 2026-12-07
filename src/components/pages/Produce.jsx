@@ -16,8 +16,8 @@ function ProduceTile({ item, hero = false }) {
   const color = colorOf(item.color)
   return (
     <div className={`relative flex items-center justify-center overflow-hidden rounded-2xl border border-emerald-300/10 bg-[#050f0a] ${hero ? 'h-64 sm:h-80' : 'h-36'}`}>
-      <div className="absolute inset-0" style={{ background: `radial-gradient(circle at 50% 58%, ${color}38 0%, ${color}10 45%, transparent 72%)` }} />
-      <div className="absolute inset-3 rounded-xl border border-dashed" style={{ borderColor: `${color}25` }} />
+      <div className="absolute inset-0" style={{ background: `radial-gradient(circle at 50% 58%, color-mix(in srgb, ${color} 22%, transparent) 0%, color-mix(in srgb, ${color} 6%, transparent) 45%, transparent 72%)` }} />
+      <div className="absolute inset-3 rounded-xl border border-dashed" style={{ borderColor: `color-mix(in srgb, ${color} 15%, transparent)` }} />
       <span className="absolute left-3 top-3 h-2 w-2 rounded-full" style={{ background: color, boxShadow: `0 0 12px ${color}` }} />
       <Sprite
         src={item.image}
@@ -142,7 +142,7 @@ function ProduceDetail({ slug }) {
                 <p className="heading-kicker mb-3">Growth stats</p>
                 <div className="flex flex-wrap gap-2">
                   {Object.entries(item.stats).map(([k, v]) => (
-                    <span key={k} className="chip" style={{ borderColor: `${color}33`, background: `${color}10` }}>{k} <b className="text-leaf">{v}</b></span>
+                    <span key={k} className="chip" style={{ borderColor: `color-mix(in srgb, ${color} 20%, transparent)`, background: `color-mix(in srgb, ${color} 6%, transparent)` }}>{k} <b className="text-leaf">{v}</b></span>
                   ))}
                   {!Object.keys(item.stats).length && <span className="text-sm text-mist/50">No stat bonuses.</span>}
                 </div>
@@ -180,7 +180,7 @@ function ProduceDetail({ slug }) {
                   <span className="font-display text-lg" style={{ color }}>{chance}%</span>
                 </div>
                 <div className="h-1.5 overflow-hidden rounded-full bg-emerald-950/80">
-                  <div className="h-full rounded-full" style={{ width: `${Math.min(100, pct)}%`, background: `linear-gradient(90deg, ${color}55, ${color})`, boxShadow: `0 0 10px ${color}55` }} />
+                  <div className="h-full rounded-full" style={{ width: `${Math.min(100, pct)}%`, background: `linear-gradient(90deg, color-mix(in srgb, ${color} 33%, transparent), ${color})`, boxShadow: `0 0 10px color-mix(in srgb, ${color} 33%, transparent)` }} />
                 </div>
               </div>
             )

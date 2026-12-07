@@ -9,7 +9,7 @@ import { spells, instruments, magicRanges } from '../../data/gamefaqs'
 
 const ELEMENT_COLORS = {
   Aura: 'var(--c-gold)', Dryad: 'var(--c-leaf)', Gnome: 'var(--c-orange)', Jinn: '#8fd3e8',
-  Salamander: 'var(--c-coral)', Shade: 'var(--c-purple)', Undine: 'var(--c-blue)', Wisp: '#e6efe8',
+  Salamander: 'var(--c-coral)', Shade: 'var(--c-purple)', Undine: 'var(--c-blue)', Wisp: 'var(--c-heading)',
 }
 const elements = Object.keys(ELEMENT_COLORS)
 const kinds = ['Drum', 'Flute', 'Harp', 'Marimba']

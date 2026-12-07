@@ -6,6 +6,16 @@
     <meta name="theme-color" content="#07110c" />
     <meta name="description" content="An offline wiki for Legend of Mana — monsters, produce, equipment, abilities, events, maps and the lore of Fa'Diel." />
     <link rel="icon" type="image/png" href="/img/logo.png" />
+    <script>
+      try {
+        var savedTheme = localStorage.getItem('lom-theme')
+        if (savedTheme === 'light' || savedTheme === 'dark') {
+          document.documentElement.dataset.theme = savedTheme
+        } else if (window.matchMedia('(prefers-color-scheme: light)').matches) {
+          document.documentElement.dataset.theme = 'light'
+        }
+      } catch (e) {}
+    </script>
     <title>Legend of Mana — Codex of Fa'Diel</title>
   </head>
   <body>

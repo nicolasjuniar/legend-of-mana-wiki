@@ -16,8 +16,10 @@ const DISPLAY_STATS = ['HP', 'Pow', 'Def', 'Mgc']
 
 const norm = (value) => String(value ?? '').toLowerCase().replace(/['’]/g, '')
 const typeColor = (type) => TYPE_COLORS[type] || 'var(--c-leaf)'
-const halo = (color, strength = '2e') =>
-  `radial-gradient(circle at 50% 55%, ${color}${strength} 0%, ${color}12 42%, transparent 72%)`
+const halo = (color, strength = '2e') => {
+  const alpha = Math.round((parseInt(strength, 16) / 255) * 100)
+  return `radial-gradient(circle at 50% 55%, color-mix(in srgb, ${color} ${alpha}%, transparent) 0%, color-mix(in srgb, ${color} 7%, transparent) 42%, transparent 72%)`
+}
 
 const sortedMonsters = [...monsters].sort((a, b) => a.name.localeCompare(b.name))
 
@@ -30,7 +32,7 @@ function SpriteFrame({ monster, hero = false }) {
       }`}
     >
       <div className="absolute inset-0" style={{ background: halo(color, hero ? '38' : '2e') }} />
-      <div className="absolute inset-3 rounded-xl border border-dashed sm:inset-4" style={{ borderColor: `${color}22` }} />
+      <div className="absolute inset-3 rounded-xl border border-dashed sm:inset-4" style={{ borderColor: `color-mix(in srgb, ${color} 13%, transparent)` }} />
       <span
         className="absolute left-3 top-3 h-2 w-2 rounded-full"
         style={{ background: color, boxShadow: `0 0 12px ${color}` }}
@@ -61,7 +63,7 @@ function StatPips({ stats, color }) {
         <span
           key={key}
           className="rounded-full border px-2 py-0.5 text-[0.58rem] font-bold uppercase tracking-[0.12em]"
-          style={{ color, borderColor: `${color}33`, background: `${color}0d` }}
+          style={{ color, borderColor: `color-mix(in srgb, ${color} 20%, transparent)`, background: `color-mix(in srgb, ${color} 5%, transparent)` }}
         >
           {key} <span className="opacity-70">{stats?.[key] ?? '—'}</span>
         </span>
@@ -328,13 +330,13 @@ function MonsterDetail({ slug }) {
                   <span
                     key={drop}
                     className="chip"
-                    style={{ color: 'var(--c-text)', borderColor: `${color}33`, background: `${color}0e` }}
+                    style={{ color: 'var(--c-text)', borderColor: `color-mix(in srgb, ${color} 20%, transparent)`, background: `color-mix(in srgb, ${color} 5%, transparent)` }}
                   >
                     {drop}
                     {count > 1 && (
                       <span
                         className="rounded-full px-1.5 text-[0.6rem]"
-                        style={{ background: `${color}22`, color }}
+                        style={{ background: `color-mix(in srgb, ${color} 13%, transparent)`, color }}
                       >
                         ×{count}
                       </span>

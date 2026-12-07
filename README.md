@@ -35,6 +35,12 @@ npm run build     # production output in dist/
 npm run preview   # preview the production build
 ```
 
+### Themes
+
+The wiki ships with **dark** and **light** themes. Use the sun/moon button in the top bar to switch; the choice is saved in `localStorage` (`lom-theme`) and applied before first paint, so there is no flash. On a first visit with no saved preference, the system `prefers-color-scheme` is respected.
+
+The light theme uses a parchment palette with darker gold/green accents for contrast. Sprite tiles stay dark in both themes so the original pixel art remains readable. Theme colors are defined as CSS custom properties in `src/index.css`; no component needs to know which theme is active.
+
 To publish it on GitHub, commit the whole folder. `node_modules/` and `dist/` are already ignored in `.gitignore`.
 
 ---

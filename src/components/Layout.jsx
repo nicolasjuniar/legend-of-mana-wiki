@@ -1,6 +1,6 @@
 import { useEffect, useState } from 'react'
 import { Link, NavLink, useLocation } from 'react-router-dom'
-import { Menu, X, Search, Sparkles, ExternalLink, Moon } from 'lucide-react'
+import { Menu, X, Search, Sparkles, ExternalLink, Moon, Sun } from 'lucide-react'
 import { navGroups, homeLink } from '../data/nav'
 import SearchModal from './SearchModal'
 import { db } from '../lib/data'
@@ -78,9 +78,20 @@ function SidebarContent({ onNavigate }) {
 export default function Layout({ children }) {
   const [searchOpen, setSearchOpen] = useState(false)
   const [drawer, setDrawer] = useState(false)
+  const [theme, setTheme] = useState(() => {
+    const saved = localStorage.getItem('lom-theme')
+    return saved === 'light' || saved === 'dark'
+      ? saved
+      : document.documentElement.dataset.theme || 'dark'
+  })
   const location = useLocation()
   const day = manaDays[new Date().getDay()]
   const total = db.meta.counts
+
+  useEffect(() => {
+    document.documentElement.dataset.theme = theme
+    localStorage.setItem('lom-theme', theme)
+  }, [theme])
 
   useEffect(() => {
     const onKey = (e) => {
@@ -112,7 +123,7 @@ export default function Layout({ children }) {
       {drawer && (
         <div className="fixed inset-0 z-[80] lg:hidden" onMouseDown={() => setDrawer(false)}>
           <div className="absolute inset-0 bg-black/70 backdrop-blur-sm" />
-          <aside className="absolute inset-y-0 left-0 w-[290px] overflow-y-auto border-r border-emerald-300/10 bg-[#08160f] px-4 py-6" onMouseDown={(e) => e.stopPropagation()}>
+          <aside className="absolute inset-y-0 left-0 w-[290px] overflow-y-auto border-r border-emerald-300/10 bg-[var(--c-bg-elevated)] px-4 py-6" onMouseDown={(e) => e.stopPropagation()}>
             <button className="absolute right-4 top-5 rounded-lg p-1.5 text-mist/60 hover:bg-white/5" onClick={() => setDrawer(false)} aria-label="Close menu">
               <X size={20} />
             </button>
@@ -135,6 +146,14 @@ export default function Layout({ children }) {
               <Search size={16} className="text-leaf/70" />
               <span className="flex-1 truncate">Search the codex…</span>
               <kbd className="hidden rounded border border-emerald-300/15 bg-black/30 px-1.5 py-0.5 text-[0.6rem] font-bold text-mist/45 sm:block">⌘ K</kbd>
+            </button>
+            <button
+              onClick={() => setTheme((t) => (t === 'dark' ? 'light' : 'dark'))}
+              className="flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[var(--c-line)] bg-[var(--c-ghost-bg)] text-gold transition hover:border-gold/50 hover:bg-gold/10"
+              aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+              title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} theme`}
+            >
+              {theme === 'dark' ? <Sun size={17} strokeWidth={1.7} /> : <Moon size={17} strokeWidth={1.7} />}
             </button>
             <div className="ml-auto hidden items-center gap-3 sm:flex">
               <span className="hidden items-center gap-1.5 rounded-full border border-gold/15 bg-gold/5 px-3 py-1.5 text-[0.66rem] font-bold uppercase tracking-wider text-gold/80 md:flex">

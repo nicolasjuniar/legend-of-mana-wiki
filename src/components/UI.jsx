@@ -41,7 +41,11 @@ export function Badge({ children, color = 'var(--c-gold)', className = '' }) {
   return (
     <span
       className={`inline-flex items-center gap-1 rounded-full border px-2.5 py-1 text-[0.65rem] font-bold uppercase tracking-[0.12em] ${className}`}
-      style={{ color, borderColor: `${color}44`, background: `${color}12` }}
+      style={{
+        color,
+        borderColor: `color-mix(in srgb, ${color} 30%, transparent)`,
+        background: `color-mix(in srgb, ${color} 8%, transparent)`,
+      }}
     >
       {children}
     </span>
@@ -139,7 +143,7 @@ export function Meter({ label, value, max = 10, color = 'var(--c-leaf)' }) {
         <span style={{ color }}>{value || '—'}</span>
       </div>
       <div className="h-1.5 overflow-hidden rounded-full bg-emerald-950/80">
-        <div className="h-full rounded-full transition-all duration-500" style={{ width: `${pct}%`, background: `linear-gradient(90deg, ${color}66, ${color})`, boxShadow: `0 0 12px ${color}66` }} />
+        <div className="h-full rounded-full transition-all duration-500" style={{ width: `${pct}%`, background: `linear-gradient(90deg, color-mix(in srgb, ${color} 40%, transparent), ${color})`, boxShadow: `0 0 12px color-mix(in srgb, ${color} 40%, transparent)` }} />
       </div>
     </div>
   )
