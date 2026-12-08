@@ -46,7 +46,28 @@ The structured facts live in `src/data/gamefaqs.js`. Copyright of the original g
 
 ---
 
-## 3. Fonts
+## 3. r/legendofmanakitchen — Tempering Chart & Mystic Card List
+
+- Post: <https://www.reddit.com/r/legendofmanakitchen/comments/o2hahs/tempering_chart_mystic_card_list/>
+- Author: **u/Malchar2**
+- The post itself credits the former site <http://www.oocities.org/xo_pitseleh/lom2.html> by **xo_pitseleh** and the GameFAQs Tempering FAQ by Marcus Majarra.
+
+`src/data/tempering-chart.json` contains only the factual tables (material names, energy numbers, requirement strings and short effect descriptions). Sample values were verified against GameFAQs FAQ #10806 (printable version) and against the Mana Forge simulator at <https://forge.grendel.fr/>. One typo in the source post (`Gnome Gold` at 48 EP) was corrected to `Gnome Silver` at 48 EP to match the GameFAQs item list. No original guide prose is redistributed.
+
+Mana Forge is a community tempering simulator by **forge.grendel.fr** and was used only as an independent cross-check of game mechanics; it is not bundled into this project.
+
+---
+
+## 4. Legend of Mana Universal Guide v2.00
+
+- Author: **Sky Render** (torquemada_gi@hotmail.com)
+- Source: user-supplied copy of the guide's "Abilities and Weapon STs" section; the guide itself points readers to GameFAQs.
+
+`src/data/universal-guide.json` contains only factual tables: ability names, required battle counts, plunge attack names, ST effect codes, ST requirements and the ST Key legend. The guide's own typo `Black-Flip` was normalized to `Back-Flip`, and `Fail 26` to `Flail 26`, after cross-checking the existing ability list and the guide's own ST entries. No guide prose is redistributed.
+
+---
+
+## 5. Fonts
 
 - **Fraunces** — <https://fonts.google.com/specimen/Fraunces> — SIL Open Font License 1.1
 - **Aleo** — <https://fonts.google.com/specimen/Aleo> — SIL Open Font License 1.1
@@ -55,7 +76,7 @@ Self-hosted in `public/fonts/`.
 
 ---
 
-## 4. Software dependencies
+## 6. Software dependencies
 
 React, Vite, Tailwind CSS, lucide-react, marked, yaml and their transitive dependencies are used under their respective open-source licenses. See `package-lock.json` for exact versions.
 

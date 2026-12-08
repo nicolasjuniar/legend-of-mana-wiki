@@ -21,6 +21,7 @@ import Magic from './components/pages/Magic'
 import Smithing from './components/pages/Smithing'
 import Golems from './components/pages/Golems'
 import Dudbear from './components/pages/Dudbear'
+import TemperingChart from './components/pages/TemperingChart'
 
 export default function App() {
   return (
@@ -52,6 +53,7 @@ export default function App() {
         <Route path="/smithing" element={<Smithing />} />
         <Route path="/golems" element={<Golems />} />
         <Route path="/dudbear" element={<Dudbear />} />
+        <Route path="/tempering-chart" element={<TemperingChart />} />
         <Route path="*" element={<NotFound />} />
       </Routes>
     </Layout>

@@ -7,6 +7,16 @@ import { PageHeader, SectionTitle, Stat, Badge } from '../UI'
 import { db } from '../../lib/data'
 import { navGroups } from '../../data/nav'
 import { sources } from '../../data/gamefaqs'
+import { communitySources } from '../../data/community'
+import universal from '../../data/universal-guide.json'
+
+const universalSource = {
+  id: 'universal',
+  title: 'Legend of Mana Universal Guide v2.00',
+  author: 'Sky Render',
+  url: 'https://www.gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs',
+  use: 'Ability requirements, battle counts, ST codes and ST Keys',
+}
 
 const sectionIcons = { '/monsters': Bug, '/events': ScrollText, '/maps': Map, '/history': History, '/guides/get-started': BookOpen }
 
@@ -110,7 +120,7 @@ export default function Extras() {
           The GameFAQs Compendium pages are built from structured facts drawn from these community guides. Each entry links back to its original author.
         </p>
         <div className="mt-5 grid gap-2 sm:grid-cols-2">
-          {sources.map((source) => (
+          {[...sources, ...communitySources, universalSource].map((source) => (
             <a key={source.id} href={source.url} target="_blank" rel="noreferrer" className="panel panel-hover group flex items-start gap-3 p-4">
               <ExternalLink size={14} className="mt-0.5 shrink-0 text-gold/60" />
               <span className="min-w-0">

@@ -25,6 +25,9 @@
   --c-inset: #050f0a;
   --c-panel-a: rgba(21, 45, 33, 0.92);
   --c-panel-b: rgba(8, 22, 15, 0.96);
+  --c-header-a: #143325;
+  --c-header-b: #0c1e15;
+  --c-header-c: #09150f;
   --c-glass: rgba(10, 26, 18, 0.72);
   --c-heading: #f3f8f2;
   --c-text: #d7e9dc;
@@ -52,35 +55,56 @@
 
 [data-theme="light"] {
   color-scheme: light;
-  --c-bg: #f5f1e4;
-  --c-bg-elevated: #fffdf6;
-  --c-surface: #fbf7ea;
-  --c-inset: #efe9d6;
-  --c-panel-a: rgba(255, 253, 246, 0.97);
-  --c-panel-b: rgba(243, 237, 219, 0.97);
-  --c-glass: rgba(255, 253, 246, 0.8);
-  --c-heading: #1c3325;
-  --c-text: #395243;
-  --c-muted: #62796a;
-  --c-line: rgba(45, 80, 58, 0.18);
-  --c-shadow: rgba(74, 58, 30, 0.24);
+  --c-bg: #f7f3e6;
+  --c-bg-elevated: #fffdf7;
+  --c-surface: #fdf8e9;
+  --c-inset: #f1ebd6;
+  --c-panel-a: rgba(255, 254, 248, 0.98);
+  --c-panel-b: rgba(248, 241, 220, 0.98);
+  --c-header-a: #cbe9c6;
+  --c-header-b: #e4f3db;
+  --c-header-c: #f6f1df;
+  --c-glass: rgba(255, 253, 245, 0.88);
+  --c-heading: #12291b;
+  --c-text: #2c4535;
+  --c-muted: #4b6454;
+  --c-line: rgba(38, 74, 52, 0.28);
+  --c-shadow: rgba(74, 58, 30, 0.3);
   --c-on-gold: #fffdf6;
-  --c-ghost-bg: rgba(45, 80, 58, 0.04);
-  --c-scroll-track: #ece6d4;
-  --c-scroll-thumb: #b7c7b3;
-  --c-grid: rgba(45, 90, 60, 0.07);
-  --c-glow-a: rgba(72, 150, 105, 0.16);
-  --c-glow-b: rgba(190, 150, 70, 0.12);
-  --c-glow-c: rgba(120, 160, 110, 0.11);
-  --c-grad-1: #8a5f1f;
-  --c-grad-2: #b34848;
-  --c-grad-3: #2e8a5b;
-  --c-gold: #8a5f1f;
-  --c-leaf: #2e8a5b;
-  --c-purple: #7048a8;
-  --c-blue: #2f6fa8;
-  --c-coral: #b34848;
-  --c-orange: #a66026;
+  --c-ghost-bg: rgba(38, 74, 52, 0.06);
+  --c-scroll-track: #ece6d2;
+  --c-scroll-thumb: #9fb69e;
+  --c-grid: rgba(38, 80, 52, 0.1);
+  --c-glow-a: rgba(45, 150, 95, 0.22);
+  --c-glow-b: rgba(190, 135, 50, 0.18);
+  --c-glow-c: rgba(90, 150, 95, 0.16);
+  --c-grad-1: #6f4710;
+  --c-grad-2: #a23b3b;
+  --c-grad-3: #1f7447;
+  --c-gold: #744a12;
+  --c-leaf: #1f7447;
+  --c-purple: #5f378f;
+  --c-blue: #245d90;
+  --c-coral: #a23b3b;
+  --c-orange: #8f4d1c;
+}
+
+/* Low-opacity utility classes wash out badly on parchment. Keep their
+   hierarchy but give them a clearly readable ink colour in light mode. */
+[data-theme="light"] .text-mist\/40,
+[data-theme="light"] .text-mist\/45,
+[data-theme="light"] .text-mist\/50 {
+  color: color-mix(in srgb, var(--c-muted) 82%, var(--c-bg)) !important;
+}
+[data-theme="light"] .text-mist\/55,
+[data-theme="light"] .text-mist\/60,
+[data-theme="light"] .text-mist\/65,
+[data-theme="light"] .text-mist\/70 {
+  color: var(--c-muted) !important;
+}
+[data-theme="light"] .text-mist\/75,
+[data-theme="light"] .text-mist\/80 {
+  color: var(--c-text) !important;
 }
 
 @theme {
@@ -172,6 +196,10 @@ body {
 }
 
 /* ------------------------------------------------------------------ panels */
+.page-header {
+  background: linear-gradient(135deg, var(--c-header-a), var(--c-header-b), var(--c-header-c));
+}
+
 .panel {
   position: relative;
   border-radius: 1.25rem;

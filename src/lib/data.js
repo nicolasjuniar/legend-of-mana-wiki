@@ -15,6 +15,7 @@ import guides from '../data/guides.json'
 import {
   checklist, bosses, spells, instruments, dudbear, leveling,
 } from '../data/gamefaqs'
+import { temperingMaterials, temperingCards } from '../data/community'
 
 export const db = {
   meta, monsters, eggs, produce, characters, equipment,
@@ -143,6 +144,14 @@ export const searchIndex = [
     type: 'Growth', label: `${x.weapon} growth`, path: '/leveling', image: null,
     hint: 'Stat cycle', keywords: x.weapon,
   })),
+  ...temperingMaterials.map((m) => ({
+    type: 'Material', label: m.name, path: '/tempering-chart', image: null,
+    hint: `${m.energy} EP`, keywords: m.effect,
+  })),
+  ...temperingCards.map((c) => ({
+    type: 'Mystic Card', label: c.name, path: '/tempering-chart', image: null,
+    hint: c.item || 'Mystic card', keywords: `${c.essence} ${c.bonus} ${c.growth} ${c.effect}`,
+  })),
 ]
 
 export function searchEntries(query, limit = 40) {
@@ -159,7 +168,7 @@ export function searchEntries(query, limit = 40) {
       else if (label.includes(q)) score += 50
       if (words.every((w) => hay.includes(w))) score += 15
       if (entry.type === 'Monster' || entry.type === 'Event') score += 3
-      if (['Gear', 'Boss', 'Spell', 'Instrument'].includes(entry.type)) score += 6
+      if (['Gear', 'Boss', 'Spell', 'Instrument', 'Material', 'Mystic Card'].includes(entry.type)) score += 6
       return { entry, score }
     })
     .filter((x) => x.score > 0)

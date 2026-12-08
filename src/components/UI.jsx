@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 
 export function PageHeader({ kicker, title, subtitle, icon: Icon, children }) {
   return (
-    <header className="relative mb-10 overflow-hidden rounded-3xl border border-emerald-300/10 bg-gradient-to-br from-[#143325] via-[#0c1e15] to-[#09150f] px-6 py-8 sm:px-10 sm:py-10">
+    <header className="page-header relative mb-10 overflow-hidden rounded-3xl border border-emerald-300/10 px-6 py-8 sm:px-10 sm:py-10">
       <div className="pointer-events-none absolute -right-24 -top-28 h-72 w-72 rounded-full bg-emerald-400/10 blur-3xl" />
       <div className="pointer-events-none absolute bottom-0 right-10 h-24 w-24 animate-glow rounded-full bg-gold/10 blur-3xl" />
       <div className="relative flex flex-wrap items-center gap-5">

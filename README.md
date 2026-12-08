@@ -13,14 +13,14 @@ An **offline** Legend of Mana wiki built with React 18 and Tailwind CSS v4. All 
 | Monsters & Pets | 65 | Bestiary with eggs, drops, synchro effects and stats |
 | Produce | 37 | Crops, colors, stat bonuses, personalities and seed crosses |
 | Equipment | 18 categories / 88 items | Weapons and armor, materials, power, acquisition |
-| Abilities & Techs | 26 / 191 | Skill trees for every weapon |
+| Abilities & Techs | 26 / 191 | Battle counts per requirement, plunge attacks, ST codes, ST Keys and a learning tracker with grayed-out locked entries |
 | Characters | 12 | Portraits and related events |
 | Shops | 13 | Shops, item types and inventory notes |
 | Tempering recipes | 4 | Forging recipes |
 | World History | 72 chapters | Lore timeline of Fa'Diel |
 | Events | 68 | Walkthrough in guide order |
 | Maps & Artifacts | 27 | Locations and their artifacts |
-| **GameFAQs Compendium** | 7 pages | Checklist, bosses, leveling, magic, smithing, golems and phrasebook |
+| **Community Compendium** | 8 pages | Checklist, bosses, leveling, magic, smithing, tempering chart, golems and phrasebook |
 
 Interface highlights: global search (`⌘K` / `Ctrl+K`) that also covers spells, bosses, gear, instruments and Dudbear words; filters and sorting; image lightbox; previous/next navigation; animation; and a responsive layout.
 
@@ -56,7 +56,7 @@ To publish it on GitHub, commit the whole folder. `node_modules/` and `dist/` ar
 
 All Eleventy markdown/front matter from `_src` was converted into JSON in `src/data/`, and all image assets were copied into `public/img/`. The exact source URL and scrape timestamp are stored in `src/data/meta.json` (`source`, `scrapedAt`).
 
-### 2. GameFAQs — compendium additions
+### 2. GameFAQs and fan community — compendium additions
 
 Structured facts from the following community guides. **Original guide prose is not reproduced** — only lists, numbers, tables and mechanics are kept, with credit and a link on every page (`SourceNote`) and in `THIRD_PARTY_NOTICES.md`.
 
@@ -74,6 +74,14 @@ Structured facts from the following community guides. **Original guide prose is 
 | Artifact Placement Guide | zykeeper | <https://gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs/77187> |
 | Monster Item Drops FAQ | Myst Erik Ery | <https://gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs/30684> |
 | Seed/Produce FAQ | The MythMaker | <https://gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs/50811> |
+| Tempering Chart & Mystic Card List | u/Malchar2, r/legendofmanakitchen | <https://www.reddit.com/r/legendofmanakitchen/comments/o2hahs/tempering_chart_mystic_card_list/> |
+| Original LoM tempering guide (archived) | xo_pitseleh | <http://www.oocities.org/xo_pitseleh/lom2.html> |
+| Mana Forge tempering simulator | forge.grendel.fr | <https://forge.grendel.fr/> |
+| Legend of Mana Universal Guide v2.00 | Sky Render | <https://www.gamefaqs.gamespot.com/ps/256525-legend-of-mana/faqs> |
+
+`src/data/universal-guide.json` comes from the Universal Guide's "Abilities and Weapon STs" section: 26 abilities with exact battle counts and plunge attacks, 191 weapon STs with effect codes and per-ability battle requirements, plus the ST Key legend. The Abilities page also includes a local learning tracker (stored in `localStorage`) that grays out unknown abilities and locked techniques, mirroring the in-game menu.
+
+The tempering chart (`src/data/tempering-chart.json`, 120 materials and 68 mystic cards) was cross-checked against the GameFAQs tempering FAQ and Mana Forge before being included. For example, Wisp Gold = 64 EP, Apricat = 8 EP and Applesocks = 64 EP match in all sources. One typo in the community post (`Gnome Gold` 48 EP) was corrected to `Gnome Silver` 48 EP after checking the GameFAQs item list. No Wikipedia or general-game wiki is used anywhere in this project.
 
 ### 3. Game media
 

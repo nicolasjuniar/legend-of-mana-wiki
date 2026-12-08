@@ -34,13 +34,14 @@ export const navGroups = [
     ],
   },
   {
-    label: 'GameFAQs Compendium',
+    label: 'Community Compendium',
     items: [
       { to: '/checklist', label: 'Collector’s Checklist', sub: 'Gear & drop levels', icon: ListChecks },
       { to: '/bosses', label: 'Boss Compendium', sub: '46 encounters', icon: Skull },
       { to: '/leveling', label: 'Level-Up Guide', sub: 'Stat growth', icon: TrendingUp },
       { to: '/magic', label: 'Magic & Instruments', sub: 'Spells by spirit', icon: WandSparkles },
       { to: '/smithing', label: 'Tempering Workshop', sub: 'Forging mechanics', icon: Hammer },
+      { to: '/tempering-chart', label: 'Tempering Chart', sub: 'Energy & cards', icon: FlaskConical },
       { to: '/golems', label: 'Golem Lab', sub: 'Build a companion', icon: Bot },
       { to: '/dudbear', label: 'Dudbear Phrasebook', sub: 'Learn their tongue', icon: MessageCircle },
     ],
